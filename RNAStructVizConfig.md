@@ -1,0 +1,1 @@
+# RNAStructViz configuration options
