@@ -1,0 +1,1 @@
+# Installing RNAStructViz from source
