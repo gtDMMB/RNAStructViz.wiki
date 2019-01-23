@@ -1,4 +1,4 @@
-# Credits -- Contributions to RNAStructViz
+# Contributions and collaborators to RNAStructViz
 
 ## Authors and contributors to the source code
 
