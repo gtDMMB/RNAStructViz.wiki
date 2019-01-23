@@ -27,6 +27,5 @@ We provide the following links to documentation on the **core** features and fun
 
 Additionally, as a professionally funded academic reasearch group, we are of course also interested in disseminating information about our new work in peer-reviewed outlets. This application in particular is the subject of an [application note](https://github.com/gtDMMB/RNAStructViz/wiki/ApplicationNotes) (*draft currently under active revision*) which we will have submitted to *TODO / Journal Name* in the spring of 2019. Full credits for the software including a list of all historically active contributors to the source code and grant funds which have recently allowed us to expand support for the application are available [here](https://github.com/gtDMMB/RNAStructViz/wiki/Credits). 
 
-## Miscellaneous links and WIKI docs
 
 
