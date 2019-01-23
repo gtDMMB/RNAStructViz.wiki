@@ -1,5 +1,9 @@
 # The RNAStructViz RNA structure comparison tool WIKI and user documentation. Welcome back! 
 
+## Installation quick links
+
+## Comprehensive introduction
+
 This is the metaphorical "horse's mouth" with respect to user documentation for the features in the [RNAStructViz](https://github.com/gtDMMB/RNAStructViz) RNA structure viewer and graphical comparison tool. We are affiliated with and supported by the [gtDMMB](https://github.com/gtDMMB) (*Georgia Tech research group in Discrete Math and Molecular Biolog*) with which comes the support of GA Tech mathematics professor Christine Heitsch's notable recent grants and new funding sources. The software application has it's historical origin beginning in approximately 2012 with the coding efforts by [Chris Mize](https://github.com/themize) (now of *Google* software engineering fame). More recently through funding available at Georgia Tech, we have made a number of improvements to the historical source for the project and added a new (relatively) feature-rich UI into the mix which older users are now free to appreciate and re-install. The application primarily serves as a graphical comparison tool for CT-file-based structure samples on the same organisms, but also has a feature set which includes a color-coded [CT file](https://rna.urmc.rochester.edu/Text/File_Formats.html#CT) viewer and graphically based comparative statistics package built into the stock GUI. Our open source philosophy as a group is to develop quality software projects with unique applications at the intersection of discrete math and biology. 
 
 <img src="https://user-images.githubusercontent.com/22165688/51617301-f5245600-1ef9-11e9-8bae-379666dcb079.png" />
