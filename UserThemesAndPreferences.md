@@ -8,7 +8,7 @@ We will provide a step-by-step guide for newbies to RNAStructViz with annotated 
 
 There are a few noticeable components which can be considered as "user preferences" with respect to our guide here: standard directories to search for input CT files, a global standard directory for where to store exported files and PNG images, a [strftime-formattable](http://www.cplusplus.com/reference/ctime/strftime/) PNG image format string for use with the [Diagram Window](https://github.com/gtDMMB/RNAStructViz/wiki/GraphicalArcViz), customization for the FLTK "themes" for skinning on-screen widgets like buttons and labels, and finally the color profile employed by the application in an effort to provide custom themes which can be changed to the needs (as preferences) of users. The top several options in the *User Preferences* dialog window should be self-explanatory enough for how to configure these settings and preferences. The lower portion of this dialog (diagrammed below) provides theme and color customization options available to users: 
 
-
+<img src="https://user-images.githubusercontent.com/22165688/51628142-33c60a80-1f12-11e9-9e4d-0ce13851cd31.png" />
 
 ## A visual overview of standard built-in theme defaults 
 
