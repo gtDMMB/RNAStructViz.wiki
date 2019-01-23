@@ -1,0 +1,1 @@
+# User documentation for the graphical RNA structure comparison component of the application
