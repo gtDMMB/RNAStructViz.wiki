@@ -1,3 +1,3 @@
-# Welcome to the RNAStructViz wiki!
+# The RNAStructViz RNA structure comparison tool WIKI and user documentation. Welcome back!
 
 
