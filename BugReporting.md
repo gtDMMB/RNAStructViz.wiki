@@ -1,1 +1,0 @@
-# Bug reports and/or new feature requests
