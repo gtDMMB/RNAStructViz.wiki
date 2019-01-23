@@ -1,1 +1,0 @@
-# Screenshots of RNAStructViz in action
