@@ -1,1 +1,0 @@
-# Publications and application notes about RNAStructViz
