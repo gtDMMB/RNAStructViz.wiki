@@ -1,0 +1,1 @@
+# User documentation for the functional statistics windows in the application
