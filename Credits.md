@@ -20,11 +20,15 @@ Additionally, recent funding of graduate student work at GA Tech by Christine He
 
 Through the recent work of [Maxie D. Schmidt](https://github.com/maxieds) and [Anna E. Kirkpatrick](https://github.com/annakirkpatrick) in particular over 2018-2019, we have been able to substantially modernize the formerly stock code base for the application and provide a working source for the program which easily compiles (installs) on most modern Unix-based operating systems. Improvements to the application in this direction include better graphics rendering support, customizable user themes and artwork, configuration file based memory of user preferences, a *&lt;CTRL&gt;+A* keyboard shortcut option to select from a massive directory of prospective CT files, and a few readability improvements for would-be "hackers" of our source code.
 
+## Active publications and collaborator credits
+
+Additionally, as a professionally funded academic reasearch group, we are of course also interested in disseminating information about our new work in peer-reviewed outlets. This application in particular is the subject of an application note (*draft currently under active revision*) which we will have submitted to [*Bioinformatics*](https://academic.oup.com/bioinformatics/) in the spring of 2019. Full credits for the software including a list of all historically active contributors to the source code and grant funds which have recently allowed us to expand support for the application are available [here](https://github.com/gtDMMB/RNAStructViz/wiki/Credits). 
+
 ## Funding sources supporting the development of this software
 
-TODO: @ChristineHeitsch: We need grant names and numbers to cite and reference here for good measure ... 
+@ChristineHeitsch: We need grant names and numbers to cite and reference here for good measure ... 
 
-## External contributions, icons and artwork
+## External contributions, icons and artwork employed in constructing this software
 
 The images used in ``RNAStructViz``, namely those in the 
 [with-cairo/src/pixmaps/*.c](https://github.com/gtDMMB/RNAStructViz/tree/with-cairo/src/pixmaps) folder, 
