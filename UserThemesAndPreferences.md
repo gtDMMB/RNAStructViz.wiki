@@ -15,10 +15,10 @@ There are a few noticeable components which can be considered as "user preferenc
 ### Parchment
 ![screenshot at 2019-01-09 17-46-40](https://user-images.githubusercontent.com/22165688/50934669-5696f000-1437-11e9-8678-accd3e8b6505.png)
 
-### Structviz Default (as it stands now)
+### Gray on white
 ![screenshot at 2019-01-09 17-47-33](https://user-images.githubusercontent.com/22165688/50934670-5696f000-1437-11e9-907a-9c95baa13a94.png)
 
-### Navy on grey 
+### Structviz default
 
 ![screenshot at 2019-01-09 17-47-52](https://user-images.githubusercontent.com/22165688/50934671-5696f000-1437-11e9-8e73-643d622c75cf.png)
 
