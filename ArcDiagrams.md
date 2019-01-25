@@ -21,3 +21,8 @@ Once you have the right-hand-side list of menu options displayed successfully, c
 This will bring up the separate *Diagram Window* which is again schematically depicted in the image below: 
 
 <img src="https://user-images.githubusercontent.com/22165688/51638708-181c2d80-1f2d-11e9-8357-d227c4815993.png" />
+
+Note several key features of the *Diagram Window*:
+* The three drop-down menus at the top of the window allow you to select up to three structures to draw and compare. Note that different colors are automatically assigned to arcs belonging to each subset of the selected structures. These colors are displayed under the drop-down menus.
+* In the upper right of the window, the *Export PNG* button allows you to save a copy of your current arc diagram for later reference or inclusion in papers or presentations.
+* The zoom feature is accessed by holding down the primary mouse button and moving the mouse to enclose the rectangle you would like to magnify.
