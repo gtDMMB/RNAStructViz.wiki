@@ -26,8 +26,6 @@ Additionally, as a professionally funded academic reasearch group, we are of cou
 
 ## Funding sources supporting the development of this software
 
-@ChristineHeitsch: We need grant names and numbers to cite and reference here for good measure ... 
-
 ## External contributions, icons and artwork employed in constructing this software
 
 The images used in ``RNAStructViz``, namely those in the 
