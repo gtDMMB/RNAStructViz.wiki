@@ -7,7 +7,9 @@ Note that the following command *should* be all that you need to run on Mac OSX 
 ```
 $ brew install --build-from-source gtDMMB/core/RNAStructViz
 ```
-If you run into problems executing this command, we may first 
+A good reference for *Homebrew* on a Mac is this [FAQ](https://docs.brew.sh/FAQ). 
+
+If you run into problems executing the previous command, we may first 
 need to install some other basic libraries and utilities by running the following:
 ```
 $ brew install cairo pkg-config git coreutils
