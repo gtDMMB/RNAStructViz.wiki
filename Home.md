@@ -1,6 +1,6 @@
 # Welcome to the RNAStructViz WIKI 
 
-<a href="https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots"><img src="https://user-images.githubusercontent.com/22165688/53954914-92e87480-40a5-11e9-8231-5b5cbc4e2fd1.png" alt="More RNAStructViz Live User Action Shots!" /></a>
+<img src="https://user-images.githubusercontent.com/22165688/53954914-92e87480-40a5-11e9-8231-5b5cbc4e2fd1.png" alt="More RNAStructViz Live User Action Shots!" width="575" />
 
 ## Installation quick links
 
