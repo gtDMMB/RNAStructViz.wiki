@@ -74,7 +74,8 @@ If the output of the ``diff`` command in the last listing checks out, then we ca
 ```
 $ tar xvzf ViennaRNA-2.4.11.tar.gz
 $ cd ViennaRNA-2.4.11
-$ ./configure && make
+$ ./configure --disable-debug --disable-dependency-tracking --with-python
+$ make
 $ sudo make install
 ```
 
