@@ -14,6 +14,7 @@ need to install some other basic libraries and utilities by running the followin
 ```
 $ brew install cairo pkg-config git coreutils
 $ brew install --build-from-source gtDMMB/core/fltkwithcairo
+$ brew install --build-from-source gtDMMB/core/viennarna
 $ brew install --build-from-source gtDMMB/core/RNAStructViz
 ```
 Now to make sure that this application is always in your path, add the following to your 
