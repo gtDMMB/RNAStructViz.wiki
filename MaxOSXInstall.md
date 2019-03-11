@@ -20,13 +20,41 @@ $ brew install --build-from-source gtDMMB/core/RNAStructViz
 Now to make sure that this application is always in your path, add the following to your 
 ``~/.bashrc`` config file and run the following from your terminal:
 ```
-$ echo -e "export PATH=/usr/local/opt/rnastructviz/bin:$(PATH)" >> ~/.bashrc
-$ source ~/.bashrc
+$ echo -e "export PATH=/usr/local/opt/rnastructviz/bin:$(PATH)" >> $HOME/.bashrc
+$ source $HOME/.bashrc
 $ which RNAStructViz
 /usr/local/opt/rnastructviz/bin/RNAStructViz
 ```
 Assuming all went smoothly with the above instructions, you can now run the application by 
 typing ``RNAStructViz`` at your terminal. 
+
+**If for some reason you run into permissions errors trying to run brew from the above commands -- AND if 
+your local sysadmin is too stubborn to fix these for you -- the next subsection provides a procedure for installing Homebrew into your local home directory where you do have permissions to install packages.**
+
+### Alternate install procedure: installing brew packages into a user's home directory
+
+Run the following commands to install the core Homebrew formulas:
+```
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"
+$ cd $HOME
+$ git clone https://github.com/mxcl/homebrew.git
+$ export PATH=${HOME}/homebrew/bin:${PATH}
+$ echo "export PATH=${HOME}/homebrew/bin:${PATH}" >> $HOME/.bashrc
+```
+Next, we need to re-install any previously installed ``brew`` packages (this could take a while):
+```
+$ export PREVPKGS=`brew list | tr '\r\n' ' '`
+$ brew install $PREVPKGS
+```
+Finally, we can go back to the previous section and install ``RNAStructViz``:
+```
+$ brew install --build-from-source gtDMMB/core/RNAStructViz
+```
+If you run into any problems with the above setup as well, try running:
+```
+$ brew update && brew upgrade && brew cleanup
+$ brew doctor
+```
 
 ## From source: Mac OSX using Homebrew FLTK (with-cairo) and RNAStructViz from-source
 
