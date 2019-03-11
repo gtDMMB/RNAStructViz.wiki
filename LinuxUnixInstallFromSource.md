@@ -63,6 +63,7 @@ We will require the latest source of [Vienna RNA](https://www.tbi.univie.ac.at/R
 to install the necessary *RNAlib* library which 
 we utilize to generate radial layout diagrams in the application:
 ```
+$ sudo apt-get install python3-dev libmpfr6
 $ cd ~
 $ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.11.tar.gz
 $ echo "9913fc04a6f2ab380bd492301f9c5a07cfe1b6c9ca437261de03691c3d3d6837" > expectedSHA.diff
@@ -78,7 +79,11 @@ $ ./configure --disable-debug --disable-dependency-tracking --with-python
 $ make
 $ sudo make install
 ```
-
+Test if the library is installed by running:
+```
+$ pkg-config --cflags --libs RNAlib2
+-pthread -I/usr/local/include -I/usr/local/include/ViennaRNA -L/usr/local/lib -lRNA -fopenmp
+```
 ### Completing the install from source
 
 Now we need to build ``RNAStructViz`` from source using 
