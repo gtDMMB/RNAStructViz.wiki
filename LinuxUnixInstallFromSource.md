@@ -25,6 +25,8 @@ Cairo installed by running:
 $ sudo apt-get install libcairo2-dev
 ```
 
+### Installing FLTK 1.4.x from source
+
 We fetch and extract a recent stable version of the FLTK library source (v1.3.x) and extract it 
 to our local home directory:
 ```
@@ -54,6 +56,30 @@ Next, we tell the ``RNAStructViz`` *Makefile* where it should look for
 ```
 $ export FLTKCONFIG=`which fltk-config`
 ```
+
+### Installing Vienna RNA (RNAlib) from source
+
+We will require the latest source of [Vienna RNA](https://www.tbi.univie.ac.at/RNA/) 
+to install the necessary *RNAlib* library which 
+we utilize to generate radial layout diagrams in the application:
+```
+$ cd ~
+$ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.11.tar.gz
+$ echo "9913fc04a6f2ab380bd492301f9c5a07cfe1b6c9ca437261de03691c3d3d6837" > expectedSHA.diff
+$ echo $(sha256sum < ViennaRNA-2.4.11.tar.gz | sed -e 's/\(^[[:alpha:][:digit:]]*\) .*/\1/') actualSHA.diff
+$ diff expectedSHA.diff actualSHA.diff
+$ rm *.diff
+```
+If the output of the ``diff`` command in the last listing checks out, then we can continue below by installing Vienna and its component library from source:
+```
+$ tar xvzf ViennaRNA-2.4.11.tar.gz
+$ cd ViennaRNA-2.4.11
+$ ./configure && make
+$ sudo make install
+```
+
+### Completing the install from source
+
 Now we need to build ``RNAStructViz`` from source using 
 [these instructions](https://github.com/gtDMMB/RNAStructViz/tree/with-cairo#rnastructviz-from-source-install-instructions).
 
