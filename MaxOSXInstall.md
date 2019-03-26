@@ -28,8 +28,7 @@ $ which RNAStructViz
 Assuming all went smoothly with the above instructions, you can now run the application by 
 typing ``RNAStructViz`` at your terminal. 
 
-**If for some reason you run into permissions errors trying to run brew from the above commands -- AND if 
-your local sysadmin is too stubborn to fix these for you -- the next subsection provides a procedure for installing Homebrew into your local home directory where you do have permissions to install packages.**
+**If for some reason you run into permissions errors trying to run brew from the above commands, the next subsection provides a procedure for installing Homebrew into your local home directory where you do have permissions to install packages.**
 
 ### Alternate install procedure: installing brew packages into a user's home directory
 
