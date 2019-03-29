@@ -2,13 +2,17 @@
 
 ## Default: Using standardized Homebrew install procedure only
 
+A good reference for *Homebrew* on a Mac is this [FAQ](https://docs.brew.sh/FAQ). 
 Note that the following command *should* be all that you need to run on Mac OSX to install
 ``RNAStructViz``with the userland [Homebrew](https://brew.sh) installed on your machine:
 ```
-$ brew install --build-from-source gtDMMB/core/RNAStructViz
+$ brew install gtDMMB/core/RNAStructViz
 ```
-A good reference for *Homebrew* on a Mac is this [FAQ](https://docs.brew.sh/FAQ). 
-
+Note that if you have previously installed an earlier version of *RNAStructViz* it may be necessary to run the following commands instead to upgrade to the latest release:
+```
+$ brew uninstall rnastructviz
+$ brew install gtDMMB/core/RNAStructViz
+```
 If you run into problems executing the previous command, we may first 
 need to install some other basic libraries and utilities by running the following:
 ```
