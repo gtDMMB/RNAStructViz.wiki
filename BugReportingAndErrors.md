@@ -1,21 +1,16 @@
 # Instructions for users to submit bug reports for RNAStructViz
 
-Explain where this may happen, why it happens ...  
+<img src="https://user-images.githubusercontent.com/22165688/55254517-7071f300-522e-11e9-9102-9bb3fd6cc7a5.png" />
 
-Include any special usage conditions, OS (+release: give instructions), --about contents, any 
-race conditions that could have occured (?), any other consistent behavior needed to replicate the error by the user; 
+*RNAStructViz* is a software application which is and has been under active development for some time now. While we strive to keep the most current releases of our software bug and error free, occasionally errors, test cases, and untested platform support may lead to user errors that appear in day-today usage. The next instructions are intended to provide users with a mechanism for letting the developers of *RNAStructViz* know about any consistent and intermittent errors that you experience while using the application. *We highly encourage you to submit a bug report to us if there is a consistent error in your use of the software, or if there is a user-level feature that you feel would make your user experience with RNAStructViz better!* 
 
-Screenshots of user setup right before this happens (if it is a predictable error);
+## Submitting a new bug report issue on GitHub
 
-Post offending CT / SEQ files for us to test with; 
+Before submitting a new bug report, please make sure that you can generate the target error using [the most recent supported release](https://github.com/gtDMMB/RNAStructViz/releases/latest) of the *RNAStructViz* software. You can install the most recent release of the software using [these instructions](https://github.com/gtDMMB/RNAStructViz/wiki#installation-quick-links). 
+To submit a new bug report, please [add a new issue](https://github.com/gtDMMB/RNAStructViz/issues) to our tracking database on the [RNAStructViz GitHub page](https://github.com/gtDMMB/RNAStructViz). Please include the following information so we can identify platform and version you are running:
+```
+$ RNAStructViz --about
+```
+Additionally, any information you can provide us with how you installed our software, how we can reproduce the bugs you experience (step-by-step is most useful), and even uploading of copies of the CT files you are loading when the error occurs will allow us to track down the errors ourselves efficiently and effectively. If you are able to take screenshots in your step-by-step account of how to reproduce the bugs you are reporting, please upload those as well into the issue thread you create. 
 
-## Feature request procedure (i.e., strictly non-fatal-error reporting)
-
-## Reporting consistent buggy behavior with the software
-
-## Fatal crashes and reporting non-recoverable errors 
-
-### Submit output bug report information as a new issue
-
-
-### Generating even better debugging output for us (with GDB)
+**NOTE:** We prefer that bugs reported as new issues are *kept as granular as possible*. That is to say that if you are consistently experiencing multiple unrelated bugs with your usage of *RNAStructViz*, please open a new separate issue thread for each distinct bug. Also, check the open issues list first to see if another user has already reported your error as an active issue.
