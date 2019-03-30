@@ -14,3 +14,11 @@ $ RNAStructViz --about
 Additionally, any information you can provide us with how you installed our software, how we can reproduce the bugs you experience (step-by-step is most useful), and even uploading of copies of the CT files you are loading when the error occurs will allow us to track down the errors ourselves efficiently and effectively. If you are able to take screenshots in your step-by-step account of how to reproduce the bugs you are reporting, please upload those as well into the issue thread you create. 
 
 **NOTE:** We prefer that bugs reported as new issues are *kept as granular as possible*. That is to say that if you are consistently experiencing multiple unrelated bugs with your usage of *RNAStructViz*, please open a new separate issue thread for each distinct bug. Also, check the open issues list first to see if another user has already reported your error as an active issue.
+
+## Getting even more verbose errors with gdb or lldb
+
+You can get the actual line numbers where *RNAStructViz* is failing using the ``gdb`` (on Linux) or ``lldb`` (on Mac) debugger. We will walk you through the procedure of using ``lldb``, though the steps and commands issued are the same for ``gdb``. First, launch the debugger with an argument of the program you want to debug:
+```
+$ lldb RNAStructViz
+```
+Next, at the subshell opened by ``lldb``, type "*run*" and then go through the steps necessary to crash the *RNAStructViz* application. At this point, type "*bt*" into the ``lldb`` subshell. This will print a backtrace of the most recent line numbers executed to obtain the error. Please copy and paste this backtrace information along with your bug report.
