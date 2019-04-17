@@ -1,0 +1,15 @@
+# RNAStructViz integrated radial layout viewer
+
+In the same way as we provide a [CT file viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewerDocs) in *RNAStructViz*, we also provide a limited radial layout viewer which is used to focus on a zoomed region of the structure. This radial layout viewer can be accessed from within the [diagram window](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams) by first zooming in on an inclusive range of bases around the circle:
+
+<img src="https://user-images.githubusercontent.com/22165688/56310662-731f8400-611a-11e9-92ef-d71dd83c0c1d.png" />
+
+Then if the user presses **&lt;SHIFT+R&gt;**, this keypress action brings up a dialog like the following: 
+
+<img src="https://user-images.githubusercontent.com/22165688/56310663-731f8400-611a-11e9-97e4-c06487d0f8d2.png" />
+
+If you then select the specific CT file to zoom in on radially, or just press **ENTER** for the default, this action brings up a radial layout viewer like the following: 
+
+<img src="https://user-images.githubusercontent.com/22165688/56310751-9c401480-611a-11e9-967b-f745a15e902a.png" />
+
+Note that the radial layout is *zoomed*, meaning that only the zoomed-in portions of the structure are shown in color, with grayed-out sections surrounding the highlighted region. Base pair regions which are too large to display will generate an error when trying to show them with the radial layout viewer. See out [known limitations page](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) for more information on our decision for a maximum subsequence length in the radial layout viewer. 
