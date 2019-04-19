@@ -1,14 +1,5 @@
 # Installation procedure from source on Linux / BSD Unix variants
 
-## Alternate installation on Linux using Homebrew
-
-On Debian / Ubuntu you can install the package ``linuxbrew-wrapper`` to install the typical ``brew`` command 
-on OSX (see official instructions [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall#default-using-standardized-homebrew-install-procedure-only)): 
-```
-$ sudo apt-get install linuxbrew-wrapper
-$ brew install gtDMMB/core/RNAStructViz
-```
-
 ## Debian-based Linux from source (requires sudo)
 
 First install the Mesa/GL libs with apt if you do not already have them on your system:
