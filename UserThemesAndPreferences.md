@@ -6,7 +6,13 @@ We will provide a step-by-step guide for newbies to RNAStructViz with annotated 
 
 <img src="https://user-images.githubusercontent.com/22165688/51654258-00f93200-1f65-11e9-84f7-0e8f0160be6a.png" />
 
-There are a few noticeable components which can be considered as "user preferences" with respect to our guide here: standard directories to search for input CT files, a global standard directory for where to store exported files and PNG images, a [strftime-formattable](http://www.cplusplus.com/reference/ctime/strftime/) PNG image format string for use with the [Diagram Window](https://github.com/gtDMMB/RNAStructViz/wiki/GraphicalArcViz), customization for the FLTK "themes" for skinning on-screen widgets like buttons and labels, and finally the color profile employed by the application in an effort to provide custom themes which can be changed to the needs (as preferences) of users. The top several options in the *User Preferences* dialog window should be self-explanatory enough for how to configure these settings and preferences. The lower portion of this dialog (diagrammed below) provides theme and color customization options available to users: 
+There are a few noticeable components which can be considered as "user preferences" with respect to our guide here: 
+* Standard directories to search for input CT files
+* A global standard directory for where to store exported files and PNG images 
+* A [strftime-formattable](http://www.cplusplus.com/reference/ctime/strftime/) PNG image format string for use with the [Diagram Window](https://github.com/gtDMMB/RNAStructViz/wiki/GraphicalArcViz) 
+* Customization for the FLTK "themes" for skinning on-screen widgets like buttons and labels
+* The color profile which is employed by the application in an effort to provide custom themes which can be changed to the needs (as preferences) of users 
+The top several options in the *User Preferences* dialog window should be self-explanatory enough for how to configure these settings and preferences. The lower portion of this dialog (diagrammed below) provides theme and color customization options available to users: 
 
 <img src="https://user-images.githubusercontent.com/22165688/51654507-4407d500-1f66-11e9-907d-e24cef318af4.png" />
 
