@@ -22,7 +22,6 @@ but this install method is not a preferred method or necessarily tested well in 
 | Requires external libraries?          | :heavy_check_mark: | :x:                | :wavy_dash: (within R) | :x: | N/A | N/A | 
 | Ease of install from source (Max / 5) | 3.5                | 4                  | 4                  | 1 | 5 | 5 | 
 | Overall similarity to RNAStructViz    | N/A                | 2                  | 3.5                | 2 | 3.5 | 2.5 | 
-| Is this software actually worth using?| :heavy_plus_sign::heavy_plus_sign::bangbang:         | :heavy_plus_sign::heavy_plus_sign::bangbang:         | :heavy_plus_sign::heavy_plus_sign::bangbang:         | :heavy_minus_sign::heavy_minus_sign: | :heavy_plus_sign::bangbang: | :heavy_plus_sign: | 
 
 ## Software usability criteria
 
