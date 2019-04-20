@@ -1,7 +1,5 @@
 # Welcome to the RNAStructViz WIKI 
 
-<img src="https://user-images.githubusercontent.com/22165688/53954914-92e87480-40a5-11e9-8231-5b5cbc4e2fd1.png" alt="More RNAStructViz Live User Action Shots!" width="400" />
-
 ## Installation quick links
 
 * Mac OSX Homebrew installer instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall#default-using-brew)
