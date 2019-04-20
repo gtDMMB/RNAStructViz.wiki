@@ -51,7 +51,7 @@ but this install method is not a preferred method or necessarily tested well in 
 | Ability to convert to other formats?  | :heavy_check_mark: | :x:                | :x:                | :x:                | :x: | :x: 
 | Ability to edit sequence data?        | :x:                | :question:         | :x:                | :x:                | :heavy_check_mark: |  :heavy_check_mark: |
 
-## Views available in the software and diagram type suppor
+## Views available in the software and diagram type support
 
 | Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
