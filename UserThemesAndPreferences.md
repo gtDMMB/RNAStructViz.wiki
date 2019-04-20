@@ -12,6 +12,7 @@ There are a few noticeable components which can be considered as "user preferenc
 * A [strftime-formattable](http://www.cplusplus.com/reference/ctime/strftime/) PNG image format string for use with the [Diagram Window](https://github.com/gtDMMB/RNAStructViz/wiki/GraphicalArcViz) 
 * Customization for the FLTK "themes" for skinning on-screen widgets like buttons and labels
 * The color profile which is employed by the application in an effort to provide custom themes which can be changed to the needs (as preferences) of users 
+
 The top several options in the *User Preferences* dialog window should be self-explanatory enough for how to configure these settings and preferences. The lower portion of this dialog (diagrammed below) provides theme and color customization options available to users: 
 
 <img src="https://user-images.githubusercontent.com/22165688/51654507-4407d500-1f66-11e9-907d-e24cef318af4.png" />
