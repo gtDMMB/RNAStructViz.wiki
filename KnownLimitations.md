@@ -2,8 +2,6 @@
 
 This page provides a listing of known limitations of the *RNAStructViz* software for users. These issues are intended to serve as documentation and alert users to potential problems they may run into with our software before they arise in day-to-day usage.
 
-<img src="https://user-images.githubusercontent.com/22165688/55251772-b4152e80-5227-11e9-8d27-f719155dc70a.png" />
-
 ## Known limitations
 
 1. *Main window resizing:* The main window launched when the application is first run does not resize. This behavior is intentional as in our tests allowing variable resizing of this window can lead to unpredictable display results. If you run into any issues with the main window clipping scrollbars or other essential parts of the screen that you need for usage with the program, please contact us or [file a new support issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)!
