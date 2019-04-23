@@ -58,7 +58,7 @@ $ sudo apt-get install python3-dev libmpfr6 python-dev
 $ cd ~
 $ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.11.tar.gz
 $ echo "9913fc04a6f2ab380bd492301f9c5a07cfe1b6c9ca437261de03691c3d3d6837" > expectedSHA.diff
-$ echo $(sha256sum < ViennaRNA-2.4.11.tar.gz | sed -e 's/\(^[[:alpha:][:digit:]]*\) .*/\1/') actualSHA.diff
+$ echo $(sha256sum < ViennaRNA-2.4.11.tar.gz | sed -e 's/\(^[[:alpha:][:digit:]]*\) .*/\1/') > actualSHA.diff
 $ diff expectedSHA.diff actualSHA.diff
 $ rm *.diff
 ```
@@ -78,7 +78,7 @@ $ pkg-config --cflags --libs RNAlib2
 ### Completing the install from source
 
 Now we need to build ``RNAStructViz`` from source using 
-[these instructions](https://github.com/gtDMMB/RNAStructViz/tree/with-cairo#rnastructviz-from-source-install-instructions).
+[these instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource#completing-the-from-source-install).
 
 ## Generic Linux from source (local FLTK library build)
 
@@ -139,18 +139,12 @@ We need to fetch a local copy of the RNAStructViz source code (using the new ``w
 branch) so that we can build it for ourselves:
 ```
 $ cd ~
-$ git clone git@github.com:gtDMMB/RNAStructViz.git
-$ cd RNAStructViz
-```
-Alternately, without the need for the public-key-based checkout, run: 
-```
-$ cd ~
 $ git clone https://github.com/gtDMMB/RNAStructViz.git
 $ cd RNAStructViz
 ```
-Now we must switch to the current *with-cairo* branch source: 
+If you previously built FLTK in a local directory, you need to first run:
 ```
-$ git checkout with-cairo
+$ export FLTK_INSTALL_DIR=/home/myUserName/path/to/FLTK
 ```
 Now we are ready to build the source: 
 ```
