@@ -30,7 +30,7 @@ $ cd fltk-1.3.4-2
 Now we need to enable the configure-time options which will enable Cairo support by default in 
 our FLTK build: 
 ```
-$ ./configure --enable-cairo --enable-threads --with-x --enable-x11 CPPFLAGS=`pkg-config --cflags libpng` LDFLAGS=`pkg-config --libs libpng`
+$ CPPFLAGS=`pkg-config --cflags libpng` LDFLAGS=`pkg-config --libs libpng` ./configure --enable-cairo --enable-threads --with-x --enable-x11
 $ make
 $ sudo make install 
 ```
