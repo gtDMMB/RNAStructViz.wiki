@@ -10,8 +10,8 @@ Then if the user presses **&lt;SHIFT+R&gt;**, this keypress action brings up a d
 
 If you then select the specific CT file to zoom in on radially, or just press **ENTER** for the default, this action brings up a radial layout viewer like the following: 
 
-<img src="https://user-images.githubusercontent.com/22165688/56830330-0ef47280-6834-11e9-8a48-2489972ddff1.png" />
+<img src="https://user-images.githubusercontent.com/22165688/56841247-98b73680-685a-11e9-8674-00cf6617c538.png" />
 
-Every tenth base is intentionally labeled with the base index as a reference point for users. You can scale the highlghted section in the radial layout viewer by clicking the **+/-** buttons at the top right corner of the window.
+Every tenth base is intentionally labeled with the base index as a reference point for users. You can scale the highlghted section in the radial layout viewer by clicking the zoom out / in (**&lt;&lt; / &gt;&gt;** buttons at the top right corner of the window.
 
 Note that the radial layout is *zoomed*, meaning that only the zoomed-in portions of the structure are shown in color, with grayed-out sections surrounding the highlighted region. Base pair regions which are too large to display will generate an error when trying to show them with the radial layout viewer. See out [known limitations page](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) for more information on our decision for a maximum subsequence length in the radial layout viewer. 
