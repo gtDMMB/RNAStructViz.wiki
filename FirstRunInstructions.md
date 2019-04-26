@@ -20,6 +20,6 @@ $ RNAStructViz
 ```
 After you copy these CT files, re-run *RNAStructViz*, click the "*Load Files*" button in the left-hand pane of the screen, and then navigate to this new local directory to select CT files to load and process with the application. Note that the dialog that appears is capable of selecting multiple files at once by holding down **CTRL** (on Linux / Unix) or **SHIFT** (on Mac) and selecting multiple files to load into *RNAStructViz* at once.
 
-## Finding User documentation 
+## Finding user documentation 
 
 User documentation for the *RNAStructViz* application is available for users on this [WIKI site](https://github.com/gtDMMB/RNAStructViz/wiki). The navigational links on the right-hand-side of the screen are also descriptive and organized by help topic.
