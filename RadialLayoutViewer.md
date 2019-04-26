@@ -10,7 +10,7 @@ Then if the user presses **&lt;SHIFT+R&gt;**, this keypress action brings up a d
 
 If you then select the specific CT file to zoom in on radially, or just press **ENTER** for the default, this action brings up a radial layout viewer like the following: 
 
-<img src="https://user-images.githubusercontent.com/22165688/56310751-9c401480-611a-11e9-967b-f745a15e902a.png" />
+<img src="https://user-images.githubusercontent.com/22165688/56830330-0ef47280-6834-11e9-8a48-2489972ddff1.png" />
 
 Every tenth base is intentionally labeled with the base index as a reference point for users. You can scale the highlghted section in the radial layout viewer by clicking the **+/-** buttons at the top right corner of the window.
 
