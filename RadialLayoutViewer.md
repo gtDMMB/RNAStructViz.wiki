@@ -12,4 +12,6 @@ If you then select the specific CT file to zoom in on radially, or just press **
 
 <img src="https://user-images.githubusercontent.com/22165688/56310751-9c401480-611a-11e9-967b-f745a15e902a.png" />
 
-Note that the radial layout is *zoomed*, meaning that only the zoomed-in portions of the structure are shown in color, with grayed-out sections surrounding the highlighted region. Base pair regions which are too large to display will generate an error when trying to show them with the radial layout viewer. See out [known limitations page](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) for more information on our decision for a maximum subsequence length in the radial layout viewer. Every tenth base is intentionally labeled with the base index as a reference point for users.
+Every tenth base is intentionally labeled with the base index as a reference point for users. You can scale the highlghted section in the radial layout viewer by clicking the **+/-** buttons at the top right corner of the window.
+
+Note that the radial layout is *zoomed*, meaning that only the zoomed-in portions of the structure are shown in color, with grayed-out sections surrounding the highlighted region. Base pair regions which are too large to display will generate an error when trying to show them with the radial layout viewer. See out [known limitations page](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) for more information on our decision for a maximum subsequence length in the radial layout viewer. 
