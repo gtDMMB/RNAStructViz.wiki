@@ -6,7 +6,7 @@
 ## Installation
 
 * [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
-* [Linux and Unix Install From Source](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
+* [Linux and Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
 * [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
 
 ## Core Features
