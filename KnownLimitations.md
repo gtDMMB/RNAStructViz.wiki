@@ -1,4 +1,4 @@
-# A catalog of known limitations of RNAStructViz
+# A catalog of known limitations
 
 This page provides a listing of known limitations of the *RNAStructViz* software for users. These issues are intended to serve as documentation and alert users to potential problems they may run into with our software before they arise in day-to-day usage.
 
