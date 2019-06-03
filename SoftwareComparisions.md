@@ -1,4 +1,4 @@
-# Comparisions of RNAStructViz with related software applications
+# Comparisions with related software
 
 Note that the following table compares the features amongst other software applications with 
 visualization features similar to that of *RNAStructViz*. In the table, the columns denote 
