@@ -20,7 +20,7 @@ This should help us to keep a working list of the long list of WIKI pages that s
 | **Misc** |---|---|---|
 | [Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)  |   | :grey_question:  |   |
 | [Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)  |   |  :grey_question: |   |
-| [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)  |   | :grey_question:  |   |
+| [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)  |  :heavy_check_mark: | :grey_question:  |  |
 | [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)  |   | :grey_question:  |   |
 | [Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)  | :heavy_check_mark:  | :grey_question:  |   |
 |---|---|---|---|
