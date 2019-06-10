@@ -11,19 +11,6 @@ Anna Panlilio,
 [Maxie D. Schmidt](https://github.com/maxieds), and 
 [shelswenson](https://github.com/shelswenson). 
 
-## Historical and recent improvements
-
-The software application has it's historical origin beginning in approximately 2012 with the coding efforts by [Stephen Chenney](https://github.com/schenney) (now of *Google* software engineering fame). More recently through funding available at Georgia Tech, we have made a number of improvements to the historical source for the project and added a new (relatively) feature-rich UI into the mix which older users are now free to appreciate and re-install. 
-
-Our philosophy on open source software development as a group is to produce quality software projects with unique applications at the intersection of discrete math and biology. RNAStructViz is no exception to our list of source-based offerings on GitHub (see the [gtDMMB organization homepage](https://github.com/gtDMMB)). Key benefits underlying the use of our program for structure comparisons and graphical visualizations include the points outlined in our upcoming (draft pending) [application note](https://github.com/gtDMMB/RNAStructViz/wiki/ApplicationNotes). 
-Additionally, recent funding of graduate student work at GA Tech by Christine Heitsch's group have allowed us to significantly improve the historical feature set boasted by RNAStructViz. 
-
-Through the recent work of [Maxie D. Schmidt](https://github.com/maxieds) and [Anna E. Kirkpatrick](https://github.com/annakirkpatrick) in particular over 2018-2019, we have been able to substantially modernize the formerly stock code base for the application and provide a working source for the program which easily compiles (installs) on most modern Unix-based operating systems. Improvements to the application in this direction include better graphics rendering support, customizable user themes and artwork, configuration file based memory of user preferences, a *&lt;CTRL&gt;+A* keyboard shortcut option to select from a massive directory of prospective CT files, and a few readability improvements for would-be "hackers" of our source code.
-
-## Active publications and collaborator credits
-
-Additionally, as a professionally funded academic reasearch group, we are of course also interested in disseminating information about our new work in peer-reviewed outlets. This application in particular is the subject of an application note (*draft currently under active revision*) which we will have submitted to [*Bioinformatics*](https://academic.oup.com/bioinformatics/) in the spring of 2019. Full credits for the software including a list of all historically active contributors to the source code and grant funds which have recently allowed us to expand support for the application are available [here](https://github.com/gtDMMB/RNAStructViz/wiki/Credits). 
-
 ## Funding sources supporting the development of this software
 
 ## External contributions, icons and artwork employed in constructing this software
