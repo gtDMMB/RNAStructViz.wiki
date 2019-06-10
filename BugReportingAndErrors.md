@@ -1,6 +1,6 @@
 # Submitting bug reports and feature requests
 
-We strive to keep the most current releases of our software bug and error free. Even so, new user test cases and untested platforms may lead to errors for some users. We also recognize that some users may have requests for new features to improve *RNAStructViz*. The next instructions provide users with a recommended format for informing our developers about errors users experience with the application and for submitting feature requests to improve *RNAStructViz*. 
+We catalog bug reports and feature requests on out GitHub [issues page](https://github.com/gtDMMB/RNAStructViz/issues).
 
 ## Before submitting a new issue
 
