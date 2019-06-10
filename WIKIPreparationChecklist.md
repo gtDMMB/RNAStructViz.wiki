@@ -18,9 +18,9 @@ This should help us to keep a working list of the long list of WIKI pages that s
 | [Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)  |   |  :grey_question: |   |
 | [User Themes and Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)  |   | :grey_question:  |   |
 | **Misc** |---|---|---|
-| [Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)  |   | :grey_question:  |   |
-| [Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)  |   |  :grey_question: |   |
+| [Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)  | :heavy_check_mark:  | :grey_question:  |   |
+| [Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)  | :heavy_check_mark:  |  :grey_question: | Still need a list of funding sources and grants.  |
 | [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)  |  :heavy_check_mark: | :grey_question:  |  |
-| [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)  |   | :grey_question:  |   |
+| [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)  | :heavy_check_mark:  | :grey_question:  |   |
 | [Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)  | :heavy_check_mark:  | :grey_question:  |   |
 |---|---|---|---|
