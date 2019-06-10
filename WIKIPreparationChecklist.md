@@ -1,5 +1,7 @@
 # WIKI preparation checklist
 
+This should help us to keep a working list of the long list of WIKI pages that still need to be edited. Note that a complete listing of expressive emojis can be found [here](https://gist.github.com/rxaviers/7360908) for adding comments.
+
 | WIKI Page | Maxie's edits complete  | Christine approves  | Comments and editing notes |
 |---|---|---|---| 
 | [RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)   |   | :grey_question:  |   |
