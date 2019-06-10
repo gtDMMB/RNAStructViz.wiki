@@ -20,7 +20,3 @@ CAAAAGCACCAGGGGUGCUUGAACCAGGAUAGCCUGCGAAAAGGCGGGCUAUCCGGGACCAGGCUGAGAAAGUCCCUUUG
 .....((((((((((((((((..((.(((((((((((......)))))))))))))...))))).......)))))).....((((..((((......))))..))))..).))))............	-51.9	6 116 4, 10 111 1, 11 77 6, 17 64 5, 24 56 2, 27 54 11, 83 108 4, 89 102 4, 
 ...((((((((((((.(((((..((.(((((((((((......))))))))))).))..)))))........))))).....((((..((((......))))..))))..).))))..))........	-48.8	4 120 2, 6 116 4, 10 111 1, 11 77 5, 17 64 5, 24 57 2, 27 54 11, 83 108 4, 89 102 4, 
 ```
-
-## Notes on generating sequence sample data in this format 
-
-This section is to be forthcoming. The *RNAstructure* suite of tools outputs related sequence data. We will document for users briefly how to use this application to create *RNAStructViz*-compatible sequence data which can be loaded as any other supported files at runtime. 
