@@ -1,26 +1,19 @@
 # WIKI preparation checklist
 
-## Main Menu
-
-| WIKI Page | Maxie's edits complete  | Christine approves  | 
+| WIKI Page | Maxie's edits complete  | Christine approves  | Comments |
 |---|---|---|
-| [RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)   |   |   |
-| [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)  |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-
-
-### Installation
-
-* [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
-* [Linux and Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
-* [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
-
-### Core Features
+| [RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)   |   |   |   |
+| [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)  |   |   |   |
+| [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)  |   |   |   |
+| [Linux and Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)  |   |   |   |
+| [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)  |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
 
 * [Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)
 * [CT File Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer)
