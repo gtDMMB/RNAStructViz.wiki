@@ -2,7 +2,7 @@
 
 ## Default: Using standardized Homebrew install procedure only
 
-A good reference for *Homebrew* on a Mac is this [FAQ](https://docs.brew.sh/FAQ). 
+A good reference for Homebrew on a Mac is this [FAQ](https://docs.brew.sh/FAQ). 
 Note that the following command *should* be all that you need to run on Mac OSX to install
 ``RNAStructViz``with the userland [Homebrew](https://brew.sh) installed on your machine:
 ```
