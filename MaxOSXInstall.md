@@ -1,4 +1,4 @@
-# Installation procedures on Mac OSX
+# Installation on Mac OSX (10.14.xx)
 
 ## Default: Using standardized Homebrew install procedure only
 
