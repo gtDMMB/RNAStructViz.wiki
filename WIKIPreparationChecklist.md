@@ -11,12 +11,12 @@ This should help us to keep a working list of the long list of WIKI pages that s
 | [Linux and Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)  |   |   :grey_question:  | |
 | [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)  |   | :grey_question:  | 
 | **Core Features** |---|---|---|
-| [Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)  |   | :grey_question:  |   |
-| [CT File Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer)  |   | :grey_question:  |   |
-| [Radial Layout Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer)  |   | :grey_question:  |   |
-| [Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots)  |   |  :grey_question: |   |
-| [Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)  |   |  :grey_question: |   |
-| [User Themes and Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)  |   | :grey_question:  |   |
+| [Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)  | :heavy_check_mark:  | :grey_question:  |   |
+| [CT File Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer)  |  :heavy_check_mark: | :grey_question:  |   |
+| [Radial Layout Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer)  |  :heavy_check_mark: | :grey_question:  |   |
+| [Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots)  | :heavy_check_mark:  |  :grey_question: |   |
+| [Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)  | :heavy_check_mark:  |  :grey_question: |   |
+| [User Themes and Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)  |  :heavy_check_mark: | :grey_question:  |   |
 | **Misc** |---|---|---|
 | [Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)  | :heavy_check_mark:  | :grey_question:  |   |
 | [Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)  | :heavy_check_mark:  |  :grey_question: | Still need a list of funding sources and grants.  |
