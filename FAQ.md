@@ -1,4 +1,4 @@
-# RNAStructViz Frequently Asked Questions
+# Frequently Asked Questions
 
 ## Installation FAQ
 
@@ -12,17 +12,17 @@ Please see the [first run instructions](https://github.com/gtDMMB/RNAStructViz/w
 
 ### Are installs of RNAStructViz supported on Windows? 
 
-No. Unfortunately none of our developers work on the Windows platform, and FLTK, our windowing toolkit, is still difficult to install on Windows. If you do manage to get a [from-source install]() working on Windows, please email us at [gtdmmb@gatech.edu](mailto:gtdmmb@gatech.edu), or [post a new issue](https://github.com/gtDMMB/RNAStructViz/issues) to document the procedure for other users. 
+No. Unfortunately none of our developers work on the Windows platform, and FLTK, our windowing toolkit, is still difficult to install on Windows. If you do manage to get a [from-source install]() working on Windows, please email us at [gtdmmb@gatech.edu](mailto:gtdmmb@gatech.edu), or [post a new issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) to document the procedure for other users. 
 
 ## Core features FAQ
 
 ### What input formats for RNA secondary structures does RNAStructViz support? 
 
-We support [CT files](https://rna.urmc.rochester.edu/Text/File_Formats.html#CT) and [DOT (Dot Bracket) files](https://rna.urmc.rochester.edu/Text/File_Formats.html#DotBracket). These are the two most standard text-only, non-proprietary file formats which encode enough information for us to operate on. Unfortunately, the [FASTA file format](https://rna.urmc.rochester.edu/Text/File_Formats.html#FASTA) does not contain the base pairing data we need for *RNAStructViz*. 
+We support [CT files](https://rna.urmc.rochester.edu/Text/File_Formats.html#CT), [DOT (Dot Bracket) files](https://rna.urmc.rochester.edu/Text/File_Formats.html#DotBracket) and a custom hybrid [Helix Triple Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat) which is similar to the output format of many sampling programs. These are the two most standard text-only, non-proprietary file formats which encode enough information for us to operate on. Unfortunately, the [FASTA file format](https://rna.urmc.rochester.edu/Text/File_Formats.html#FASTA) does not contain the base pairing data we need for *RNAStructViz*. 
 
 ### Why is feature 'XYZ' limited when I try to use it? 
 
-Check the [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) page first to see if this is documented. Otherwise consider asking the developers a question by sending email to [gtdmmb@gatech.edu](mailto:gtdmmb@gatech.edu), or [posting a new issue](https://github.com/gtDMMB/RNAStructViz/issues). 
+Check the [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) page first to see if this is documented. Otherwise consider asking the developers a question by sending email to [gtdmmb@gatech.edu](mailto:gtdmmb@gatech.edu), or [posting a new issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors). 
 
 ## Miscellaneous questions FAQ
 
