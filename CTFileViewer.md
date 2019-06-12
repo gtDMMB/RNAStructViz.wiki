@@ -1,6 +1,6 @@
-# Documentation for the RNAStructViz CT text file viewer
+# The Built-in CT text file viewer
 
-Open up a user chosen list of CT files for your organisms and relevant structure CT sampled data as detailed at the top of [this page](https://github.com/gtDMMB/RNAStructViz/wiki/GraphicalArcViz) documenting usage of the *(Arc) Diagram Window*. Once this is done, and you have clicked on / selected an organism to view on the right-hand-side of the application window, notice that there is now a list of CT-file-level structures which are all associated with this same (single) organism you have chosen (see below): 
+Open up a user chosen list of CT files for your organisms and relevant structure CT sampled data as detailed at the top of [this page](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams) documenting usage of the *(Arc) Diagram Window*. Once this is done, and you have clicked on / selected an organism to view on the right-hand-side of the application window, notice that there is now a list of CT-file-level structures which are all associated with this same (single) organism you have chosen (see below): 
 
 <img src="https://user-images.githubusercontent.com/22165688/51630914-4db71b80-1f19-11e9-9d01-187839dc7900.png" /> 
 
