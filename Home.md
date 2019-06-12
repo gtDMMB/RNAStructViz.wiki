@@ -2,16 +2,16 @@
 
 ## Installation quick links
 
-* Mac OSX 10.14 Homebrew installer instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall#default-using-brew)
-* Linux / BSD / Unix platform instructions for from-source installs are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) 
-* Specific Mac OSX from-source installation instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall#from-source)
-* Caveats for the unsupported Windows 10 platform users are explained [here](https://github.com/gtDMMB/RNAStructViz/wiki/ShortAddendumForWindowsUsers)
+* :apple: Mac OSX 10.14 Homebrew installer instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall#default-using-brew)
+* :penguin: Linux / BSD / Unix platform instructions for from-source installs are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) 
+* :page_with_curl: Specific Mac OSX from-source installation instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall#from-source)
+* :paperclip: Caveats for the unsupported Windows 10 platform users are explained [here](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#are-installs-of-rnastructviz-supported-on-windows)
 
 ## Core features overview
 
 We provide the following links to documentation on the **core** features and functionality of this application: 
 
-1. [**RNA secondary structure visualization**](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams). Generate arc diagrams comparing up to three secondary structures using color and transparency. Also includes an export tool allowing generated images to be saved to disk for later use. [Screenshot](https://user-images.githubusercontent.com/22165688/51638708-181c2d80-1f2d-11e9-8357-d227c4815993.png).
+1. [**RNA secondary structure visualization**](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams). Generate arc diagrams comparing up to three secondary structures using color and transparency. Also includes an export tool allowing generated images to be saved to disk for later use. 
 2. [**Statistics comparing multiple predicted structures**](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow). Given a reference structure, compare multiple predictions on the same sequence by calculating statistics including number of true positives, false positives, false negatives, sensitivity, selectivity, and positive values. Also generates ROC plots and allows exporting of computed statistics in plain text format. 
 3. [**Full CT file viewer with highlighing**](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer). View CT files, with color coding, without leaving RNAStructViz.
 4. [**Limited radial layout viewer**](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer). View a selected version of the radial layout for a structure.
@@ -19,7 +19,7 @@ We provide the following links to documentation on the **core** features and fun
 
 ## Getting more support
 
-Bug reports, feature requests, and general support inquiries may be posted in the GitHub [issues threads](https://github.com/gtDMMB/RNAStructViz/issues) which we track for the project. The developers and our [gtDMMB group](https://github.com/gtDMMB) as a whole will try to keep up with the requests users submit and archive here. Any requests for missing, or confusing documentation, associated with our current WIKI site should also be posted as a new issue in this forum or reported by contacting one of the core developers listed in the footer information on this page. 
+Bug reports, feature requests, and general support inquiries may be posted in the GitHub [issues threads](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) which we track for the project. The developers and our [gtDMMB group](https://github.com/gtDMMB) (contact [gtdmmb@gatech.edu](mailto:gtdmmb@gatech.edu)) as a whole will try to keep up with the requests users submit and archive here. Any requests for missing, or confusing documentation, associated with our current WIKI site should also be posted as a new issue in this forum or reported by contacting one of the core developers listed in the footer information on this page. 
 
 
 
