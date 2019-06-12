@@ -1,4 +1,4 @@
-# Installation procedure from source on Linux / BSD Unix variants
+# Installation from source on Linux and Unix
 
 ## Debian-based Linux from source (requires sudo)
 
