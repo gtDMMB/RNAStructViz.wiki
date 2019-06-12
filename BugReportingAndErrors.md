@@ -1,6 +1,6 @@
 # Submitting bug reports and feature requests
 
-We catalog bug reports and feature requests on out GitHub [issues page](https://github.com/gtDMMB/RNAStructViz/issues).
+We catalog bug reports and feature requests on our GitHub [issues page](https://github.com/gtDMMB/RNAStructViz/issues).
 
 ## Before submitting a new issue
 
