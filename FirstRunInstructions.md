@@ -1,6 +1,4 @@
-# Instructions for new users first running RNAStructViz
-
-The following instructions and preference tips are intended as helpful documentation for new users first running and opening *RNAStructViz*. 
+# Instructions for new users
 
 ## Copy sample structures to your home directory 
 
