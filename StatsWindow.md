@@ -1,6 +1,6 @@
-# User documentation for the functional statistics windows in the application
+# Predictive statistics window
 
-Open up a user chosen list of CT files for your organisms and relevant structure CT sampled data as detailed at the top of [this page](https://github.com/gtDMMB/RNAStructViz/wiki/GraphicalArcViz) documenting usage of the *(Arc) Diagram Window*. Next, on the upper right-hand-side partition of the application screen, click on the *Statistics* button to bring up the new *Statistics Window*. To generate statistics for a structure:
+Open up a user chosen list of CT files for your organisms and relevant structure CT sampled data as detailed at the top of [this page](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams) documenting usage of the *(Arc) Diagram Window*. Next, on the upper right-hand-side partition of the application screen, click on the *Statistics* button to bring up the new *Statistics Window*. To generate statistics for a structure:
 
 * Specify a base reference structure (from the drop down menu at the top) 
 * Select a list of comparison structures (from the lower-level checkboxes on the left) 
