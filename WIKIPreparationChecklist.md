@@ -5,9 +5,9 @@ This should help us to keep a working list of the long list of WIKI pages that s
 | WIKI Page | Maxie's edits complete  | Christine approves  | Comments and editing notes |
 |---|---|---|---| 
 | [RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)   |   | :grey_question:  |   |
-| [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)  |   |  :grey_question: |   | 
+| [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)  |  :heavy_check_mark: |  :grey_question: |   | 
 | **Installation** |---|---|---|
-| [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)  |   | :grey_question:  |   | 
+| [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)  | :heavy_check_mark:  | :grey_question:  |   | 
 | [Linux and Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)  |   |   :grey_question:  | |
 | [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)  |   | :grey_question:  | 
 | **Core Features** |---|---|---|
