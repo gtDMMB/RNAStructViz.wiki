@@ -1,4 +1,4 @@
-# Live action screenshots of RNAStructViz
+# Live action screenshots
 
 ## Main window
 
@@ -31,11 +31,4 @@
 <img src="https://user-images.githubusercontent.com/22165688/56460042-5bd6d580-636a-11e9-85b2-d95f0299d45b.png" />
 
 <img src="https://user-images.githubusercontent.com/22165688/56460044-5c6f6c00-636a-11e9-8df8-e45446278587.png" />
-
-## RNAStructViz visual art icons (not live screenshots of the application)
-
-<img src="https://user-images.githubusercontent.com/22165688/53954914-92e87480-40a5-11e9-8231-5b5cbc4e2fd1.png" alt="More RNAStructViz Live User Action Shots!" />
-
-<img src="https://user-images.githubusercontent.com/22165688/54701440-643db580-4b0b-11e9-998a-7f5f3ef73837.png" />
-
 
