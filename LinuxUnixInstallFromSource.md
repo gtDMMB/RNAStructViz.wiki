@@ -1,5 +1,7 @@
 # Installation from source on Linux and Unix (requires sudo)
 
+Users without access to the ``sudo`` command or without the ability to install system packages should see the [local source install notes](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo) for instructions on how to build RNAStructViz in a home directory. All other users on a recent enough Linux or BSD Unix machine can follow the next instructions given below. Mac OSX users choosing a source install method should see [these notes](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) first instead.
+
 ## Debian-based Linux distributions from source preparations
 
 First install the Mesa/GL libs with apt if you do not already have them on your system:
