@@ -7,7 +7,7 @@
 
 * [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
 * [Linux and Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
-* [Local Source Install (No Sudo)](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
+* [Local Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
 * [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
 
 ## Core Features
