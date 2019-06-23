@@ -2,9 +2,17 @@
 
 For those users without ``sudo`` access on their target desktop environment, we provide the next instructions for compiling the dependencies of RNAStructViz starting from source in the user's home directory. The counterpart to this guide [found here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) is intended for Linux and Unix users with access to the ``sudo`` command or with the ability to install system packages. We will minimally require Cairo, FLTK and the ViennaRNA (RNAlib) libraries to be available in the user's home directory to compile RNAStructViz from source. 
 
-## Configuring pkg-config locally
-
 ## A local install of Cairo
+
+Download the libcairo source and build it from scratch using the following commands (this can take a while):
+```
+$ cd ~
+$ wget https://cairographics.org/releases/cairo-1.16.0.tar.xz
+$ tar xf cairo-1.16.0.tar.xz
+$ cd cairo-1.16.0
+$ ./configure --TODO --prefix=`readlink .`
+$ make
+```
 
 ## A local install of FLTK
 
@@ -46,7 +54,6 @@ our FLTK build:
 $ ./configure --enable-cairo --enable-threads
 $ make 
 ```
-That's almost it! 
 
 ### Setting export variables
 
@@ -56,11 +63,29 @@ export the following variable:
 $ export FLTKCONFIG=$(readlink -f ./bin)
 $ export FLTK_INSTALL_DIR=$(readlink -f ./)
 ```
-Finally, continue on to the building ``RNAStructViz`` from source step 
-[below](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource/_edit#completing-the-from-source-install).
 
 ## A local install of ViennaRNA
 
+Run the following commands to download and build ViennaRNA locally:
+```
+$ cd ~
+$ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.13.tar.gz
+$ tar xvzf ViennaRNA-2.4.13.tar.gz
+$ cd ViennaRNA-2.4.13
+$ ./configure --disable-debug --disable-dependency-tracking --prefix=`readlink .`
+$ make
+```
 
+## Configuring pkg-config locally
 
-
+We previously set the export variables ``FLTKCONFIG`` and ``FLTK_INSTALL_DIR``. The way FLTK specifies the paths for its libraries and include files to be used as dependencies by other software is a pathological case. Luckily, both Cairo and Vienna (RNAlib) use the more standard ``pkg-config`` to accomplish the same task. This means that we do not need special cases to handle custom locations for the configuration files of these two libraries in the RNAStructViz *Makefile*. We do need to append the relevant entries to the ``PKG_CONFIG_PATH`` environment variable so that ``pkg-config`` can provide the correct local locations for the compile and link time paths in the *Makefile*. The following commands show the locations of these files in our home directory installations of the libraries:
+```
+$ ls -l ~/ViennaRNA-2.4.13/RNAlib2.pc
+$ ls -l ~/CairoTODO/TODO.pc
+```
+Now we need only set the ``PKG_CONFIG_PATH`` variable to include these paths:
+```
+$ export PKG_CONFIG_PATH="`readlink ~/CAIROTODO`:`readlink ~/ViennaRNA-2.4.13`:$PKG_CONFIG_PATH"
+```
+Finally, continue on to the building RNAStructViz from source step from the 
+[sudoers install guide](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource/_edit#completing-the-from-source-install).
