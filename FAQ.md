@@ -29,7 +29,7 @@ We support the standard RNA secondary structure formats: [CT file data](https://
 
 ### Can I load multiple structures at once? 
 
-Yes, but each structure must be contained in a separate input file. Users can load multiple files at once using **[SHIFT]** or **[CTRL]** key presses. The bulk of input files are then loaded into the RNAStructViz GUI for viewing where they are grouped into folders by the basic strand, or nucleotide base data associated with each sample. Users can visualize the differences in the secondary structures between these distinct samples of each class using the [arc diagram viewer](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams). Predictive statistics on a group of samples used to compare the structural properties of the RNA samples are computed with the integrated [statistics window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow) in the application. 
+Yes, but each structure must be contained in a separate input file. Users can load multiple files at once using SHIFT or CTRL key presses. The bulk of input files are then loaded into the RNAStructViz GUI for viewing where they are grouped into folders by the basic strand, or nucleotide base data associated with each sample. Users can visualize the differences in the secondary structures between these distinct samples of each class using the [arc diagram viewer](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams). Predictive statistics on a group of samples used to compare the structural properties of the RNA samples are computed with the integrated [statistics window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow) in the application. 
 
 ### Why doesn't feature 'XYZ' work as expected? 
 
