@@ -23,6 +23,7 @@
 
 * [Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)
 * [Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)
+* [GTBoltzmann File Format](https://github.com/gtDMMB/RNAStructViz/wiki/GTBoltzmannFileFormat)
 * [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)
 * [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)
 * [Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)
