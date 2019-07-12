@@ -5,7 +5,8 @@
 The sample CT and DOT files shipped with RNAStructViz are available in ``${INSTALLATION-PREFIX-DIR}/RNAStructViz/sample_structures/``. On Mac OSX (if you installed with our brew package), you can copy the structures into an easier to find location by running the following commands at your terminal:
 ```
 $ cd ~
-$ cp -R /usr/local/opt/rnastructviz/share/RNAStructViz ./
+$ mkdir -p RNAStructViz
+$ cp -R /usr/local/opt/rnastructviz/sample_structures ./RNAStructViz/
 $ cd RNAStructViz/sample_structures
 $ RNAStructViz
 ```
