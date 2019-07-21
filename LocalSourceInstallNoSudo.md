@@ -17,8 +17,7 @@ $ make
 ## A local install of FLTK
 
 The stock binary install of modern FLTK versions will in all likelihood not have Cairo 
-support enabled by default. We require for parts of the windowing and enhanced drawing 
-routines used in this branch of RNAStructViz. 
+support enabled by default.
 We assume that you will have Mesa / GL, Cairo (see above), etc. along with other dependencies needed on your system to 
 build the FLTK windowing library (*with-cairo support*) on your local system. If this is already the 
 case, the you will not need ``sudo``, or superuser, privileges to install RNAStructViz from source.
