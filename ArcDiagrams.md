@@ -4,7 +4,7 @@ We need to load some CT files (or other supported formats) from the user's compu
 
 <img src="https://user-images.githubusercontent.com/22165688/51630256-b1d8e000-1f17-11e9-9324-b8d3ab3650b5.png" />
 
-To compare two structures in the same arc diagram, they must have the same underlying sequence.
+To compare two structures in the same arc diagram, they must have the same underlying base sequence.
 Generally, we think of a specific sequence as corresponding to a particular organism. The differences in structures corresponding to different pairing data from individual samples.
 
 Select the organism you wish to analyze with RNAStructViz.
@@ -16,7 +16,7 @@ Once you have selected an organism by its folder, the right-hand side of the app
 
 Once you have the right-hand-side menu options displayed, click on the *Diagram* button at the top of the right-hand of the window. 
 
-This will bring up the separate *Diagram Window* which is again schematically depicted in the image below: 
+This will bring up the separate *Diagram Window* which is depicted in the image below: 
 
 <img src="https://user-images.githubusercontent.com/22165688/51638708-181c2d80-1f2d-11e9-8357-d227c4815993.png" />
 
