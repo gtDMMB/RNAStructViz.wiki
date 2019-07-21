@@ -10,7 +10,7 @@ There are basically three routes to installing RNAStructViz on a Mac:
 The route you choose to get RNAStructViz up and running depends on your needs and the capabilities of your system. By far, the most straightforward method to install the software is to use the ``brew`` packages we have prepared for OSX users. Ask yourself the following question: *Should I use a brew install method on my system?* If you already have [Homebrew](http://brew.sh) installed and configured on your box, then the answer is probably "Yes". In fact, this is the recommended install procedure for Mac users. Users who do not have Homebrew installed, but still wish to avoid the longer path of compilation of RNAStructViz from source, will need to consult [these documents](https://docs.brew.sh/Installation) (or [below](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall/_edit#alternate-install-procedure-installing-brew-packages-into-a-users-home-directory)) to first get the ``brew`` package management utility running on their Mac system. 
 
 Unfortunately, due to the particular needs of recent Mac users for compiling the FLTK library, it is not possible to use these ``brew`` formulas on Linux with a working install of ``linux-brew``. 
-Developers who wish to hack and modify the RNAStructViz source code in C++ will need to perform a from-source install of RNAStructViz (at minimum), and possibly its dependencies if they are not already installed on your target system on their Mac. Users who require a local installation without ``sudo`` access or ``brew`` can consult and modify the install procedures for generic Unix systems found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo).
+Developers who wish to hack and modify the RNAStructViz source code in C++ will need to perform a from-source install of RNAStructViz (at minimum), and possibly its dependencies if they are not already installed on your target Mac system. Users who require a local installation without ``sudo`` access or ``brew`` can consult and modify the install procedures for generic Unix systems found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo).
 
 ## Default: Using the Homebrew install procedure
 
@@ -67,7 +67,7 @@ $ brew doctor
 ```
 Install errors or problems that still persist on your Mac OSX 10.14.xx (or above) system can be reported to the developers of RNAStructViz by opening a new [bug report issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors). 
 
-## From source: Mac OSX using Homebrew FLTK (with-cairo) and RNAStructViz from source
+## Mac OSX using Homebrew FLTK (with-cairo) and RNAStructViz from source
 
 ### Prerequisites 
 
