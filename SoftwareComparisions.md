@@ -1,7 +1,7 @@
-# Comparisions with related software
+# Comparisons with related software
 
 The following tables compare the features of other software applications with 
-visualization features similar to that of *RNAStructViz*. In the table, the columns denote 
+visualization features similar to that of RNAStructViz. In the table, the columns denote 
 inclusion of the features listed to the left as rows. We use :heavy_check_mark: to denote that 
 a particular application implements a key feature specification, :x: to denote that an application 
 does not implement a key listed feature, and :wavy_dash: to denote a partial implementation. We also use :boom: to denote partial OS platform support, i.e., Windows support *should work*, but is not confirmed in our tests.
