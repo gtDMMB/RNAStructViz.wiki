@@ -12,6 +12,6 @@ Example screenshots demonstrating what the user should expect to see are shown b
 
 <img src="https://user-images.githubusercontent.com/22165688/51654744-4dde0800-1f67-11e9-802d-7ca33f2a9ceb.png" />
 
-Note that in the *Table* tab, there is an option to export the relevant tabular data directly to *CSV* (comma delimited format) file for later ease of processing by users (cf. the button the the far bottom right in the image below). 
+Note that in the *Table* tab, there is an option to export the relevant tabular data directly to *CSV* (comma delimited format) file via the button the the far bottom right in the image below. 
 
 <img src="https://user-images.githubusercontent.com/22165688/51654745-4e769e80-1f67-11e9-8c7b-853a1902d2a5.png" /> 
