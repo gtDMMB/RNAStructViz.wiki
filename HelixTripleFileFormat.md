@@ -1,6 +1,6 @@
 # Specification of the helix triple file format (*.helix)
 
-The sample helix files input by RNAStructViz are restricted to contain exactly one structure per file. The core components of the file format are as follows (in order):
+The sample helix files input by RNAStructViz are restricted to contain **exactly one structure per file**. The core components of the file format are as follows (in order):
 1. *Header Comment Line:* First line(s) of the file which start with a "&gt;" character are interpreted as ascii text comments which are not a part of the sequence structure or base specifications.
 2. *Sequence Base String:* A string of (uppercase) A/C/G/U characters without spaces or punctuation that specifies the base types of the sequence.
 3. *Helix Triple Data:* All components of a single contiguous helix are expected to be on the same line, though there may be multiple lines in the file specifying helix data. We interpret a helix triple ``(i, j, k)`` to be of the form produced by SFold, which corresponds to there being a set of k contiguous base pairs of the form ``(i, j), (i + 1, j - 1), ..., (i + k - 1, j - k + 1)``. The helix triples all combined together completely specify the secondary structure of the sequence. Helix triples may be given one per line as in 
