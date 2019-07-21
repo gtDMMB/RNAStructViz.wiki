@@ -81,8 +81,7 @@ $ pkg-config --cflags --libs RNAlib2
 ## Completing the from-source install
 
 Now on to building RNAStructViz from source.
-We need to fetch a local copy of the RNAStructViz source code (using the new ``with-cairo`` 
-branch) so that we can build it for ourselves:
+We need to fetch a local copy of the RNAStructViz source code so that we can build it for ourselves:
 ```
 $ cd ~
 $ git clone https://github.com/gtDMMB/RNAStructViz.git
@@ -106,7 +105,7 @@ $ RNAStructViz
 ```
 (**On Mac**)
 ```
-$ echo "alias RNAStructViz=\'$(readlink -f src/RNAStructViz)'" >> ~/.bash_profile
+$ echo "alias RNAStructViz=\'$(greadlink -f src/RNAStructViz)'" >> ~/.bash_profile
 $ source ~/.bash_profile
 $ RNAStructViz
 ```
