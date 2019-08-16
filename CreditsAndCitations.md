@@ -13,6 +13,8 @@ Anna Panlilio,
 
 ## Funding sources supporting the development of this software
 
+The development of RNAStructViz has been in part supported by two grants awarded to Professor Christine Heitsche for her work in the mathematics department at the Georgia Institute of Technology. One of our core developer's contributions to the RNAStructViz source code over the spring and summer terms of 2019 were funded by the [Access Computing](https://www.washington.edu/accesscomputing/) project at the University of Washington in Seattle. We sincerely thank all funding sources for their implied contributions to this software project!
+
 ## External contributions, icons and artwork employed in constructing this software
 
 The images used in ``RNAStructViz``, namely those in the 
