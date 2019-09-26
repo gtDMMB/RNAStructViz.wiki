@@ -16,7 +16,7 @@ See the [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInst
 
 ### Can I install RNAStructViz from source?
 
-Certainly; this is the default method on all non-Mac platforms.  See [Linux/Unix Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) for more information.
+Certainly; this is the default method on all non-Mac platforms.  See [Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) for more information.
 
 ### What about Windows?  
 
