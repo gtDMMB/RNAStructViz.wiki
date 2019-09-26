@@ -8,9 +8,11 @@ Considerable functionality and some very useful features, including the statisti
 
 Recently, GT Math PhD student [Maxie D. Schmidt](https://people.math.gatech.edu/~mschmidt34/) as her "Code goddess" [alter ego](https://github.com/maxieds) took the program to a whole new level, with important contributions from GT ACO PhD student [Anna Kirkpatrick](http://people.math.gatech.edu/~akirkpatrick3/).
 
-## Funding sources supporting the development of this software
+## Funding 
 
-The development of RNAStructViz has been in part supported by two grants awarded to Professor Christine Heitsch in support of her applied research in the mathematics department at the Georgia Institute of Technology. One of our core developer's contributions to the RNAStructViz source code over the spring and summer terms of 2019 were funded by the [Access Computing](https://www.washington.edu/accesscomputing/) project at the University of Washington in Seattle. We sincerely thank all funding sources for their implied contributions to this software project!
+Development of RNAStructViz over the years has been supported in part by three research grants to Christine Heitsch: a [Career Award at the Scientific Interface](https://www.bwfund.org/grant-programs/interfaces-science/career-awards-scientific-interface) from the Burroughs Wellcome Fund as well as NIH R01 GM083621 and NIH R01 GM126554 through the [Joint DMS/NIGMS initiative](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5300).
+
+and by by two grants awarded to Professor Christine Heitsch in support of her applied research in the mathematics department at the Georgia Institute of Technology. One of our core developer's contributions to the RNAStructViz source code over the spring and summer terms of 2019 were funded by the [Access Computing](https://www.washington.edu/accesscomputing/) project at the University of Washington in Seattle. We sincerely thank all funding sources for their implied contributions to this software project!
 
 ## External contributions, icons and artwork employed in constructing this software
 
