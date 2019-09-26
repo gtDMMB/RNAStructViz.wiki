@@ -3,7 +3,7 @@
 ## Authors and contributors to the source code
 
 In alphabetical order: 
-[Stephen Chenney](https://www.linkedin.com/in/stephen-chenney-3a12a06),  
+[Stephen Chenney](https://www.linkedin.com/in/stephen-chenney-3a12a06),
 [Christine Heitsch](https://sites.google.com/site/christineheitsch/), 
 [Anna Kirkpatrick](https://github.com/annakirkpatrick), 
 [Chris Mize](https://github.com/themize), 
