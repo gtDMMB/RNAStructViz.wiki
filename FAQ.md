@@ -4,11 +4,17 @@
 
 ### What platforms are supported?
 
-We support RNAStructViz installs on Mac OSX, Linux, and other modern Unix operating systems. Our support of the Mac platform is limited to the most recent 10.14 release of OSX. We have successfully tested the install process for RNAStructViz on Ubuntu Linux, Linux Mint and CentOS Linux distributions. Given testing and hardware constraints, we are not currently able to test this software on Windows.
+RNAStructViz installs on Mac OSX 10.14, Ubuntu Linux, Linux Mint, and CentOS Linux distributions.
 
-### How do I install RNAStructViz? 
+### What about Windows?  
 
-We have developed a [Homebrew](https://brew.sh) formula on the [gtDMMB organization website](https://github.com/gtDMMB/homebrew-core/tree/master/Formula) which allows users of recent Mac OSX releases to simplify the install process of RNAStructViz. Documentation for the ``brew`` install method on a Mac is found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall). The default method of installation on all other supported platforms is to [compile from source](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource). There are a number of considerations for how users should start with the from-source installations of RNAStructViz. The most important factor is whether you have local administrator privileges (i.e., access to the ``sudo`` command) on the machine you will be using to compile RNAStructViz. 
+Given testing and hardware constraints, we are not currently able to offer this software on Windows.
+
+### Can I install RNAStructViz via [Homebrew](https://brew.sh)? 
+
+Yes!  See the ``brew`` install instructions for [Mac OSX 10.14](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
+
+We have developed a  formula on the [gtDMMB organization website](https://github.com/gtDMMB/homebrew-core/tree/master/Formula) which allows users of recent Mac OSX releases to simplify the install process of RNAStructViz. Documentation for the . The default method of installation on all other supported platforms is to [compile from source](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource). There are a number of considerations for how users should start with the from-source installations of RNAStructViz. The most important factor is whether you have local administrator privileges (i.e., access to the ``sudo`` command) on the machine you will be using to compile RNAStructViz. 
 
 Standard packages from many Linux distributions and BSD variants simplify the installation of dependencies needed to run this software. For those users in a ``sudo``-constrained environment, it is also possible to install the dependency libraries for RNAStructViz including ``libcairo`` and ``fltk`` locally without superuser rights and build the application locally using this setup. Our WIKI pages on the from-source build installation procedures document both methods.
 
