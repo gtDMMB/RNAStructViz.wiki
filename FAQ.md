@@ -12,11 +12,11 @@ Yes!  If you are running OSX 10.14 and [Homebrew](https://brew.sh) is already in
 ```
 $ brew install gtDMMB/core/RNAStructViz
 ```
-See the Mac OSX Install [instructions](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) for more information.
+See the [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) for more information.
 
 ### Can I install RNAStructViz from source?
 
-Certainly; this is the default method on all non-Mac platforms aka [Linux/Unix](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource).
+Certainly; this is the default method on all non-Mac platforms.  See [Linux/Unix Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) for more information.
 
 ### What about Windows?  
 
