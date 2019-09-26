@@ -14,11 +14,11 @@ Development of RNAStructViz over the years has been supported in part by three r
 
 Additional support during spring and summer 2019 was received from the [Access Computing](https://www.washington.edu/accesscomputing/) project at the University of Washington in Seattle. We thank them for their sponsorship!
 
-## External contributions, icons and artwork employed in constructing this software
+## Image credits
 
-The images used in ``RNAStructViz``, namely those in the 
-[with-cairo/src/pixmaps/*.c](https://github.com/gtDMMB/RNAStructViz/tree/with-cairo/src/pixmaps) folder, 
-have been obtained as freeware icons from the [FlatIcon](flaticon.com) site. The first two
+The images in the 
+[with-cairo/src/pixmaps/*.c](https://github.com/gtDMMB/RNAStructViz/tree/with-cairo/src/pixmaps) folder 
+are freeware icons obtained from the [FlatIcon](flaticon.com) site. The first two
 particular icons (see [here](https://www.flaticon.com/free-icon/dna_620410#term=dna&page=1&position=81) and 
 [here](https://www.flaticon.com/free-icon/business-affiliate-network_66585#term=structure&page=1&position=1)) 
 which we have modified from this site which appear in the main application 
