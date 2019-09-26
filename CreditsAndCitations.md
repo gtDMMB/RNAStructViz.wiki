@@ -19,9 +19,9 @@ Additional support during spring and summer 2019 was received from the [Access C
 Freeware icons in the
 [with-cairo/src/pixmaps/*.c](https://github.com/gtDMMB/RNAStructViz/tree/with-cairo/src/pixmaps) folder 
 were obtained from the [FlatIcon](flaticon.com) site, and have been modified in [GIMP](https://www.gimp.org/)to suit our purposes.  Particular credits are due to [Egor Rumyantsev](https://www.flaticon.com/free-icon/settings-work-tool_70367#term=settings&page=1&position=4), [Smashicons](https://www.flaticon.com/free-icon/png_136441#term=png&page=1&position=12) and especially to 
-[Freepik](http://www.freepik.com/) --- 
-[first](https://www.flaticon.com/free-icon/dna_620410#term=dna&page=1&position=81),
+[Freepik](http://www.freepik.com/)  
+([first](https://www.flaticon.com/free-icon/dna_620410#term=dna&page=1&position=81),
 [second](https://www.flaticon.com/free-icon/business-affiliate-network_66585#term=structure&page=1&position=1), 
 [third](https://www.flaticon.com/free-icon/writing_1001371#term=file&page=1&position=3),
 [fourth](https://www.flaticon.com/free-icon/move-to-next_64491#term=right%20arrow&page=1&position=17), and
-[fifth](https://www.flaticon.com/free-icon/links-folder_179#term=directory&page=1&position=10).
+[fifth](https://www.flaticon.com/free-icon/links-folder_179#term=directory&page=1&position=10)).
