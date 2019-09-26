@@ -17,7 +17,7 @@ At minimum, each bug report and/or feature request should be documented as a sep
 
 In general, the more details you can provide, the better. 
 
-## Instructions for gathering bug report data
+## Detailed instructions for gathering bug report data
 
 ### Information to include in a new issue
 
