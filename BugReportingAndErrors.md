@@ -17,10 +17,9 @@ At minimum, each bug report and/or feature request should be documented as a sep
 
 In general, the more details you can provide, the better. 
 
-## Instructions for submitting a new bug report
+## Instructions for gathering bug report data
 
 ### Information to include in a new issue
-Please read on for more information on how to gather this data.
 
 To submit a new bug report please [add a new issue](https://github.com/gtDMMB/RNAStructViz/issues) to our tracking database which includes the following information: 
 1. To help us identify platform and version you are running, execute and report the output of the command: 
