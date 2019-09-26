@@ -6,17 +6,24 @@
 
 RNAStructViz installs on Mac OSX 10.14, Ubuntu Linux, Linux Mint, and CentOS Linux.
 
-### What about Windows?  
-
-Given testing and hardware constraints, we are not currently able to offer this software on Windows.
-
 ### Can I install RNAStructViz on my Mac via [Homebrew](https://brew.sh)? 
 
-Yes!  See the ``brew`` install instructions for [Mac OSX 10.14](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
+Yes!  If you are running OSX 10.14 and Homebrew is already already installed, it should be as simple as:
+```
+$ brew install gtDMMB/core/RNAStructViz
+```
+See the Mac OSX Install [instructions](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) for more information.
 
-We have developed a  formula on the [gtDMMB organization website](https://github.com/gtDMMB/homebrew-core/tree/master/Formula) which allows users of recent Mac OSX releases to simplify the install process of RNAStructViz. Documentation for the . The default method of installation on all other supported platforms is to [compile from source](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource). There are a number of considerations for how users should start with the from-source installations of RNAStructViz. The most important factor is whether you have local administrator privileges (i.e., access to the ``sudo`` command) on the machine you will be using to compile RNAStructViz. 
+### Can I install RNAStructViz from source?
 
-Standard packages from many Linux distributions and BSD variants simplify the installation of dependencies needed to run this software. For those users in a ``sudo``-constrained environment, it is also possible to install the dependency libraries for RNAStructViz including ``libcairo`` and ``fltk`` locally without superuser rights and build the application locally using this setup. Our WIKI pages on the from-source build installation procedures document both methods.
+Certainly; this is the default method on all non-Mac platforms aka [Linux/Unix](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource).
+
+### What about Windows?  
+
+We are unable to provide Windows-specific support at this time, but it may be possible to install from source.  If you succeed, please let us know.  
+
+
+
 
 ### Are there sample RNA secondary structures available for me to explore with this application the first time I run it? 
 
