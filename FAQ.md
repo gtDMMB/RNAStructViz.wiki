@@ -18,9 +18,13 @@ See the [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInst
 
 Certainly; this is the default method on all non-Mac platforms.  See [Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) for more information.
 
+### But what if I don't have `sudo` privileges on my machine?
+
+A local install from source should be possible; see the [specific instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo).
+
 ### What about Windows?  
 
-We are unable to provide Windows-specific support at this time, but it may be possible to install from source.  If you succeed, please let us know.  
+We are unable to provide Windows-specific support at this time, but it just might be possible to install from source.  If you succeed, please [let us know](https://github.com/gtDMMB/RNAStructViz/pulls).  
 
 
 
@@ -29,9 +33,7 @@ We are unable to provide Windows-specific support at this time, but it may be po
 
 Please see the [first run instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions) page for how we recommend new users configure their fresh installs of RNAStructViz. Yes, there are in fact many sources of RNA structure files which are supported by the viewers built into RNAStructViz. Our default installation ships with a directory containing approximately 60-70 sample CT and Dot-Bracket (DOT) files for new users which have been sampled from multiple sources. These files can be viewed with the source code at [this link](https://github.com/gtDMMB/RNAStructViz/tree/master/sample_structures). Other standardized sources such as the [NCBI databases](https://www.ncbi.nlm.nih.gov/) contain sample RNA structures in the input formats we support in RNAStructViz.
 
-### Do you support Windows?
 
-Not specifically. None of our core developers are based on this platform, and FLTK (the lightweight windowing toolkit we use in the application) has a known difficult from-source install procedure on Windows. If you do, however, manage to perform a successful install of RNAStructViz on Windows, we would like to [hear about it](mailto:gtdmmb@gatech.edu) and pass on these install docs to other users of RNAStructViz.
 
 ## Core features FAQ
 
