@@ -8,19 +8,6 @@ All support communication, including wiki edits, is logged on our GitHub [issues
 1. Review relevant documentation including [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations).
 2. Confirm it does not already appear on the [list of open issues](https://github.com/gtDMMB/RNAStructViz/issues).
 
-Please be certain to review all of our relevant documentation on these WIKI pages before submitting a new issue. There is a list of [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) that explains workarounds for common user issues with RNAStructViz. Also, review the [list of open issues](https://github.com/gtDMMB/RNAStructViz/issues) already posted by other users before submitting a new topic to the issues queue for our developers to review. 
-
- On Mac OSX with Homebrew, this can be accomplished by running 
-```
-$ brew update
-$ brew reinstall gtDMMB/core/rnastructviz
-```
-For installations of the software which are compiled from source without an automated package, upgrading to the latest release will require recompiling RNAStructViz [from source](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource): 
-```
-$ git pull origin master
-$ make clean && make
-```
-You may also consider upgrading to the most recent stable versions of the ``libcairo`` and ``fltk`` libraries before recompiling a new version of RNAStructViz. Recent releases of Apple's OSX have been seen to generate software crashes due to conflicts with OS internals and the cycle of ever evolving open source libraries. We provide a development package for FLTK 1.4.x which is not currently included in the official Homebrew sources on Mac to patch known graphics breakage since Mojave.
 
 ## When submitting a new issue
 
