@@ -1,16 +1,16 @@
 # Frequently Asked Questions
 
-## Installation FAQ
+## Installation
 
 ### What platforms are supported?
 
-RNAStructViz installs on Mac OSX 10.14, Ubuntu Linux, Linux Mint, and CentOS Linux distributions.
+RNAStructViz installs on Mac OSX 10.14, Ubuntu Linux, Linux Mint, and CentOS Linux.
 
 ### What about Windows?  
 
 Given testing and hardware constraints, we are not currently able to offer this software on Windows.
 
-### Can I install RNAStructViz via [Homebrew](https://brew.sh)? 
+### Can I install RNAStructViz on my Mac via [Homebrew](https://brew.sh)? 
 
 Yes!  See the ``brew`` install instructions for [Mac OSX 10.14](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
 
