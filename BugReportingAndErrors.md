@@ -1,12 +1,16 @@
 # Bug reports and feature requests
 
-We catalog bug reports and feature requests on our GitHub [issues page](https://github.com/gtDMMB/RNAStructViz/issues).
+All support communication, including wiki documentation edits, is logged on our GitHub [issues page](https://github.com/gtDMMB/RNAStructViz/issues).
 
 ## Before submitting a new issue
 
+0. Update to the most recent [stable release](https://github.com/gtDMMB/RNAStructViz/releases/latest).
+1. Review relevant documentation including [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations).
+2. Confirm it does not already appear on the [list of open issues](https://github.com/gtDMMB/RNAStructViz/issues).
+
 Please be certain to review all of our relevant documentation on these WIKI pages before submitting a new issue. There is a list of [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) that explains workarounds for common user issues with RNAStructViz. Also, review the [list of open issues](https://github.com/gtDMMB/RNAStructViz/issues) already posted by other users before submitting a new topic to the issues queue for our developers to review. 
 
-Make sure to confirm that you are running the most recent [stable release](https://github.com/gtDMMB/RNAStructViz/releases/latest) of RNAStructViz so that your concern is not already addressed by updating to a more recent patched release. On Mac OSX with Homebrew, this can be accomplished by running 
+ On Mac OSX with Homebrew, this can be accomplished by running 
 ```
 $ brew update
 $ brew reinstall gtDMMB/core/rnastructviz
