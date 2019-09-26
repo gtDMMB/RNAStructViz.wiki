@@ -2,12 +2,11 @@
 
 ## Source code development
 
-The original visualization code was written by [Dr. Stephen Chenney](https://www.linkedin.com/in/stephen-chenney-3a12a06) back in early 2011, for in-house use by the gtDMMB group, in collaboration with [Professor Christine Heitsch](https://sites.google.com/site/christineheitsch/).  The primary objective at the time was to compare three RNA secondary structures, e.g. a comparative reference and two different predictions, simultaneously.
+The original visualization code was written by [Dr. Stephen Chenney](https://www.linkedin.com/in/stephen-chenney-3a12a06) back in early 2011, for in-house use by the gtDMMB group, in collaboration with [Professor Christine Heitsch](https://sites.google.com/site/christineheitsch/).  
  
-A great many useful features, including the statistics analysis, were added by Georgia Tech students Anna Panlilio and  
-[Chris Mize](https://github.com/themize) under the direction of [Dr. Shel Swenson](https://github.com/shelswenson) over the course of the next two years.  A snapshot of "version 1.0" as of Fall 2012 is (still available)[http://gtdmmb.github.io/RNAStructViz/]. 
+A great many useful features, including the statistics analysis, were added by Georgia Tech students Anna Panlilio and [Chris Mize](https://github.com/themize) under the direction of [Dr. Shel Swenson](http://www.math.utk.edu/people/bio/Michelle/Swenson) over the course of the next two years.  A snapshot of "version 1.0" as of Fall 2012 is [still available](http://gtdmmb.github.io/RNAStructViz/). 
 
-Recently, GT Math PhD student [Maxie D. Schmidt](https://people.math.gatech.edu/~mschmidt34/) took the program to a whole new level in her "Code goddess" [alter ego](https://github.com/maxieds)), with important contributions from GT ACO PhD student [Anna Kirkpatrick](https://github.com/annakirkpatrick).
+Recently, GT Math PhD student [Maxie D. Schmidt](https://people.math.gatech.edu/~mschmidt34/) took the program to a whole new level in her "Code goddess" [alter ego](https://github.com/maxieds)), with important contributions from GT ACO PhD student [Anna Kirkpatrick](http://people.math.gatech.edu/~akirkpatrick3/).
 
 ## Funding sources supporting the development of this software
 
