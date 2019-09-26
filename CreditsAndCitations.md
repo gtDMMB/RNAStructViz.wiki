@@ -1,10 +1,9 @@
-# Contributions and collaborators to RNAStructViz
+# RNAStructViz Acknowledgements
 
-## Authors and contributors to the source code
+## Source code development
 
-In alphabetical order: 
-[Stephen Chenney](https://www.linkedin.com/in/stephen-chenney-3a12a06),
-[Christine Heitsch](https://sites.google.com/site/christineheitsch/), 
+The original visualization code was written by [Dr. Stephen Chenney](https://www.linkedin.com/in/stephen-chenney-3a12a06) back in early 2011, for in-house use by the gtDMMB group, in collaboration with [Professor Christine Heitsch](https://sites.google.com/site/christineheitsch/).
+ 
 [Anna Kirkpatrick](https://github.com/annakirkpatrick), 
 [Chris Mize](https://github.com/themize), 
 Anna Panlilio, 
