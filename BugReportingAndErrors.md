@@ -1,6 +1,6 @@
 # Bug reports and feature requests
 
-All support communication, including wiki documentation edits, is logged on our GitHub [issues page](https://github.com/gtDMMB/RNAStructViz/issues).
+All support communication, including wiki edits, is logged on our GitHub [issues page](https://github.com/gtDMMB/RNAStructViz/issues).
 
 ## Before submitting a new issue
 
