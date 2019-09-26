@@ -24,7 +24,7 @@ A local install from source should be possible; see the [specific instructions](
 
 ### What about Windows?  
 
-We are unable to provide Windows-specific support at this time, but it just might be possible to install from source.  If you succeed, please [let us know](https://github.com/gtDMMB/RNAStructViz/pulls).  
+We are unable to provide Windows-specific support at this time, but it just might be possible to install from source.  If you succeed, please [let us know](https://github.com/gtDMMB/RNAStructViz/issues).  
 
 
 
