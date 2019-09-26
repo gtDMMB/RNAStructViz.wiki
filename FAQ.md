@@ -6,9 +6,9 @@
 
 RNAStructViz installs on Mac OSX 10.14, Ubuntu Linux, Linux Mint, and CentOS Linux.
 
-### Can I install RNAStructViz on my Mac via [Homebrew](https://brew.sh)? 
+### Can I install RNAStructViz on my Mac via brew? 
 
-Yes!  If you are running OSX 10.14 and Homebrew is already installed, it should be as simple as:
+Yes!  If you are running OSX 10.14 and [Homebrew](https://brew.sh) is already installed, it should be as simple as:
 ```
 $ brew install gtDMMB/core/RNAStructViz
 ```
