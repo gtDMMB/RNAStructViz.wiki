@@ -2,7 +2,7 @@
 
 ## Source code development
 
-The original visualization code was written by [Dr. Stephen Chenney](https://www.linkedin.com/in/stephen-chenney-3a12a06) back in early 2011, for in-house use by the gtDMMB group, in collaboration with [Professor Christine Heitsch](https://sites.google.com/site/christineheitsch/).  
+The original visualization code was written by [Dr. Stephen Chenney](https://www.linkedin.com/in/stephen-chenney-3a12a06) back in early 2011, for in-house use by the [gtDMMB research group](https://github.com/gtDMMB), in collaboration with [Professor Christine Heitsch](https://sites.google.com/site/christineheitsch/).  
  
 Considerable functionality and some very useful features, including the statistics analysis, were added by Georgia Tech students Anna Panlilio and [Chris Mize](https://github.com/themize) under the direction of [Dr. Shel Swenson](http://www.math.utk.edu/people/bio/Michelle/Swenson) over the course of the next two years.  A snapshot of "version 1.0" as of Fall 2012 is [still available](http://gtdmmb.github.io/RNAStructViz/). 
 
