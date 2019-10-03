@@ -6,8 +6,10 @@
 ## Installation
 
 * [Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
-* [Local From Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
-* [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
+* [Local From Source Install (Unix)](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
+* [Mac OSX Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
+* [Mac OSX Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
+* [Mac OSX Install From Source](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
 
 ## Core Features
 
