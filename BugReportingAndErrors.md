@@ -31,7 +31,7 @@ $ RNAStructViz --about
 4. If you are able to take screenshots to document the step-by-step account of how to reproduce the bugs you are reporting, please upload those as attachments to the new issue thread. 
 5. Consider uploading of copies of the CT files you are loading when the error you are reporting occurs. This extra information will allow us to track down the errors ourselves efficiently.
 
-Note that while detailed, a complete terminal dump of the compilation process which leads to an error may not give the most informative view of why you are experiencing this error. Please also do take the time to enter relevant error messages (if any) into a search engine to gather perspective on common software configuration issues before posting a new support request.
+Please also do take the time to enter relevant error messages (if any) into a search engine to gather perspective on common software configuration issues before posting a new support request.
 
 ### Getting even more verbose errors with a debugger
 
