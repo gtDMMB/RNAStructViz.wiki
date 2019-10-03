@@ -26,8 +26,21 @@ A local install from source should be possible; see the [specific instructions](
 
 We are unable to provide Windows-specific support at this time, but it just might be possible to install from source.  If you succeed, please [let us know](https://github.com/gtDMMB/RNAStructViz/issues).  
 
+### I'm suddenly getting unusual library errors or compiler messages building from source. How do I fix this?
 
+If you have successfully installed RNAStructViz before and are suddenly getting strange errors, it's time to upgrade your system libraries and versions of our software to the latest versions. 
 
+On Mac OSX with Homebrew, this can be accomplished by running
+```
+$ brew update
+$ brew reinstall gtDMMB/core/rnastructviz
+```
+For installations of the software which are compiled from source without an automated package, upgrading to the latest release will require recompiling RNAStructViz [from source](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource):
+```
+$ git pull origin master
+$ make clean && make
+```
+You may also consider upgrading to the most recent stable versions of the ``libcairo`` and ``fltk`` libraries before recompiling a new version of RNAStructViz. Recent releases of Apple's OSX have been seen to generate software crashes due to conflicts with OS internals and the cycle of ever evolving open source libraries. We provide a development package for FLTK 1.4.x which is not currently included in the official Homebrew sources on Mac to patch known graphics breakage since Mojave.
 
 ### Are there sample RNA secondary structures available for me to explore with this application the first time I run it? 
 
