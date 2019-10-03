@@ -22,6 +22,11 @@ Certainly; this is the default method on all non-Mac platforms.  See [Linux/Unix
 
 A local install from source should be possible; see the [specific instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo).
 
+### Why are there no DEB binary packages to use with apt for Debian based Linux desktops like Ubuntu? 
+
+Maintaining consistent binary packages that are both up-to-date with the most current software and tested to be bug-free on all possible platform use cases is a difficult task. We have made the decision not to support automated binary packages on Linux -- even though there is a Mac OSX equivalent installer that we do maintain. 
+We have decided to use the most common ``brew`` command packaging of RNAStructViz to save average-case users a lot of installation troubles and woes which we worked out for you in the development cycle. The Mac OSX platform now has Apple-supported system deficiencies that make it suboptimal for developing and compiling new open source software from its source. If you are handy enough with your terminal on a Linux box that you can run Debian-based desktop environments, we assume that you will have no problems with following our detailed installation instructions for compiling RNAStructViz from source on your platform of choice.  
+
 ### What about Windows?  
 
 We are unable to provide Windows-specific support at this time, but it just might be possible to install from source.  If you succeed, please [let us know](https://github.com/gtDMMB/RNAStructViz/issues).  
@@ -41,6 +46,12 @@ $ git pull origin master
 $ make clean && make
 ```
 You may also consider upgrading to the most recent stable versions of the ``libcairo`` and ``fltk`` libraries before recompiling a new version of RNAStructViz. Recent releases of Apple's OSX have been seen to generate software crashes due to conflicts with OS internals and the cycle of ever evolving open source libraries. We provide a development package for FLTK 1.4.x which is not currently included in the official Homebrew sources on Mac to patch known graphics breakage since Mojave.
+
+### Why do the Linux from-source install instructions require building FLTK from scratch instead of using a package manager like apt-get to put these libraries on the system? 
+
+This is a semi-complicated question that has shown up in our user tests. When we were first developing the Linux compatible branches of the historical RNAStructViz source, our tests showed that the FLTK packages available with ``apt`` were broken in one form or another. We also require a non-standard compile option that goes into the FLTK build process to enable core ``libcairo`` support, which we make extensive use of with our graphics processing routines. There is technically an ``apt`` package to install FLTK with ``libcairo`` support enabled, though in our testing it was an unreliable mechanism to get this core functionality enabled on the system.  
+
+The bottom line rule to follow if you encounter from-source installation problems, is that our WIKI pages have default instructions for a reason. If we suggest building FLTK (etc.) from source to be compatible with our usage of that library, there was probably an exceedingly good reason for documenting how to do so in our preliminary testing! Your mileage with a package manager like ``apt`` may vary.
 
 ### Are there sample RNA secondary structures available for me to explore with this application the first time I run it? 
 
