@@ -1,4 +1,4 @@
-# Mac OSX install method with the brew package manager (highly recommended)
+# Mac OSX install method with the brew package manager (highly recommended default)
 
 ## Using the Homebrew install procedure
 
