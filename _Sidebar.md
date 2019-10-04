@@ -1,4 +1,6 @@
-# Main Menu
+# Navigation Quick Links
+
+## Main Menu
 
 * [RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
 * [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
