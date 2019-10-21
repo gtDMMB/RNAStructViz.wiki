@@ -31,8 +31,8 @@ There are several key features of the *Diagram Window*:
 
 ### Other schematic features
 
-The three sets of solid and dashed bars displayed below the drop down menus underneath each selected sample help the user to compare the resepective secondary structures. Consider the following diagram for *C. Elegans*: 
+The three sets of solid and dashed bars displayed below the drop down menus underneath each selected sample help the user to compare the respective secondary structures. Consider the following diagram for *C. Elegans*: 
 
-<img src="https://user-images.githubusercontent.com/22165688/67237136-abc94e80-f418-11e9-8b54-3c7b5851e740.png" />
+<img src="https://user-images.githubusercontent.com/22165688/67243460-927acf00-f425-11e9-9ff9-54939bad5daa.png" />
 
-These bars are color coded according to the same color scheme used to depict the arcs in the main diagram in the center of the screen. If a base type is present in the sample, then a solid line is drawn underneath it. Conversely, if the base type is not present, the line is dotted, or broken to indicate this feature. To the right of all of the bars, there are color coded integers indicating the total numbers of shared bases of each type amongst all samples with solid lines for that color.
+These bars are color coded according to the same color scheme used to depict the arcs in the main diagram in the center of the screen. If a base type (e.g., in 1 or in 1 and 2, etc.) is present in the sample, then a solid line is drawn underneath it. Conversely, if the base type is not present, the line is dotted, or broken to indicate this feature. To the right of all of the bars, there are color coded integers indicating the total numbers of shared bases of each type among all samples with solid lines for that color.
