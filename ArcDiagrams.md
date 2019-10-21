@@ -1,5 +1,7 @@
 # Arc Diagrams for structures
 
+## Loading sample structures into the diagram window
+
 We need to load some CT files (or other supported formats) from the user's computer that we can process with RNAStructViz. The required procedure is illustrated in the screenshot of the application main window shown below:
 
 <img src="https://user-images.githubusercontent.com/22165688/51630256-b1d8e000-1f17-11e9-9324-b8d3ab3650b5.png" />
@@ -20,7 +22,17 @@ This will bring up the separate *Diagram Window* which is depicted in the image 
 
 <img src="https://user-images.githubusercontent.com/22165688/51638708-181c2d80-1f2d-11e9-8357-d227c4815993.png" />
 
+## Key features of the arc diagram window
+
 There are several key features of the *Diagram Window*:
 * The three drop-down menus at the top of the window allow you to select up to three structures to draw and compare. Different colors automatically are assigned to arcs belonging to each subset of the selected structures. These colors are displayed below the drop-down menus. The colors used to highlight these features can be changed via [user preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences).
 * The *Export PNG* button at the upper right of the window allows you to save a copy of your current arc diagram for later reference or inclusion in papers or presentations.
 * The zoom feature is activated by holding down the left mouse button and moving the mouse to enclose the rectangle you would like to magnify. The zoom feature resolution is discussed in our list of [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations).
+
+### Other schematic features
+
+The three sets of solid and dashed bars displayed below the drop down menus underneath each selected sample help the user to compare the resepective secondary structures. Consider the following diagram for *C. Elegans*: 
+
+<img src="https://user-images.githubusercontent.com/22165688/67237136-abc94e80-f418-11e9-8b54-3c7b5851e740.png" />
+
+These bars are color coded according to the same color scheme used to depict the arcs in the main diagram in the center of the screen. If a base type is present in the sample, then a solid line is drawn underneath it. Conversely, if the base type is not present, the line is dotted, or broken to indicate this feature. To the right of all of the bars, there are color coded integers indicating the total numbers of shared bases of each type amongst all samples with solid lines for that color.
