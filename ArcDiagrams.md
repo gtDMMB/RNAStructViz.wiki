@@ -28,11 +28,3 @@ There are several key features of the *Diagram Window*:
 * The three drop-down menus at the top of the window allow you to select up to three structures to draw and compare. Different colors automatically are assigned to arcs belonging to each subset of the selected structures. These colors are displayed below the drop-down menus. The colors used to highlight these features can be changed via [user preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences).
 * The *Export PNG* button at the upper right of the window allows you to save a copy of your current arc diagram for later reference or inclusion in papers or presentations.
 * The zoom feature is activated by holding down the left mouse button and moving the mouse to enclose the rectangle you would like to magnify. The zoom feature resolution is discussed in our list of [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations).
-
-### Other schematic features
-
-The three sets of solid and dashed bars displayed below the drop down menus underneath each selected sample help the user to compare the respective secondary structures. Consider the following diagram for *C. Elegans*: 
-
-<img src="https://user-images.githubusercontent.com/22165688/67243460-927acf00-f425-11e9-9ff9-54939bad5daa.png" />
-
-These bars are color coded according to the same color scheme used to depict the arcs in the main diagram in the center of the screen. If a base type (e.g., in 1 or in 1 and 2, etc.) is present in the sample, then a solid line is drawn underneath it. Conversely, if the base type is not present, the line is dotted, or broken to indicate this feature. To the right of all of the bars, there are color coded integers indicating the total numbers of shared bases of each type among all samples with solid lines for that color.
