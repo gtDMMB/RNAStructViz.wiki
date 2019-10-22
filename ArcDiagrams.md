@@ -25,6 +25,7 @@ This will bring up the separate *Diagram Window* which is depicted in the image 
 ## Key features of the arc diagram window
 
 There are several key features of the *Diagram Window*:
-* The three drop-down menus at the top of the window allow you to select up to three structures to draw and compare. Different colors automatically are assigned to arcs belonging to each subset of the selected structures. These colors are displayed below the drop-down menus. The colors used to highlight these features can be changed via [user preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences).
+* The three drop-down menus at the top of the window allow you to select up to three structures to draw and compare. 
+* Different colors automatically are assigned to arcs belonging to each subset of the selected structures. These colors are displayed below the drop-down menus. (A solid line indicates that arcs of this color belong to the above structure; a dotted line shows that these arcs do not belong to the structure.)  Color-coded integers to the right count arcs of each color. The colors used to highlight these arcs can be changed via [user preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences).
 * The *Export PNG* button at the upper right of the window allows you to save a copy of your current arc diagram for later reference or inclusion in papers or presentations.
 * The zoom feature is activated by holding down the left mouse button and moving the mouse to enclose the rectangle you would like to magnify. The zoom feature resolution is discussed in our list of [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations).
