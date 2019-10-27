@@ -29,5 +29,5 @@
 * [GTBoltzmann File Format](https://github.com/gtDMMB/RNAStructViz/wiki/GTBoltzmannFileFormat)
 * [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)
 * [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)
-* [Sample Structures](https://github.com/gtDMMB/RNAStructViz/wiki/SampleStructures)
+* [Sample Structures (First Run)](https://github.com/gtDMMB/RNAStructViz/wiki/SampleStructures)
 * [Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)
