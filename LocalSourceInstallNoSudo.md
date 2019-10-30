@@ -87,4 +87,4 @@ Now we need only set the ``PKG_CONFIG_PATH`` variable to include these paths:
 $ export PKG_CONFIG_PATH="`readlink ~/cairo-1.16.0/src`:`readlink ~/ViennaRNA-2.4.13`:$PKG_CONFIG_PATH"
 ```
 Finally, continue on to the building RNAStructViz from source step from the 
-[sudoers install guide](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource/_edit#completing-the-from-source-install).
+[sudoers install guide](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource#completing-the-from-source-install).
