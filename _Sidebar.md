@@ -12,6 +12,7 @@
 * [Mac OSX Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
 * [Mac OSX Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
 * [Mac OSX Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
+* [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
 
 ## Core Features
 
@@ -29,5 +30,5 @@
 * [GTBoltzmann File Format](https://github.com/gtDMMB/RNAStructViz/wiki/GTBoltzmannFileFormat)
 * [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)
 * [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)
-* [Sample Structures (First Run)](https://github.com/gtDMMB/RNAStructViz/wiki/SampleStructures)
+* [Sample Structures](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
 * [Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)
