@@ -1,6 +1,15 @@
 # Instructions for new users
 
-## Copy sample structures to your home directory 
+## First-run welcome dialog display
+
+To get users up and running with RNAStructViz, the first time the application runs, it displays a welcome 
+dialog of the following form:
+
+<img src="https://user-images.githubusercontent.com/22165688/67946480-da34ef80-fbb7-11e9-80f7-910c8c982153.png" width="650" />
+
+This dialog can always be accessed again by clicking on the circled help (question mark) button at the top right of the left-hand-side main window pane. The dialog will display every time you start RNAStructViz until you turn off this behavior. Using this welcome dialog screen, you can easily copy the link to to the front page of this WIKI to your desktop clipboard. Users can also skip the manual terminal instructions for copying our set of sample structure files directly into your home directory by clicking a button. When users access the welcome dialog by clicking on the help button at the top of the application window, you will also be able to view a quick-start tour of the features of RNAStructViz by clicking on one of the displayed buttons.
+
+## Copy sample structures to your home directory (manually with a terminal)
 
 The sample CT and DOT files shipped with RNAStructViz are available in ``${INSTALLATION-PREFIX-DIR}/RNAStructViz/sample_structures/`` ([browse the files online](https://github.com/gtDMMB/RNAStructViz/tree/master/sample_structures)). On Mac OSX (if you installed with our brew package), you can copy the structures into an easier to find location by running the following commands at your terminal:
 ```
