@@ -4,9 +4,10 @@ Users without access to the ``sudo`` command or without the ability to install s
 
 ## Debian-based Linux distributions from source preparations
 
-First install the Mesa/GL libs with apt if you do not already have them on your system:
+First install the Mesa/GL and OpenSSL libs (for hashing) 
+with apt if you do not already have them on your system:
 ```
-$ sudo apt-get install libglu1-mesa-dev mesa-common-dev libxinerama-dev
+$ sudo apt-get install libglu1-mesa-dev mesa-common-dev libxinerama-dev libssl-dev
 ```
 If problems with the package names arise, you can try searching for the correct package to install by issuing the following command:
 ```
