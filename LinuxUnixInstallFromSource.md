@@ -4,7 +4,7 @@ Users without access to the ``sudo`` command or without the ability to install s
 
 ## Debian-based Linux distributions from source preparations
 
-First install the Mesa/GL, OpenSSL (for hashing), and Boost libraries  
+First install the [Mesa/GL](https://www.mesa3d.org/download.html), [OpenSSL](https://github.com/openssl/openssl) (for hashing), and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm)  
 with apt if you do not already have them on your system:
 ```
 $ sudo apt-get install libglu1-mesa-dev mesa-common-dev libxinerama-dev libssl-dev libboost1.62-all-dev
