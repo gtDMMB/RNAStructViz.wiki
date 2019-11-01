@@ -25,14 +25,14 @@ We fetch and extract a recent stable version of the FLTK library source (v1.3.x)
 to our local home directory:
 ```
 $ cd ~
-$ wget http://fltk.org/pub/fltk/1.3.4/fltk-1.3.4-2-source.tar.bz2 
-$ if [[ "$(echo $(sha256sum < fltk-1.3.4-2-source.tar.bz2) | sed -e 's/[[:blank:]-]*$//')" == "8cfe7690d70f9a3db5cd88748a82aa7958a9dc7ec3d7e94eef9063e107864150" ]]; then echo "SHA256 SUM OK"; else echo "SHA256 SUM IS MALFORMED ... ABORT!"; fi
-$ tar xjf fltk-1.3.4-2-source.tar.bz2
-$ cd fltk-1.3.4-2
+$ wget https://www.fltk.org/pub/fltk/snapshots/fltk-1.4.x-20191025-4f8e692f.tar.gz
+$ tar xvzf fltk-1.4.x-20191025-4f8e692f.tar.gz
+$ cd fltk-1.4.x-20191025-4f8e692f
 ```
 Now we need to enable the configure-time options which will enable Cairo support by default in 
 our FLTK build: 
 ```
+$ make clean
 $ CPPFLAGS=`pkg-config --cflags libpng` LDFLAGS=`pkg-config --libs libpng` ./configure --enable-cairo --enable-threads --with-x --enable-x11
 $ make
 $ sudo make install 
