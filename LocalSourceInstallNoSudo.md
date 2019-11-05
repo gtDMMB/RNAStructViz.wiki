@@ -2,7 +2,7 @@
 
 For those users without ``sudo`` access on their target desktop environment, we provide the next instructions for compiling the dependencies of RNAStructViz starting from source in the user's home directory. The counterpart to this guide [found here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) is intended for Linux and Unix users with access to the ``sudo`` command or with the ability to install system packages. 
 
-We will minimally require Cairo, FLTK and the ViennaRNA (RNAlib) libraries to be available in the user's home directory to compile RNAStructViz from source. Note that we also assume that you are able to locally install the [OpenSSL](https://github.com/openssl/openssl) (for hashing) and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm) (for portable C++ filesystem operations).
+We will minimally require Cairo, FLTK and the ViennaRNA (RNAlib) libraries to be available in the user's home directory to compile RNAStructViz from source. Note that we also assume that you are able to locally install the [OpenSSL](https://github.com/openssl/openssl) (for string hashing) and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm) (for portable C++ filesystem operations).
 
 ## A local install of Cairo
 
