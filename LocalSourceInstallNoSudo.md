@@ -2,7 +2,7 @@
 
 For those users without ``sudo`` access on their target desktop environment, we provide the next instructions for compiling the dependencies of RNAStructViz starting from source in the user's home directory. The counterpart to this guide [found here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) is intended for Linux and Unix users with access to the ``sudo`` command or with the ability to install system packages. 
 
-We will minimally require Cairo, FLTK and the ViennaRNA (RNAlib) libraries to be available in the user's home directory to compile RNAStructViz from source. Note that we also assume that you are able to locally install the [OpenSSL](https://github.com/openssl/openssl) (for string hashing) and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm) (for portable C++ filesystem operations). The next local install instructions cover the difficult use cases where specialized instructions are needed to install the libraries without ``sudo``. Please [post a new issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) for support if your local use case requires documentation of the install instructions for these libraries.
+We will minimally require Cairo, FLTK and the ViennaRNA (RNAlib) libraries to be available in the user's home directory to compile RNAStructViz from source. Note that we also assume that you are able to locally install the [OpenSSL](https://github.com/openssl/openssl) (for string hashing) and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm) (for portable C++ filesystem operations). The next local install instructions cover the difficult use cases where specialized instructions are needed to install the libraries without ``sudo``. Please [post a new issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) for support if your local use case requires documentation of the install instructions for these additional libraries.
 
 ## A local install of Cairo
 
@@ -40,14 +40,12 @@ output from the previous commands is intended to give the user a good sense if y
 ### Installing FLTK from source
 
 Note that Mac OSX users attempting this local install method should opt for a recent release of the development branch of the FLTK 1.4.x library. The instructions vary somewhat on Apple-based platforms, so on Mac we highly suggest that new users install the [FLTKWithCairo formula](https://github.com/gtDMMB/homebrew-core/blob/master/Formula/fltkwithcairo.rb) using Homebrew to have their FLTK dependencies met (see the [Mac install notes](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)).
-First, we fetch and extract a recent stable version of the FLTK library source (v1.3.x) and extract it 
-to our local home directory:
+First, we fetch and extract a recent stable version of the FLTK library development source (v1.4.x) and extract it to our local home directory:
 ```
 $ cd ~
-$ wget http://fltk.org/pub/fltk/1.3.4/fltk-1.3.4-2-source.tar.bz2 
-$ if [[ "$(echo $(sha256sum < fltk-1.3.4-2-source.tar.bz2) | sed -e 's/[[:blank:]-]*$//')" == "8cfe7690d70f9a3db5cd88748a82aa7958a9dc7ec3d7e94eef9063e107864150" ]]; then echo "SHA256 SUM OK"; else echo "SHA256 SUM IS MALFORMED ... ABORT!"; fi
-$ tar xvjf fltk-1.3.4-2-source.tar.bz2
-$ cd fltk-1.3.4-2
+$ wget https://www.fltk.org/pub/fltk/snapshots/fltk-1.4.x-20191025-4f8e692f.tar.gz
+$ tar xvzf fltk-1.4.x-20191025-4f8e692f.tar.gz
+$ cd fltk-1.4.x-20191025-4f8e692f
 ```
 Now we need to enable the configure-time options which will enable Cairo support by default in 
 our FLTK build: 
@@ -70,9 +68,10 @@ $ export FLTK_INSTALL_DIR=$(readlink -f ./)
 Run the following commands to download and build ViennaRNA locally:
 ```
 $ cd ~
-$ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.13.tar.gz
-$ tar xvzf ViennaRNA-2.4.13.tar.gz
-$ cd ViennaRNA-2.4.13
+$ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.14.tar.gz
+$ tar xvzf ViennaRNA-2.4.14.tar.gz
+$ cd ViennaRNA-2.4.14
+$ make clean
 $ ./configure --disable-debug --disable-dependency-tracking --prefix=`readlink .`
 $ make
 ```
