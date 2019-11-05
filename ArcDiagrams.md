@@ -4,11 +4,14 @@
 
 We need to load some CT files (or other supported formats) from the user's computer that we can process with RNAStructViz. The required procedure is illustrated in the screenshot of the application main window shown below:
 
-<img src="https://user-images.githubusercontent.com/22165688/51630256-b1d8e000-1f17-11e9-9324-b8d3ab3650b5.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68213612-e64ef180-ffa9-11e9-9eb2-96179fad6f3c.png" />
+
+1. Click to load structures from [supported file formats](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#what-input-formats-are-supported).
+2. Loaded structures appear here in folders grouped by base sequence string.
+3. Time saver [configuration options](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences) to speed up loading structures you have already organized from previous sessions of RNAStructViz.
 
 To compare two structures in the same arc diagram, they must have the same underlying base sequence.
 Generally, we think of a specific sequence as corresponding to a particular organism. The differences in structures corresponding to different pairing data from individual samples.
-
 Select the organism you wish to analyze with RNAStructViz.
 RNAStructViz will automatically process the loaded input files and sort them into folders based on the underlying sequence base strands.
 We can select one of these folders by clicking the appropriate button on the lower-left of the image above.
