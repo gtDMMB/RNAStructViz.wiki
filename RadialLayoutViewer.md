@@ -2,7 +2,7 @@
 
 In the same way as we provide a [CT file viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewerDocs) in RNAStructViz, we also provide a limited radial layout viewer which is used to focus on a zoomed region of the structure. This radial layout viewer can be accessed from within the [diagram window](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams) by first zooming in on an inclusive range of bases around the circle:
 
-<img src="https://user-images.githubusercontent.com/22165688/56310662-731f8400-611a-11e9-92ef-d71dd83c0c1d.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68208380-075e1500-ff9f-11e9-9156-43bba81dc91d.png" />
 
 If the user then presses SHIFT+R, this keypress action brings up a dialog like the following: 
 
