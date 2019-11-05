@@ -18,7 +18,7 @@
 
 ## CT text file viewer window
 
-<img src="https://user-images.githubusercontent.com/22165688/56460035-5b3e3f00-636a-11e9-8dae-55977d2953df.png" />
+<img src="https://user-images.githubusercontent.com/22165688/53955100-0e4a2600-40a6-11e9-8ec3-b656fc298042.png" />
 
 ## Statistics window and subtabs
 
