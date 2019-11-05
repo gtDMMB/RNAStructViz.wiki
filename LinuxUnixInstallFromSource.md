@@ -1,11 +1,11 @@
 # Installation from source on Linux and Unix (requires sudo)
 
-Users without access to the ``sudo`` command or without the ability to install system packages should see the [local source install notes](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo) for instructions on how to build RNAStructViz in a home directory. All other users on a recent enough Linux or BSD Unix machine can follow the next instructions given below. Mac OSX users choosing a source install method should see [these notes](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) first instead.
+Users without access to the ``sudo`` command or without the ability to install system packages should see the [local source install notes](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo) for instructions on how to build RNAStructViz in their home directory. All other users on a recent enough Linux or BSD Unix machine can follow the next instructions given below. Mac OSX users choosing a source install method should see [these notes](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) first instead.
 
 ## Debian-based Linux distributions from source preparations
 
 First install the [Mesa/GL](https://www.mesa3d.org/download.html), [OpenSSL](https://github.com/openssl/openssl) (for hashing), and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm)  
-with apt if you do not already have them on your system:
+with ``apt`` if you do not already have them on your system:
 ```
 $ sudo apt-get install libglu1-mesa-dev mesa-common-dev libxinerama-dev libssl-dev libboost1.62-all-dev
 ```
@@ -21,7 +21,7 @@ $ sudo apt-get install libcairo2-dev
 
 ### Installing FLTK from source
 
-We fetch and extract a recent stable version of the FLTK library source (v1.3.x) and extract it 
+We fetch and extract a recent stable version of the FLTK library source (v1.4.x) and extract it 
 to our local home directory:
 ```
 $ cd ~
@@ -37,7 +37,6 @@ $ CPPFLAGS=`pkg-config --cflags libpng` LDFLAGS=`pkg-config --libs libpng` ./con
 $ make
 $ sudo make install 
 ```
-
 
 You can verify that the install was successful by verifying that the following output is sane:
 ```
@@ -59,16 +58,13 @@ we utilize to generate radial layout diagrams in the application:
 ```
 $ sudo apt-get install python3-dev libmpfr6 python-dev
 $ cd ~
-$ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.11.tar.gz
-$ echo "9913fc04a6f2ab380bd492301f9c5a07cfe1b6c9ca437261de03691c3d3d6837" > expectedSHA.diff
-$ echo $(sha256sum < ViennaRNA-2.4.11.tar.gz | sed -e 's/\(^[[:alpha:][:digit:]]*\) .*/\1/') > actualSHA.diff
-$ diff expectedSHA.diff actualSHA.diff
-$ rm *.diff
+$ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.14.tar.gz
 ```
-If the output of the ``diff`` command in the last listing checks out, then we can continue below by installing Vienna and its component library from source:
+We continue below by installing Vienna and its component library from source:
 ```
-$ tar xvzf ViennaRNA-2.4.11.tar.gz
-$ cd ViennaRNA-2.4.11
+$ tar xvzf ViennaRNA-2.4.14.tar.gz
+$ cd ViennaRNA-2.4.14
+$ make clean
 $ ./configure --disable-debug --disable-dependency-tracking --with-python
 $ make
 $ sudo make install
@@ -96,7 +92,7 @@ Now we are ready to build the source:
 ```
 $ make clean && make && make run
 ```
-At this point if all goes well you should have a working copy of the RNAStructViz binary in the src/ directory. Let's make an alias for this command so it's easier to find and use on the system:
+At this point if all goes well you should have a working copy of the RNAStructViz binary in the current working ``src/`` directory. Let's make an alias for this command so it's easier to find and use on the system:
 
 (**On Linux**)
 ```
