@@ -18,7 +18,7 @@ The top several options in the *User Preferences* dialog window should be self-e
 
 It is also possible to customize the colors used to highlight the structural features in the [arc diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams) as seen in the middle section of the image below:
 
-<img src="https://user-images.githubusercontent.com/22165688/59373639-17d3d180-8d18-11e9-80ab-c74d329fd800.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68219878-b8bb7580-ffb4-11e9-948c-addd9b9f1ac8.png" />
 
 ## A visual overview of standard built-in theme defaults 
 
