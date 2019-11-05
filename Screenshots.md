@@ -6,7 +6,7 @@
 
 ## Diagram window and radial layout from zoom window
 
-<img src="https://user-images.githubusercontent.com/22165688/56460036-5bd6d580-636a-11e9-99b5-155d5f3183eb.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68208380-075e1500-ff9f-11e9-9156-43bba81dc91d.png" />
 
 <img src="https://user-images.githubusercontent.com/22165688/56460037-5bd6d580-636a-11e9-9bf7-6135e463789b.png" />
 
