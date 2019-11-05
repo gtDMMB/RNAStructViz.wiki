@@ -21,7 +21,7 @@
 * [Radial Layout Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer)
 * [Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots)
 * [Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
-* [User Themes and Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
+* [Configuration and Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
 
 ## Miscellaneous
 
@@ -33,3 +33,4 @@
 * [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)
 * [Sample Structures](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions#copy-sample-structures-to-your-home-directory)
 * [Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)
+* [User Themes](https://github.com/gtDMMB/RNAStructViz/wiki/Themes)
