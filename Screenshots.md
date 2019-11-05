@@ -14,7 +14,7 @@
 
 ## Configuration settings subwindow
 
-<img src="https://user-images.githubusercontent.com/22165688/56460038-5bd6d580-636a-11e9-8a38-71baa546f3fc.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68219878-b8bb7580-ffb4-11e9-948c-addd9b9f1ac8.png" />
 
 ## CT text file viewer window
 
@@ -22,7 +22,7 @@
 
 ## Statistics window and subtabs
 
-<img src="https://user-images.githubusercontent.com/22165688/56460039-5bd6d580-636a-11e9-83b4-83ce47662f68.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68219877-b8bb7580-ffb4-11e9-9a52-c22dfc1e3fc9.png" />
 
 <img src="https://user-images.githubusercontent.com/22165688/56460040-5bd6d580-636a-11e9-9e03-8573d3c06656.png" />
 
