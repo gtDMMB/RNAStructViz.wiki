@@ -1,9 +1,10 @@
-# Specification of the GTBoltzmann file format (*.gtb)
+# Specification of the Boltzmann file format (*.boltz)
 
 Due to requests by users of RNAStructViz, we have implemented a new (non-standardized) file format which can be used to load sequences within the application (see [issue #41](https://github.com/gtDMMB/RNAStructViz/issues/41)). As with many output formats from utility suites such as [RNAstructure](https://rna.urmc.rochester.edu/RNAstructure.html) and the (now defunct) [GTBoltzmann](http://gtfold.sourceforge.net/), this file format allows users to specify sequence bases and pairing data with helix triples in (i,j,k) notation. The key components of this file format are provided for reference to users as follows: 
 * Optional file comment line (analogous to the standard [CT file formats](https://rna.urmc.rochester.edu/Text/File_Formats.html#CT))
 * Sequence base data, all on a single line
-* Samples of the sequence, one per line, beginning with the pairing data for the sample in the standard [Dot-Bracket format](https://rna.urmc.rochester.edu/Text/File_Formats.html#DotBracket) for specifying pairs
+* Samples of the sequence, one per line, beginning with the pairing data for the sample in the standard [Dot-Bracket format](https://rna.urmc.rochester.edu/Text/File_Formats.html#DotBracket) for specifying pairs 
+* Only up to 20 samples may be specified per file (see [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations))
 
 ## Example of the file format
 
