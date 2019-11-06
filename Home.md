@@ -19,7 +19,7 @@ We provide the following links to documentation on the core features of this app
 
 ## Getting more support
 
-Bug reports, feature requests, and general support inquiries should be posted in a GitHub [issues thread](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors). Any requests for missing, or confusing documentation, associated with our current WIKI site should also be posted as a new issue in this forum or reported by contacting one of the core developers listed in the footer information on this page. 
+Bug reports, feature requests, and general support inquiries should be posted in a GitHub [issues thread](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors). Any requests for missing, or confusing documentation, associated with our current WIKI site should also be posted as a new issue. 
 
 
 
