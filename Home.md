@@ -2,10 +2,10 @@
 
 ## Installation quick links
 
-* :apple: Mac OSX 10.14 Homebrew installer instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall#default-using-brew)
+* :apple: Mac OSX 10.14 Homebrew (a.k.a. brew) installer instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
 * :penguin: Linux / BSD / Unix platform instructions for from-source installs are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) 
-* :page_with_curl: Specific Mac OSX from-source installation instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall#from-source)
-* :paperclip: Caveats for the unsupported Windows 10 platform users are explained [here](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#do-you-support-windows)
+* :page_with_curl: Specific Mac OSX from-source installation instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
+* :paperclip: Caveats for the unsupported Windows 10 platform users are explained [here](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#what-about-windows)
 
 ## Core features overview
 
