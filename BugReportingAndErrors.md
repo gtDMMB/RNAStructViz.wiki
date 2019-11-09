@@ -4,18 +4,18 @@ All support communication, including wiki edits, is logged on our GitHub [issues
 
 ## Before submitting a new issue
 
-0. Update to the most recent [stable release](https://github.com/gtDMMB/RNAStructViz/releases/latest).
+0. Update to the most recent [stable release](https://github.com/gtDMMB/RNAStructViz/releases/latest) (see [these upgrade instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#im-suddenly-getting-unusual-library-errors-or-compiler-messages-building-from-source-how-do-i-fix-this) given in our [FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)).
 1. Review relevant documentation including [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations).
 2. Confirm it does not already appear on the [list of open issues](https://github.com/gtDMMB/RNAStructViz/issues).
 
 
 ## When submitting a new issue
 
-For tracking purposes, it is important to keep communication as granular as possible. 
-
-At minimum, each bug report and/or feature request should be documented as a separate issue. 
-
-In general, the more details you can provide, the better. 
+* For tracking purposes, it is important to keep communication as granular as possible. 
+* At minimum, each bug report and/or feature request should be documented as a separate issue. 
+* In general, the more details you can provide, the better. 
+* For new feature requests, you can skip the instructions below and directly [post a new issue](https://github.com/gtDMMB/RNAStructViz/issues) describing your proposed new feature and why it is a good thing we should add to RNAStructViz
+* For installation questions, please read through the [next section](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors/_edit#detailed-instructions-for-gathering-bug-report-data) so you can provide us with as much information as possible about the state of your install platform and what specific problems you are running into installing RNAStructViz
 
 ## Detailed instructions for gathering bug report data
 
@@ -29,7 +29,7 @@ $ RNAStructViz --about
 2. Any information you can provide us with how you installed our software.
 3. A step-by-step procedure for how we can reproduce the bugs you experience. 
 4. If you are able to take screenshots to document the step-by-step account of how to reproduce the bugs you are reporting, please upload those as attachments to the new issue thread. 
-5. Consider uploading of copies of the CT files you are loading when the error you are reporting occurs. This extra information will allow us to track down the errors ourselves efficiently.
+5. Consider uploading copies of the CT files you are loading when the error you are reporting occurs. This extra information will allow us to track down the errors ourselves efficiently.
 
 Please also do take the time to enter relevant error messages (if any) into a search engine to gather perspective on common software configuration issues before posting a new support request.
 
