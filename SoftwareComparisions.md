@@ -40,7 +40,7 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
 | Supports CT files                     | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                | :wavy_dash: | :wavy_dash: |
-| Supports FASTA files                  | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                | :x: | :x: |
+| Supports FASTA files                  | :x: | :heavy_check_mark: | :x:                | :x:                | :x: | :x: |
 | Supports DOT (Dot Bracket) files      | :wavy_dash:        | :heavy_check_mark: | :x:                | :x: (:heavy_minus_sign:) | :x: | :x: |
 | Supports SEQ (Sequence) files         | :heavy_check_mark: | :question:         | :x:                | :x:                | :x: | :x: |
 | Structure text file viewer included?  | :heavy_check_mark: | :x:                | :x:                | :x:                | :x: | :x: | 
