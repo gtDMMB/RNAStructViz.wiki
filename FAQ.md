@@ -31,6 +31,10 @@ Minimally, we require the [FLTK](https://www.fltk.org/) windowing library (v1.4.
 Maintaining consistent binary packages that are both up-to-date with the most current software and tested to be bug-free on all possible platform use cases is a difficult task. We have made the decision not to support automated binary packages on Linux -- even though there is a Mac OSX equivalent installer that we do maintain. 
 Most Linux users will have no problem following our [detailed installation instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) for compiling RNAStructViz from source.  
 
+### Can I use linux-brew to install RNAStructViz from the gtDMMB brew tap?
+
+Unfortunately, due to the particular needs of recent Mac users for compiling the FLTK library, it is not possible to use these ``brew`` formulas from the [gtDMMB tap](https://github.com/gtDMMB/homebrew-core) on Linux with a working install of ``linux-brew``. 
+
 ### What about Windows?  
 
 We are unable to provide Windows-specific support at this time, but it just might be possible to install from source.  If you succeed, please [let us know](https://github.com/gtDMMB/RNAStructViz/issues).  
