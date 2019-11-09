@@ -2,7 +2,7 @@
 
 ## Prerequisites 
 
-It appears based on recent testing that reasonably modern enough 
+It appears based on recent testing that reasonably modern 
 versions of Mac OSX (>= 10.14.xx) will allow for our libraries and the RNAStructViz 
 source code to be built all with the default ``xcode`` compilers.
 First, some prerequisites from the test machine's ``xcode`` installation. Make sure that 
@@ -20,8 +20,7 @@ InstalledDir: /Library/Developer/CommandLineTools/usr/bin
 ```
 If your output does not match the above, still proceed with the install instructions as small differences are to be expected. 
 We are working to test the install process on as many recent versions of OSX as 
-possible, so your setup may still very well be sufficient to install our required 
-libraries to run the application.
+possible, so your setup may still very well be sufficient.
 
 ## Installing dependencies with Homebrew
 
