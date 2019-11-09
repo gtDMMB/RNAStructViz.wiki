@@ -1,8 +1,8 @@
 # Local source install without sudo
 
-For those users without ``sudo`` access on their target desktop environment, we provide the next instructions for compiling the dependencies of RNAStructViz starting from source in the user's home directory. The counterpart to this guide [found here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) is intended for Linux and Unix users with access to the ``sudo`` command or with the ability to install system packages. 
+For those users without ``sudo`` access on their target desktop environment, we provide instructions for compiling the dependencies of RNAStructViz starting from source in the user's home directory. These [sudo-enabled instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) are intended for Linux and Unix users with access to the ``sudo`` command and with the ability to install system packages. 
 
-We will minimally require Cairo, FLTK and the ViennaRNA (RNAlib) libraries to be available in the user's home directory to compile RNAStructViz from source. Note that we also assume that you are able to locally install the [OpenSSL](https://github.com/openssl/openssl) (for string hashing) and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm) (for portable C++ filesystem operations). The next local install instructions cover the difficult use cases where specialized instructions are needed to install the libraries without ``sudo``. Please [post a new issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) for support if your local use case requires documentation of the install instructions for these additional libraries.
+We will minimally require Cairo, FLTK and the ViennaRNA (RNAlib) libraries to be available in the user's home directory to compile RNAStructViz from source. Note that we also assume that you are able to locally install the [OpenSSL](https://github.com/openssl/openssl) (for string hashing) and [Boost filesystem libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm) (for portable C++ filesystem operations). The next local install instructions cover the difficult use cases where specialized instructions are needed to install the libraries without ``sudo``. Please [post a new issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) for support if your local use case requires documentation of the install instructions [OpenSSL](https://github.com/openssl/openssl) or [Boost](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm).
 
 ## A local install of Cairo
 
@@ -21,8 +21,7 @@ $ make
 The stock binary install of modern FLTK versions will in all likelihood not have Cairo 
 support enabled by default.
 We assume that you will have Mesa / GL, Cairo (see above), etc. along with other dependencies needed on your system to 
-build the FLTK windowing library (*with-cairo support*) on your local system. If this is already the 
-case, the you will not need ``sudo``, or superuser, privileges to install RNAStructViz from source.
+build the FLTK windowing library (*with-cairo support*) on your local system.
 If for some reason these dependencies are not met on your Linux system, then we recommend that you 
 contact your system administrator to install these necessary packages for you before proceeding to the 
 next step. You can verify that the appropriate libraries are installed by running the following commands:
@@ -78,7 +77,7 @@ $ make
 
 ## Configuring pkg-config locally
 
-We previously set the export variables ``FLTKCONFIG`` and ``FLTK_INSTALL_DIR``. The way FLTK specifies the paths for its libraries and include files to be used as dependencies by other software is a pathological case. Luckily, both Cairo and Vienna (RNAlib) use the more standard ``pkg-config`` to accomplish the same task. This means that we do not need special cases to handle custom locations for the configuration files of these two libraries in the RNAStructViz *Makefile*. We do need to append the relevant entries to the ``PKG_CONFIG_PATH`` environment variable so that ``pkg-config`` can provide the correct local locations for the compile and link time paths in the *Makefile*. The following commands show the locations of these files in our home directory installations of the libraries:
+We need to append the relevant entries to the ``PKG_CONFIG_PATH`` environment variable so that ``pkg-config`` can provide the correct local locations for the compile and link time paths in the *Makefile*. The following commands show the locations of these files in our home directory installations of the libraries:
 ```
 $ ls -l ~/ViennaRNA-2.4.13/RNAlib2.pc
 $ ls -l ~/cairo-1.16.0/src/cairo.pc
