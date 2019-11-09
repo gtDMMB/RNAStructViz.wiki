@@ -1,4 +1,4 @@
-# 🗺️ Navigation Quick Links
+# 🗺️ Quick Links
 
 ## 💬 Main Menu
 
