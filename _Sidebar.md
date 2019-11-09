@@ -1,36 +1,36 @@
-# Navigation Quick Links
+# 🗺️ Navigation Quick Links
 
-## Main Menu
+## 💬 Main Menu
 
-* [RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
-* [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
+* [🏡 RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
+* [📑 RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
 
-## Installation
+## ⌨️ Installation
 
-* [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
-* [Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
-* [Local From Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
-* [Mac OSX Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
-* [Mac OSX Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
-* [Mac OSX Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
+* [🏃 First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
+* [🖪 Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
+* [🖬 Local From Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
+* [💻 Mac OSX Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
+* [🍺 Mac OSX Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
+* [💽 Mac OSX Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
 
-## Core Features
+## 📜 Core Features
 
-* [Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)
-* [CT File Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer)
-* [Radial Layout Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer)
-* [Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots)
-* [Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
-* [Configuration and Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
+* [📊 Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)
+* [📂 CT File Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer)
+* [🔬 &nbsp;Radial Layout Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer)
+* [💻 Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots)
+* [📈 Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
+* [⚙️ Configuration and Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
 
-## Miscellaneous
+## 📚 Miscellaneous
 
-* [Boltzmann File Format](https://github.com/gtDMMB/RNAStructViz/wiki/BoltzmannFileFormat)
-* [Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)
-* [Command Line Options](https://github.com/gtDMMB/RNAStructViz/wiki/CommandLineOptions)
-* [Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)
-* [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)
-* [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)
-* [Sample Structures](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions#copy-sample-structures-to-your-home-directory)
-* [Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)
-* [User Themes](https://github.com/gtDMMB/RNAStructViz/wiki/Themes)
+* [🗄️ &nbsp;Boltzmann File Format](https://github.com/gtDMMB/RNAStructViz/wiki/BoltzmannFileFormat)
+* [🐞 Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)
+* [💲 Command Line Options](https://github.com/gtDMMB/RNAStructViz/wiki/CommandLineOptions)
+* [👩 Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)
+* [🗄️ &nbsp;Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)
+* [⚠️ &nbsp;Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)
+* [📦 Sample Structures](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions#copy-sample-structures-to-your-home-directory)
+* [📝 Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)
+* [👥 User Themes](https://github.com/gtDMMB/RNAStructViz/wiki/Themes)
