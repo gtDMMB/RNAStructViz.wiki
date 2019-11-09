@@ -6,6 +6,7 @@
 * :penguin: Linux / BSD / Unix platform instructions for from-source installs are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) 
 * :page_with_curl: Specific Mac OSX from-source installation instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
 * :paperclip: Caveats for the unsupported Windows 10 platform users are explained [here](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#what-about-windows)
+* :school: Installation instructions from a user's local home directory, e.g., for sudo-restricted university lab environment, are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
 
 ## Core features overview
 
