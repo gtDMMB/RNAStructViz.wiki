@@ -84,7 +84,7 @@ $ cd ~
 $ git clone https://github.com/gtDMMB/RNAStructViz.git
 $ cd RNAStructViz
 ```
-If you have followed the [above instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource/_edit#installing-fltk-from-source) for installing FLTK from source with ``sudo`` exactly, you can skip the next export variable step. On the other hand, if you previously built FLTK in a local directory using [these instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo), you need to first run:
+If you have followed the [above instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource/_edit#installing-fltk-from-source) for installing FLTK from source with ``sudo`` exactly, you can skip the next export variable step. On the other hand, if you previously built FLTK in a local directory using [these local install instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo), you need to first run:
 ```
 $ export FLTK_INSTALL_DIR=/home/myUserName/path/to/FLTK
 ```
