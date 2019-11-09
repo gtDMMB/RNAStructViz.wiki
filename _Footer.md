@@ -1,5 +1,5 @@
 🧬 *RNAStructViz* has been developed by the Georgia Tech Research Group in Discrete Mathematics and Molecular Biology ([gtDMMB](https://github.com/gtDMMB)) directed by Professor Christine Heitsch.  All support communication, including bug reports, feature requests, wiki edits, and general inquiries, is logged via our [GitHub issues page](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors).   
-<hr/>
+
 <span id="repoStatsLinksBar">
 <b>🛈 Updates (JSON Format):</b>&nbsp; 
 <a href="https://api.github.com/repos/gtDMMB/RNAStructViz/commits?per_page=1">📑 Most Recent Commit Activity</a>&nbsp;|&nbsp; 
