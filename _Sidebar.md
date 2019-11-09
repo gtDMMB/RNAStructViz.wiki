@@ -21,7 +21,7 @@
 * [🔬 &nbsp;Radial Layout Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer)
 * [💻 Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots)
 * [📈 Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
-* [⚙️ Configuration and Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
+* [⚙️ User Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
 
 ## 📚 Miscellaneous
 
