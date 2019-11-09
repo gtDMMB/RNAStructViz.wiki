@@ -1,6 +1,6 @@
 # Installation from source on Linux and Unix (requires sudo)
 
-Users without access to the ``sudo`` command or without the ability to install system packages should see the [local source install notes](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo) for instructions on how to build RNAStructViz in their home directory. All other users on a recent enough Linux or BSD Unix machine can follow the next instructions given below. Mac OSX users choosing a source install method should see [these notes](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) first instead.
+Users without access to the ``sudo`` command or without the ability to install system packages should see the [local source install notes](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo) for instructions on how to build RNAStructViz in their home directory. All other users on a recent enough Linux or BSD Unix machine can follow the instructions given below. Mac OSX users choosing a source install method should see [these notes](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) first instead.
 
 ## Debian-based Linux distributions from source preparations
 
@@ -84,7 +84,7 @@ $ cd ~
 $ git clone https://github.com/gtDMMB/RNAStructViz.git
 $ cd RNAStructViz
 ```
-If you previously built FLTK in a local directory, you need to first run:
+If you have followed the [above instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource/_edit#installing-fltk-from-source) for installing FLTK from source with ``sudo`` exactly, you can skip the next export variable step. On the other hand, if you previously built FLTK in a local directory using [these instructions](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo), you need to first run:
 ```
 $ export FLTK_INSTALL_DIR=/home/myUserName/path/to/FLTK
 ```
@@ -112,3 +112,4 @@ your system by running the following command:
 ```
 $ sudo make install
 ```
+In either case, you can now run RNAStructViz by typing ``RNAStructViz`` in your terminal.
