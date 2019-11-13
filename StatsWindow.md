@@ -8,10 +8,10 @@ Open up a user chosen list of input RNA samples for your organisms and relevant 
 
 Example screenshots demonstrating what the user should expect to see are shown below: 
 
-<img src="https://user-images.githubusercontent.com/22165688/51654743-4dde0800-1f67-11e9-86ba-cecb753fc91c.png" /> 
+<img src="https://user-images.githubusercontent.com/22165688/68755043-ea949380-05d5-11ea-984c-b8adb5c107ed.png" /> 
 
-<img src="https://user-images.githubusercontent.com/22165688/51654744-4dde0800-1f67-11e9-802d-7ca33f2a9ceb.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68755044-ea949380-05d5-11ea-86ed-235944ed92f0.png" />
 
 Note that in the *Table* tab, there is an option to export the relevant tabular data directly to *CSV* (comma delimited format) file via the button the the far bottom right in the image below. 
 
-<img src="https://user-images.githubusercontent.com/22165688/51654745-4e769e80-1f67-11e9-8c7b-853a1902d2a5.png" /> 
+<img src="https://user-images.githubusercontent.com/22165688/68755050-eb2d2a00-05d5-11ea-9120-343b1e40d76b.png" /> 
