@@ -68,7 +68,7 @@ Now you can run the application by typing ``RNAStructViz`` at your terminal.
 After loading structures from file, users can then compare the structures for the selected sequence by performing any of the following operations:
 
 * Generate graphical [arc diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams) to compare the overlap in pairings between up to three structures at once. The arc diagram window also lets users zoom and select consecutive sequences of nucleotides to view in a [radial layout viewer](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer) based on [ViennaRNA](https://www.tbi.univie.ac.at/RNA/).
-* Compute [comparitive statistics](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow) among all structures for the given sequence given a reference structure.
+* Compute [comparative statistics](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow) among all structures for the given sequence given a reference structure.
 * Directly view the secondary structure base pairings in our color-coded integrated [CT-file-style file viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer) (accessed from the lower right-hand-side buttons in the main window).
 * Export loaded samples to CT and DOT Bracket file formats starting from any [input file format](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#what-input-formats-are-supported) RNAStructViz supports from the [CT file viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer) window.
 
