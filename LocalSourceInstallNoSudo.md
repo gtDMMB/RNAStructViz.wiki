@@ -7,7 +7,7 @@ We will minimally require Cairo, FLTK and the ViennaRNA (RNAlib) libraries to be
 ## A local install of Cairo
 
 Download the libcairo source and build it from scratch using the following commands (this can take a while):
-```
+```bash
 $ cd ~
 $ wget https://cairographics.org/releases/cairo-1.16.0.tar.xz
 $ tar xf cairo-1.16.0.tar.xz
@@ -25,7 +25,7 @@ build the FLTK windowing library (*with-cairo support*) on your local system.
 If for some reason these dependencies are not met on your Linux system, then we recommend that you 
 contact your system administrator to install these necessary packages for you before proceeding to the 
 next step. You can verify that the appropriate libraries are installed by running the following commands:
-```
+```bash
 $ pkg-config glu --cflags --libs
 -I/usr/include/libdrm -lGLU -lGL
 $ pkg-config cairo --cflags --libs
@@ -40,7 +40,7 @@ output from the previous commands is intended to give the user a good sense if y
 
 Note that Mac OSX users attempting this local install method should opt for a recent release of the development branch of the FLTK 1.4.x library. The instructions vary somewhat on Apple-based platforms, so on Mac we highly suggest that new users install the [FLTKWithCairo formula](https://github.com/gtDMMB/homebrew-core/blob/master/Formula/fltkwithcairo.rb) using Homebrew to have their FLTK dependencies met (see the [Mac install notes](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)).
 First, we fetch and extract a recent stable version of the FLTK library development source (v1.4.x) and extract it to our local home directory:
-```
+```bash
 $ cd ~
 $ wget https://www.fltk.org/pub/fltk/snapshots/fltk-1.4.x-20191025-4f8e692f.tar.gz
 $ tar xvzf fltk-1.4.x-20191025-4f8e692f.tar.gz
@@ -48,7 +48,7 @@ $ cd fltk-1.4.x-20191025-4f8e692f
 ```
 Now we need to enable the configure-time options which will enable Cairo support by default in 
 our FLTK build: 
-```
+```bash
 $ ./configure --enable-cairo --enable-threads
 $ make 
 ```
@@ -57,7 +57,7 @@ $ make
 
 Next, to tell the RNAStructViz *Makefile* where to find your local install of FLTK, we need to 
 export the following variable:
-```
+```bash
 $ export FLTKCONFIG=$(readlink -f ./bin)
 $ export FLTK_INSTALL_DIR=$(readlink -f ./)
 ```
@@ -65,7 +65,7 @@ $ export FLTK_INSTALL_DIR=$(readlink -f ./)
 ## A local install of ViennaRNA
 
 Run the following commands to download and build ViennaRNA locally:
-```
+```bash
 $ cd ~
 $ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.14.tar.gz
 $ tar xvzf ViennaRNA-2.4.14.tar.gz
@@ -78,12 +78,12 @@ $ make
 ## Configuring pkg-config locally
 
 We need to append the relevant entries to the ``PKG_CONFIG_PATH`` environment variable so that ``pkg-config`` can provide the correct local locations for the compile and link time paths in the *Makefile*. The following commands show the locations of these files in our home directory installations of the libraries:
-```
+```bash
 $ ls -l ~/ViennaRNA-2.4.13/RNAlib2.pc
 $ ls -l ~/cairo-1.16.0/src/cairo.pc
 ```
 Now we need only set the ``PKG_CONFIG_PATH`` variable to include these paths:
-```
+```bash
 $ export PKG_CONFIG_PATH="`readlink ~/cairo-1.16.0/src`:`readlink ~/ViennaRNA-2.4.13`:$PKG_CONFIG_PATH"
 ```
 Finally, continue on to the building RNAStructViz from source step from the 
