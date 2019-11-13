@@ -3,7 +3,7 @@
 ## :arrow_forward: About quick links
 
 * :information_desk_person: [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ): Browse a list of commonly asked questions about the application
-* :runner: [First-time run instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions): A guide of what to expect when running RNAStructViz for the first time
+* :runner: [First-time run instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions): What to expect when running RNAStructViz for the first time
 * :fireworks: [Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots): A visual overview of the GUI application (see also the [themes overview](https://github.com/gtDMMB/RNAStructViz/wiki/Themes))
 
 ## :arrow_forward: Installation quick links
