@@ -42,4 +42,4 @@
 * [⚠️ &nbsp;Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)
 * [📦 Sample Structures](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions#copy-sample-structures-to-your-home-directory-manually-with-a-terminal)
 * [📝 Software Comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions)
-* [🎨 User Themes](https://github.com/gtDMMB/RNAStructViz/wiki/Themes)
+* [🎨 User Themes List](https://github.com/gtDMMB/RNAStructViz/wiki/Themes)
