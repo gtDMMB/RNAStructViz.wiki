@@ -9,7 +9,7 @@ Due to requests by users of RNAStructViz, we have implemented a new (non-standar
 ## Example of the file format
 
 The following example serves as documentation for the new format: 
-```
+```json
 > Sequence file comment goes here
 CAAAAGCACCAGGGGUGCUUGAACCAGGAUAGCCUGCGAAAAGGCGGGCUAUCCGGGACCAGGCUGAGAAAGUCCCUUUGAACCUGAACAGGGUAAUGCCUGCGCAGGGAGUGUGCAGUUUUUUUUUU
 .....((((((((((((((((..((.(((((((((((......))))))))))).))..)))))..)......)))).))..((((..((((......))))..))))....))))............	-49.4	6 116 4, 10 80 2, 12 77 4, 16 67 1, 17 64 5, 24 57 2, 27 54 11, 83 108 4, 89 102 4, 
