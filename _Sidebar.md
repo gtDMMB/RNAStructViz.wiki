@@ -5,7 +5,7 @@
 * [🏡 RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
 * [📑 RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
 * [🏭 Latest Release Tag](https://github.com/gtDMMB/RNAStructViz/releases/latest)
-* [📇&nbsp; Browse Source Code](https://github.com/gtDMMB/RNAStructViz)
+* [🔭&nbsp; Browse Source Code](https://github.com/gtDMMB/RNAStructViz)
 
 ## 🖴 Install by Platform
 
