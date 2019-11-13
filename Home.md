@@ -5,6 +5,7 @@
 * :information_desk_person: [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ): Browse a list of commonly asked questions about the application
 * :runner: [First-run instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions): What to expect when running RNAStructViz for the first time
 * :fireworks: [Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots): A visual overview of the GUI application (see also the [themes overview](https://github.com/gtDMMB/RNAStructViz/wiki/Themes))
+* :collision: [Software comparisons](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions): A feature-by-feature chart of RNA secondary structure comparison applications
 
 ## :arrow_forward: Installation quick links
 
