@@ -23,7 +23,7 @@ All support communication, including wiki edits, is logged on our GitHub [issues
 
 To submit a new bug report please [add a new issue](https://github.com/gtDMMB/RNAStructViz/issues) to our tracking database which includes the following information: 
 1. To help us identify platform and version you are running, execute and report the output of the command: 
-```
+```bash
 $ RNAStructViz --about
 ```
 2. Any information you can provide us with how you installed our software.
@@ -38,7 +38,7 @@ Please also do take the time to enter relevant error messages (if any) into a se
 You can locate the precise [source code](https://github.com/gtDMMB/RNAStructViz) file line numbers where RNAStructViz is failing using the ``gdb`` (on Linux) or ``lldb`` (on Mac) debugger. We will walk you through the procedure of using ``lldb`` on Mac OSX. The steps and commands issued to generate the extra debugging information are the same for ``gdb`` for Linux and other Unix systems using the GNU compiler toolchain. 
 
 1. Launch the debugger with an argument of the program you want to debug:
-```
+```bash
 $ lldb RNAStructViz
 ```
 This will open a sub-shell which has its own command set for debugging the program. 
@@ -47,7 +47,7 @@ This will open a sub-shell which has its own command set for debugging the progr
 
 3. Once the crash has occurred, the *RNAStructViz* GUI should be frozen and you should not be able to enter any new input into the application. Navigate back to the terminal you used to type "*run*". 
 You should see the ``llvm`` debugger shell prompt again. Type "*bt*" at this prompt (*bt* for *backtrace*):
-```
+```sh
 [lldb] bt
 ```
 
