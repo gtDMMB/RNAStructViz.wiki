@@ -18,10 +18,10 @@
 * [📈 Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
 * [⚙️ User Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
 
-### ⌨️ Installation
+### 🖴 Installation
 
 * [🏃 First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
-* [🖪 Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
+* [⌨️&nbsp; Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
 * [🖬 Local From Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
 * [💻 Mac Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
 * [🍺 Mac Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
