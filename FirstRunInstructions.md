@@ -17,7 +17,7 @@ When accessing the welcome dialog by clicking on the help button, you will also 
 The middle button in the welcome (or help) dialog pictured in the [section above](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions/_edit#first-run-welcome-dialog-display) will automatically copy sample structures to your home directory in most cases, thus eliminating the need for the manual terminal copying instructions given below. If you have already copied the sample structures to your home directory with this button, skip ahead to the [next section](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions/_edit#adding-rnastructviz-to-your-terminal-path). 
 
 The sample CT and DOT files shipped with RNAStructViz are available in ``${INSTALLATION-PREFIX-DIR}/RNAStructViz/sample_structures/`` ([browse the files online](https://github.com/gtDMMB/RNAStructViz/tree/master/sample_structures)). On Mac OSX (if you installed with our brew package), you can copy the structures into an easier to find location by running the following commands at your terminal:
-```
+```bash
 $ cd ~
 $ mkdir -p RNAStructViz
 $ cp -R /usr/local/opt/rnastructviz/sample_structures ./RNAStructViz/
@@ -25,14 +25,14 @@ $ cd RNAStructViz/sample_structures
 $ RNAStructViz
 ```
 On Linux and other Unix systems (for users who ran ``sudo make install``), commands to copy the initial sample structures into a working directory inside of the user's home directory are as follows:
-```
+```bash
 $ cd ~
 $ cp -r /usr/local/share/RNAStructViz ./
 $ cd RNAStructViz/sample_structures
 $ RNAStructViz
 ```
 For users with a local install of RNAStructViz built from this ``git`` repository, you can find these sample structures by navigating to the cloned directory and running:
-```
+```bash
 $ cd ~/RNAStructViz/sample_structures/
 $ ../src/RNAStructViz
 ```
@@ -43,13 +43,13 @@ After you copy the sample structure files, re-run RNAStructViz, click the "Load 
 Let's make an alias for this command so it's easier to find and use on the system:
 
 (**On Linux**)
-```
+```bash
 $ echo "alias RNAStructViz=\'$(readlink -f src/RNAStructViz)'" >> ~/.bashrc
 $ source ~/.bashrc
 $ RNAStructViz
 ```
 (**On Mac**)
-```
+```bash
 $ echo "alias RNAStructViz=\'$(greadlink -f src/RNAStructViz)'" >> ~/.bash_profile
 $ source ~/.bash_profile
 $ RNAStructViz
