@@ -9,7 +9,7 @@ RNAStructViz installs on Mac OSX 10.14, Ubuntu Linux, Linux Mint, and CentOS Lin
 ### Can I install RNAStructViz on my Mac via brew? 
 
 Yes!  If you are running OSX 10.14 and [Homebrew](https://brew.sh) is already installed, it should be as simple as:
-```
+```bash
 $ brew install gtDMMB/core/RNAStructViz
 ```
 See the [Mac OSX Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) for more information.
@@ -44,12 +44,12 @@ We are unable to provide Windows-specific support at this time, but it just migh
 If you have successfully installed RNAStructViz before and are suddenly getting strange errors, it's time to upgrade your system libraries and versions of our software to the latest versions. 
 
 On Mac OSX with Homebrew, this can be accomplished by running
-```
+```bash
 $ brew update
 $ brew reinstall gtDMMB/core/rnastructviz
 ```
 For installations of the software which are compiled from source without an automated package, upgrading to the latest release will require recompiling RNAStructViz [from source](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource):
-```
+```bash
 $ git pull origin master
 $ make clean && make
 ```
