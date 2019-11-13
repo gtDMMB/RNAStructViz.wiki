@@ -7,7 +7,7 @@ versions of Mac OSX (>= 10.14.xx) will allow for our libraries and the RNAStruct
 source code to be built all with the default ``xcode`` compilers.
 First, some prerequisites from the test machine's ``xcode`` installation. Make sure that 
 you can at least run the following commands for reference: 
-```
+```bash
 $ which clang
 /usr/bin/clang
 $ which gcc
@@ -25,18 +25,18 @@ possible, so your setup may still very well be sufficient.
 ## Installing dependencies with Homebrew
 
 We need to install some other basic libraries and utilities with the userland 
-[Homebrew](https://brew.sh) already installed on your machine:
-```
+[Homebrew](https://brew.sh) package manager already installed on your machine:
+```bash
 $ brew install cairo pkg-config git coreutils
 $ brew install --build-from-source --verbose gtDMMB/core/fltkwithcairo
 ```
 Now we need to add the new FLTK libraries into our ``PATH``:
-```
+```bash
 $ export PATH="/usr/local/opt/fltkwithcairo/bin:$PATH"
 $ echo $PATH
 ```
 You can check that the install was successful by verifying that the following output is sane:
-```
+```bash
 $ which fltk-config
 /usr/local/opt/fltkwithcairo/bin/fltk-config
 $ fltk-config --use-gl --use-glut --use-forms --use-images --use-cairo --ldstaticflags --cxxflags
