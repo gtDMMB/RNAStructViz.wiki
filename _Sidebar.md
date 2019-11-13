@@ -14,15 +14,6 @@
 
 ## 📖 Navigate by Topic
 
-### ⌨️ Installation
-
-* [🏃 First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
-* [🖪 Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
-* [🖬 Local From Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
-* [💻 Mac Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
-* [🍺 Mac Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
-* [💽 Mac Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
-
 ### 📜 Core Features
 
 * [📊 Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)
@@ -31,6 +22,15 @@
 * [💻 Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots)
 * [📈 Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
 * [⚙️ User Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
+
+### ⌨️ Installation
+
+* [🏃 First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
+* [🖪 Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
+* [🖬 Local From Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
+* [💻 Mac Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
+* [🍺 Mac Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
+* [💽 Mac Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
 
 ### 📚 Miscellaneous
 
