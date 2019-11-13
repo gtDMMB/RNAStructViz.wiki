@@ -1,4 +1,4 @@
-# Related software for RNA secondary structure comparison
+# Software for RNA secondary structure comparison
 
 ## List of related software
 
