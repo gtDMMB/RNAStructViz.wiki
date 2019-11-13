@@ -1,9 +1,11 @@
-# 🗺️ Quick Links
+# 🗺️ WIKI Quick Links
 
-### 💬 Main Menu
+## 💬 Main Menu
 
 * [🏡 RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
 * [📑 RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
+
+## 📖 Navigate by Topic
 
 ### ⌨️ Installation
 
