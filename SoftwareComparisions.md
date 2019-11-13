@@ -1,4 +1,15 @@
-# Comparisons with related software
+# Related software for RNA secondary structure comparison
+
+## List of related software
+
+We compare the following related software for RNA secondary structure comparision includes the following key applications:
+1. [ViennaRNA](https://www.tbi.univie.ac.at/RNA/): Standard command line utility suite and multi-language library
+2. [R-chie](https://www.e-rna.org/r-chie/): Produces various similar forms of arc diagrams for secondary structures (based on the [R language](https://www.r-project.org/about.html))
+3. [VARNA](http://varna.lri.fr/): Java-applet-based viewer of radial layout diagrams for secondary structures
+4. [RNAbows](http://rna.williams.edu/rnabows/): Web interface combining multiple RNA software packages
+5. [Forna](http://rna.tbi.univie.ac.at/forna/): RNA secondary structure visualization using a force directed graph layout
+
+## Feature-by-feature comparison chart
 
 The following tables compare the features of other software applications with 
 visualization features similar to that of RNAStructViz. In the table, the columns denote 
@@ -6,7 +17,7 @@ inclusion of the features listed to the left as rows. We use :heavy_check_mark: 
 a particular application implements a key feature specification, :x: to denote that an application 
 does not implement a key listed feature, and :wavy_dash: to denote a partial implementation. We also use :boom: to denote partial OS platform support, i.e., Windows support *should work*, but is not confirmed in our tests.
 
-## Platform and availability
+### Platform and availability
 
 | Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
@@ -20,7 +31,7 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Ease of install from source (Max / 5) | 3.5                | 4                  | 4                  | 1 | 5 | 5 | 
 | Overall similarity to RNAStructViz    | N/A                | 2                  | 3.5                | 2 | 3.5 | 2.5 | 
 
-## Software usability criteria
+### Software usability criteria
 
 | Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
@@ -35,7 +46,7 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Can compare 4+ structures at once     | :x:                | :x:                | :question:         | :heavy_check_mark: | :x: | :x: | 
 | Allows specialized colorings of structures?  | :wavy_dash:        | :question:         | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: |
 
-## Support of standard text formats for secondary structures
+### Support of standard text formats for secondary structures
 
 | Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
@@ -48,7 +59,7 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Ability to convert to other formats?  | :heavy_check_mark: | :x:                | :x:                | :x:                | :x: | :x: 
 | Ability to edit sequence data?        | :x:                | :question:         | :x:                | :x:                | :heavy_check_mark: |  :heavy_check_mark: |
 
-## Views available in the software and diagram type support
+### Views available in the software and diagram type support
 
 | Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
@@ -59,7 +70,7 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Other diagram types supported         | :x:                | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :question: |
 | Sequence alignment plots?             | :x:                | :question:         | :heavy_check_mark: | :x:                | :question: | :question: |
 
-## Export formatting and saving of critical data
+### Export formatting and saving of critical data
 
 | Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
