@@ -22,13 +22,13 @@
 
 ## Statistics window and subtabs
 
-<img src="https://user-images.githubusercontent.com/22165688/68219877-b8bb7580-ffb4-11e9-9a52-c22dfc1e3fc9.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68755043-ea949380-05d5-11ea-984c-b8adb5c107ed.png" />
 
-<img src="https://user-images.githubusercontent.com/22165688/56460040-5bd6d580-636a-11e9-9e03-8573d3c06656.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68755044-ea949380-05d5-11ea-86ed-235944ed92f0.png" />
 
-<img src="https://user-images.githubusercontent.com/22165688/56460041-5bd6d580-636a-11e9-97d0-7744b25f856f.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68755046-ea949380-05d5-11ea-898a-cb9e5284908a.png" />
 
-<img src="https://user-images.githubusercontent.com/22165688/56460042-5bd6d580-636a-11e9-85b2-d95f0299d45b.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68755047-ea949380-05d5-11ea-880c-eb273944a141.png" />
 
-<img src="https://user-images.githubusercontent.com/22165688/56460044-5c6f6c00-636a-11e9-8df8-e45446278587.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68755048-eb2d2a00-05d5-11ea-9ca4-822788a7230e.png" />
 
