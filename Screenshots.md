@@ -10,7 +10,7 @@
 
 <img src="https://user-images.githubusercontent.com/22165688/68217420-9162a980-ffb0-11e9-8818-37ab0b02d7f3.png" />
 
-<img src="https://user-images.githubusercontent.com/22165688/68219416-f075ed80-ffb3-11e9-9fa9-88fa6130e94b.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68733685-82c65480-05a5-11ea-9ba9-c9cc0184ebdc.png" />
 
 ## Configuration settings subwindow
 
