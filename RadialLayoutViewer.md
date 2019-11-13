@@ -6,11 +6,11 @@ In the same way as we provide a [CT file viewer](https://github.com/gtDMMB/RNASt
 
 If the user then presses SHIFT+R, this keypress action brings up a dialog like the following: 
 
-<img src="https://user-images.githubusercontent.com/22165688/56310663-731f8400-611a-11e9-97e4-c06487d0f8d2.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68733609-31b66080-05a5-11ea-9473-673121efb0e8.png" />
 
 When you select the specific CT file to zoom in on radially, or just press ENTER for the default, this action brings up a radial layout viewer like the following: 
 
-<img src="https://user-images.githubusercontent.com/22165688/56841247-98b73680-685a-11e9-8674-00cf6617c538.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68733513-eb610180-05a4-11ea-8338-c2f05997d63c.png" />
 
 Every tenth base is intentionally labeled with the base index as a reference point for users. Users can scale the highlighted section in the radial layout viewer by clicking the zoom out / in (*&lt;&lt; / &gt;&gt;*) buttons at the top right corner of the window. Pressing the *Reset* button at the top of the window resets the diagram to its original state. This can be useful if successive zoom in-out operations leave the diagram too pixelated for analysis. 
 
