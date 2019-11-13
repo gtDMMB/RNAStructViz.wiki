@@ -1,11 +1,11 @@
 # 🗺️ Quick Links
 
-## 💬 Main Menu
+### 💬 Main Menu
 
 * [🏡 RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
 * [📑 RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
 
-## ⌨️ Installation
+### ⌨️ Installation
 
 * [🏃 First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
 * [🖪 Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
@@ -14,7 +14,7 @@
 * [🍺 Mac Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
 * [💽 Mac Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
 
-## 📜 Core Features
+### 📜 Core Features
 
 * [📊 Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)
 * [📂 CT File Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer)
@@ -23,7 +23,7 @@
 * [📈 Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
 * [⚙️ User Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
 
-## 📚 Miscellaneous
+### 📚 Miscellaneous
 
 * [🗄️ &nbsp;Boltzmann File Format](https://github.com/gtDMMB/RNAStructViz/wiki/BoltzmannFileFormat)
 * [🐞 Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)
