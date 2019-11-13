@@ -4,15 +4,8 @@
 
 * [🏡 RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
 * [📑 RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
-* [🏭 Latest Release Tag](https://github.com/gtDMMB/RNAStructViz/releases/latest)
+* [🏭 Latest Active Release](https://github.com/gtDMMB/RNAStructViz/releases/latest)
 * [🔭&nbsp; Browse Source Code](https://github.com/gtDMMB/RNAStructViz)
-
-## 🖴 Install by Platform
-
-* [🐧&nbsp; Linux Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
-* [🍺 Mac Brew Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
-* [🐚 Mac Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
-* [🐡 Unix Lab Local Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
 
 ## 📖 Navigate by Topic
 
