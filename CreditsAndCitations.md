@@ -18,6 +18,10 @@ Development of RNAStructViz over the years has been supported in part by three r
 
 Additional support during spring and summer 2019 was received from the [Access Computing](https://www.washington.edu/accesscomputing/) project at the University of Washington in Seattle. We thank them for their sponsorship!
 
+## Citations of this software
+
+Citations of this software on the web or in print should reference the [WIKI front page](https://github.com/gtDMMB/RNAStructViz/wiki) for RNAStructViz. 
+
 ## Image credits
 
 Freeware icons re-formatted in the
