@@ -30,7 +30,7 @@
 ### 📚 Miscellaneous
 
 * [Boltzmann File Format](https://github.com/gtDMMB/RNAStructViz/wiki/BoltzmannFileFormat)
-* [Bug Reporting and Errors](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)
+* [Bug Reporting and Feature Requests](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)
 * [Command Line Options](https://github.com/gtDMMB/RNAStructViz/wiki/CommandLineOptions)
 * [Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)
 * [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)
