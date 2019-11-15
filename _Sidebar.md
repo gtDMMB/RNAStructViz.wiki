@@ -13,6 +13,7 @@
 
 * [Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)
 * [CT File Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer)
+* [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
 * [Radial Layout Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer)
 * [Screenshots](https://github.com/gtDMMB/RNAStructViz/wiki/Screenshots)
 * [Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
@@ -20,7 +21,6 @@
 
 ### 🖴 Installation
 
-* [First Run Instructions](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions)
 * [Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
 * [Local From Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
 * [Mac Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
