@@ -61,7 +61,7 @@ Recent releases of Apple's OSX have been seen to generate software crashes due t
 
 This is a semi-complicated question that has shown up in our user tests. We require a non-standard compile option that goes into the FLTK build process to enable core ``libcairo`` support, which we make extensive use of with our graphics processing routines. There is technically an ``apt`` package to install FLTK with ``libcairo`` support enabled, though in our testing it was unreliable.  
 
-## Core features FAQ
+## Core features
 
 ### What input formats are supported? 
 
