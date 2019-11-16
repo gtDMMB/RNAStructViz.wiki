@@ -12,7 +12,7 @@ $ cd ~
 $ wget https://cairographics.org/releases/cairo-1.16.0.tar.xz
 $ tar xf cairo-1.16.0.tar.xz
 $ cd cairo-1.16.0
-$ ./configure --prefix=`readlink .`
+$ ./configure --prefix=`readlink -f .`
 $ make
 ```
 
@@ -74,6 +74,19 @@ $ make clean
 $ ./configure --disable-debug --disable-dependency-tracking --prefix=`readlink .`
 $ make
 ```
+
+<!--## A local install of Boost (Filesystem library)
+
+To download, extract, and build the [Boost library](https://www.boost.org/doc/libs/1_71_0/more/getting_started/unix-variants.html#prepare-to-use-a-boost-library-binary), run the following instructions:
+```
+$ cd ~
+$ wget https://dl.bintray.com/boostorg/release/1.71.0/source/boost_1_71_0.tar.gz
+$ tar xvzf 
+$ cd boost_1_71_0
+$ ./bootstrap.sh --prefix=`readlink -f .` --with-libraries=filesystem,stacktrace
+$ ./b2 link=static && ./b2 headers-->
+```
+
 
 ## Configuring pkg-config locally
 
