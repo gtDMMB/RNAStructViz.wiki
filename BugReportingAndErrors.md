@@ -39,7 +39,10 @@ You can locate the precise [source code](https://github.com/gtDMMB/RNAStructViz)
 
 1. Launch the debugger with an argument of the program you want to debug:
 ```bash
-$ lldb RNAStructViz
+$ lldb /usr/local/opt/rnastructviz/bin/RNAStructViz
+(lldb) target create "/usr/local/opt/rnastructviz/bin/RNAStructViz"
+Current executable set to '/usr/local/opt/rnastructviz/bin/RNAStructViz' (x86_64).
+(lldb) 
 ```
 This will open a sub-shell which has its own command set for debugging the program. 
 
@@ -48,7 +51,7 @@ This will open a sub-shell which has its own command set for debugging the progr
 3. Once the crash has occurred, the *RNAStructViz* GUI should be frozen and you should not be able to enter any new input into the application. Navigate back to the terminal you used to type "*run*". 
 You should see the ``llvm`` debugger shell prompt again. Type "*bt*" at this prompt (*bt* for *backtrace*):
 ```sh
-[lldb] bt
+(lldb) bt
 ```
 
 4. This will print a *backtrace* (or *stack trace*) of the most recent source code line numbers executed to obtain the error. Please copy and paste this backtrace information and post it along with your bug report.
