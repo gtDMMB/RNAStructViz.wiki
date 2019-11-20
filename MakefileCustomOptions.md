@@ -36,6 +36,7 @@ We have implemented some configuration settings in [RNAStructViz/scripts/BuildCo
 #### BuildConfig.cfg : Compile and linking time build configuration settings
 
 DEBUGGING=1
+VERBOSE=1
 OPTLEVEL=0
 DEBUGGING_LEVEL=3
 ECHO_CONFIG_HEADER=0
