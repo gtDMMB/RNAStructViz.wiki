@@ -1,5 +1,12 @@
 # Frequently Asked Questions
 
+## Contents by topic
+
+* [Installation](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ/_edit#installation)
+* [Core features](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ/_edit#core-features) 
+* [Known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ/_edit#known-limitations)
+* [Miscellaneous questions](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ/_edit#miscellaneous-questions)
+
 ## Installation
 
 ### What platforms are supported?
@@ -79,6 +86,8 @@ Yes, but for most of our supported file formats each structure must be contained
 
 Yes! This is a default, easy to locate setting the the [configuration (user preferences) window](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences). You can access this window to change the default location by clicking on the "*User Config*" button in the left-hand-side main window pane (under the label: "*Actions*"). Note that when you navigate to a new directory to select new structure files after clicking on "*Load Files*", or after you export a PNG image or CSV stats output file to a new directory, this corresponding setting is automatically updated so that the search path is the most recently accessed directory. There are distinct settings for the structure search directory and the export file directory, respectively. 
 
+## Known limitations
+
 ### Why doesn't feature 'XYZ' work as expected? 
 
 Check the [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) page first to see if this is documented. If your concern is not listed there, please [post a new issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) to document your problems. Users are also welcome to contact us to communicate issues with their experiences running RNAStructViz, or to request new features in the software.
@@ -86,3 +95,9 @@ Check the [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownL
 ### Why does the zoom box in the diagram window disappear when I refocus the window? 
 
 The zoom box will disappear when the program thinks you are trying to select a new zoom box. To prevent this from happening, refocus the window by clicking on the window title.
+
+## Miscellaneous questions
+
+### What if I do not see an answer to my question in this FAQ?
+
+Be sure to check the full contents of the [main WIKI page](https://github.com/gtDMMB/RNAStructViz/wiki). The topics documented by the WIKI are organized alphabetically by topic on the right-hand-side navigation pane visible on every page. If you still cannot find an answer to your question here, you can post a new thread to our GitHub [issues page](https://github.com/gtDMMB/RNAStructViz/issues). Note that for reporting new bugs that come up in your usage of RNAStructViz, or before requesting new features to be added to future releases of this software, you should first check the [guidelines for posting new issues](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) page. 
