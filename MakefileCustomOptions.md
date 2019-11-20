@@ -1,4 +1,4 @@
-# Targets and hidden environment settings in the Makefile
+# Targets and hidden environment settings supported in the Makefile
 
 ## A listing of all supported make targets in the Makefile
 
@@ -28,3 +28,17 @@ RNAStructViz Makefile hidden options and environment config settings:
   >> STRUCTVIZ_EXTRA_CFLAGS  [exported env variable] : For local installs and local include paths
   >> STRUCTVIZ_EXTRA_LDFLAGS [exported env variable] : For local installs and local library paths
 ```
+
+## A recent sample build config file from the RNAStructViz source
+
+We have implemented some configuration settings in [RNAStructViz/scripts/BuildConfig.cfg](https://github.com/gtDMMB/RNAStructViz/blob/master/scripts/BuildConfig.cfg). In particular, the supported options are reproduced from this file as follows:
+```bash
+#### BuildConfig.cfg : Compile and linking time build configuration settings
+
+DEBUGGING=1
+OPTLEVEL=0
+DEBUGGING_LEVEL=3
+ECHO_CONFIG_HEADER=0
+BRANCH_TYPE_ID=0
+```
+You can modify this file with the appropriate values for your custom build of RNAStructViz (if you require one) before calling ``make`` or ``make run`` to build the source.
