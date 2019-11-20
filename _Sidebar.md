@@ -21,12 +21,12 @@
 
 ### 🖴 Installation
 
+* [Custom Makefile Options](https://github.com/gtDMMB/RNAStructViz/wiki/MakefileCustomOptions)
 * [Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
 * [Local From Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
 * [Mac Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
 * [Mac Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
 * [Mac Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
-* [Makefile Options](https://github.com/gtDMMB/RNAStructViz/wiki/MakefileCustomOptions)
 
 ### 📚 Miscellaneous
 
