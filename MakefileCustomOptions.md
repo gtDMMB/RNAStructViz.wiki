@@ -10,6 +10,7 @@ RNAStructViz Makefile targets and options:
   >> prelims                         : Copy the local build header using a script (called by some targets automatically)
   >> diagnostic                      : Print diagnostic information about the compiler and library source locations
   >> run                             : Build and run RNAStructViz
+  >> run-debug                       : Build and run RNAStructViz in the local debugger
   >> clean                           : Standard target
   >> install                         : (On Linux / Unix, NOT Mac OSX) Install with sudo
   >> profile_mem                     : Debugging target for developers
