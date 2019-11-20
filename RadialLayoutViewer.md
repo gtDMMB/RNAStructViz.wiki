@@ -6,7 +6,7 @@ In the same way as we provide a [CT file viewer](https://github.com/gtDMMB/RNASt
 
 If the user then presses SHIFT+R, this keypress action brings up a dialog like the following: 
 
-<img src="https://user-images.githubusercontent.com/22165688/68733609-31b66080-05a5-11ea-9473-673121efb0e8.png" />
+<img src="https://user-images.githubusercontent.com/22165688/69220455-07374b00-0b43-11ea-87ed-3a44b2da2ace.png" />
 
 When you select the specific CT file to zoom in on radially, or just press ENTER for the default, this action brings up a radial layout viewer like the following: 
 
