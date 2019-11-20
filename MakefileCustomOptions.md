@@ -43,4 +43,4 @@ DEBUGGING_LEVEL=3
 ECHO_CONFIG_HEADER=0
 BRANCH_TYPE_ID=0
 ```
-You can modify this file with the appropriate values for your custom build of RNAStructViz (if you require one) before calling ``make`` or ``make run`` to build the source.
+You can modify this file with the appropriate values for your custom build of RNAStructViz (if you require one) before calling ``make`` or ``make run`` to build the source. Note that in typical fashion, recent versions of ``make`` on Mac OSX break this functionality. Please only attempt to modify the ``BuildConfig.cfg`` values in the source if you are running Linux or another generic Unix (e.g., &ast;BSD) platform.
