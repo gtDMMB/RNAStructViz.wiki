@@ -10,7 +10,6 @@ $ brew install gtDMMB/core/RNAStructViz
 ```
 Note that if you have previously installed an earlier version of RNAStructViz it may be necessary to run the following commands instead to upgrade to the latest release:
 ```bash
-$ brew tap gtDMMB/homebrew-core
 $ brew update
 $ brew reinstall --verbose gtDMMB/core/RNAStructViz
 ```
