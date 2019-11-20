@@ -26,6 +26,7 @@
 * [Mac Install Overview](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall)
 * [Mac Install With Brew](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
 * [Mac Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
+* [Makefile Options](https://github.com/gtDMMB/RNAStructViz/wiki/MakefileCustomOptions)
 
 ### 📚 Miscellaneous
 
