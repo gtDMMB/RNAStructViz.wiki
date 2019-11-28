@@ -57,3 +57,17 @@ You should see the ``llvm`` debugger shell prompt again. Type "*bt*" at this pro
 4. This will print a *backtrace* (or *stack trace*) of the most recent source code line numbers executed to obtain the error. Please copy and paste this backtrace information and post it along with your bug report.
 
 **NOTE:** Some users have reported issues getting ``llvm`` to debug with *RNAStructViz*. If this happens on your system, please try to update your version of Apple's ``xcode`` to a 64-bit-compatible version if you can.
+
+### An optional bash export to print verbose information on heap allocation and memory access errors
+
+There is a useful ``bash`` shell export that can be set to enable additional printing of verbose debugging information when memory allocated from and/or freed from the heap is accessed inappropriately within the code. In general, running the following command may generate valuable issues about your runtime error that can be included with a new issues report:
+```bash
+$ export MALLOC_CHECK_=2
+$ RNAStructViz
+```
+Please include any error messages or stack trace data generated after you set this option. To unset, or disable the option when you run other software compiled with ``gcc/g++``, you can open a new terminal window, or choose to issue the following command:
+```bash
+$ unset MALLOC_CHECK_
+```
+The rationale for what this runtime export setting provides is quoted from the GNU manpages for the compiler:
+> Another possibility to check for and guard against bugs in the use of malloc, realloc and free is to set the environment variable MALLOC_CHECK_. When MALLOC_CHECK_ is set, a special (less efficient) implementation is used which is designed to be tolerant against simple errors, such as double calls of free with the same argument, or overruns of a single byte (off-by-one bugs). Not all such errors can be protected against, however, and memory leaks can result. If MALLOC_CHECK_ is set to 0, any detected heap corruption is silently ignored; if set to 1, a diagnostic is printed on stderr; if set to 2, abort is called immediately. This can be useful because otherwise a crash may happen much later, and the true cause for the problem is then very hard to track down.
