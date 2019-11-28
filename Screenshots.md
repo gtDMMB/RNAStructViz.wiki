@@ -2,7 +2,7 @@
 
 ## Main window
 
-<img src="https://user-images.githubusercontent.com/22165688/69219402-c0485600-0b40-11ea-98a8-4ffdc3bde2b9.png" />
+<img src="https://user-images.githubusercontent.com/22165688/69782357-c2cd3000-117e-11ea-8cf9-b118e5bd1695.png" />
 
 ## Diagram window and radial layout from zoom window
 
