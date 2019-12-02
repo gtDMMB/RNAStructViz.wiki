@@ -86,6 +86,14 @@ Yes, but for most of our supported file formats each structure must be contained
 
 Yes! This is a default, easy to locate setting the the [configuration (user preferences) window](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences). You can access this window to change the default location by clicking on the "*User Config*" button in the left-hand-side main window pane (under the label: "*Actions*"). Note that when you navigate to a new directory to select new structure files after clicking on "*Load Files*", or after you export a PNG image or CSV stats output file to a new directory, this corresponding setting is automatically updated so that the search path is the most recently accessed directory. There are distinct settings for the structure search directory and the export file directory, respectively. 
 
+### I always use RNAStructViz to visualize sequences X, Y, and Z? Is there a way to automatically load my most used structures for these sequences every time the application starts? 
+
+Yes! There is now a directory in the user's home directory, ``~/.RNAStructViz/AutoLoad/``, that when populated with files in the [formats we support](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ/_edit#what-input-formats-are-supported) allows for just this behavior. That is, all files contained in this directory will automatically be loaded into RNAStructViz when the application is started. To add specific structures to this directory from the GUI, notice that when you display a sequence folder in the right-hand-side main folder window (see diagram below), each structure displayed in the folder has a chain or "link" icon displayed next to it. By clicking on this icon, you can toggle the status for whether the loaded structure will be added to the list of structures automatically pre-loaded into the application at runtime. You can mouse over this icon to see a tooltip text summary of the auto-loading status of the particular structure. 
+
+<img src="https://user-images.githubusercontent.com/22165688/69927108-f6f96700-1484-11ea-9538-53149cb5c6c2.png" width="500" />
+
+
+
 ## Known limitations
 
 ### Why doesn't feature 'XYZ' work as expected? 
