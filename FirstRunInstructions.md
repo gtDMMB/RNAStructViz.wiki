@@ -42,14 +42,29 @@ After you copy the sample structure files, re-run RNAStructViz, click the "Load 
 
 Let's make an alias for this command so it's easier to find and use on the system:
 
-(**On Linux**)
+(**On Linux -- From source install method**)
 ```bash
+$ cd ~/RNAStructViz
+$ echo "export LSAN_OPTIONS=\"detect_leaks=1\"" >> ~/.bashrc
+$ echo "export MALLOC_CHECK_=3" >> ~/.bashrc
 $ echo "alias RNAStructViz=\'$(readlink -f src/RNAStructViz)'" >> ~/.bashrc
 $ source ~/.bashrc
 $ RNAStructViz
 ```
-(**On Mac**)
+(**On Mac -- With brew install method**)
 ```bash
+$ cd ~/RNAStructViz
+$ echo "export LSAN_OPTIONS=\"detect_leaks=1\"" >> ~/.bash_profile
+$ echo "export MALLOC_CHECK_=3" >> ~/.bash_profile
+$ echo "alias RNAStructViz=\'/usr/local/opt/rnastructviz/bin/RNAStructViz'" >> ~/.bash_profile
+$ source ~/.bash_profile
+$ RNAStructViz
+```
+(**On Mac -- From source install method**)
+```bash
+$ cd ~/RNAStructViz
+$ echo "export LSAN_OPTIONS=\"detect_leaks=1\"" >> ~/.bash_profil
+$ echo "export MALLOC_CHECK_=3" >> ~/.bash_profile
 $ echo "alias RNAStructViz=\'$(greadlink -f src/RNAStructViz)'" >> ~/.bash_profile
 $ source ~/.bash_profile
 $ RNAStructViz
