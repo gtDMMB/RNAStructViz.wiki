@@ -62,7 +62,7 @@ You should see the ``llvm`` debugger shell prompt again. Type "*bt*" at this pro
 
 There is a useful ``bash`` shell export that can be set to enable additional printing of verbose debugging information when memory allocated from and/or freed from the heap is accessed inappropriately within the code. In general, running the following command may generate valuable issues about your runtime error that can be included with a new issues report:
 ```bash
-$ export MALLOC_CHECK_=2
+$ export MALLOC_CHECK_=3
 $ RNAStructViz
 ```
 Please include any error messages or stack trace data generated after you set this option. To unset, or disable the option when you run other software compiled with ``gcc/g++``, you can open a new terminal window, or choose to issue the following command:
