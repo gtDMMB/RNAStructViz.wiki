@@ -38,6 +38,21 @@ $ ../src/RNAStructViz
 ```
 After you copy the sample structure files, re-run RNAStructViz, click the "Load Files" button in the left-hand pane of the screen, and then navigate to this new local directory to select input files to load with the application. Note that the dialog that appears is capable of selecting multiple files at once by holding down CTRL (on Linux / Unix) or SHIFT (on Mac) as in any other multi-file selection GUI.
 
+## Adding RNAStructViz to the Applications folder on Mac OS
+
+This option is targeted only at Mac OSX users. 
+If you installed RNAStructViz from source on Mac OS, run the following: 
+```bash
+$ cd ~/RNAStructViz
+$ cp src/RNAStructViz macos-application/RNAStructViz.app/Contents/MacOS/
+$ cp -R macos-application/RNAStructViz.app /Applications/
+```
+If you installed RNAStructViz using the ``brew`` installer on Mac OS, run the following: 
+```bash
+$ cp -R /usr/local/opt/rnastructviz/RNAStructViz.app /Applications/
+```
+The benefit of this procedure is that it gives you a quick-launch icon to run the application. 
+
 ## Adding RNAStructViz to your terminal path
 
 Let's make an alias for this command so it's easier to find and use on the system:
