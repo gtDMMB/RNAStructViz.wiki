@@ -7,4 +7,8 @@
 5. **The zoom box in the diagram window disappears when refocusing the window:** See the [FAQ entry](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#why-does-the-zoom-box-in-the-diagram-window-disappear-when-i-refocus-the-window) about this limitation for a proposed solution. 
 6. **Zoom resolution in the diagram window:** The resolution of the zoom subwindow found in the diagram window (see below) is low resolution by design. This design choice allows the user to zoom in on a particular segment (range) of base indices around the circle in the diagram window display, which can then be combined with SHIFT+G or SHIFT+R to open either a CT file viewer window focused on that base pair range, *OR* a radial display viewer of the structure highlighting that base pair range. The low resolution display of the zoom subwindow optimizes the running time spent by successive zoom operations.
 
-<img src="https://user-images.githubusercontent.com/22165688/68208380-075e1500-ff9f-11e9-9156-43bba81dc91d.png" />
+<img src="https://user-images.githubusercontent.com/22165688/68208380-075e1500-ff9f-11e9-9156-43bba81dc91d.png" width="500" />
+
+7. **Loading of duplicate structures:** RNAStructViz will not load duplicate *FILES* (e.g., files on disk with the same basename), but it will by default load duplicate structures. If you do not want the application to load duplicate *STRUCTURES* even though they are specified in different *FILES*, then you can check the highlighted (circled in red) checkbox in the "*Load Files*" dialog shown below:
+
+<img src="https://user-images.githubusercontent.com/22165688/70824285-f24f7f80-1daf-11ea-8dc3-baf55af30f99.png" />
