@@ -7,7 +7,7 @@ Users without access to the ``sudo`` command or without the ability to install s
 First install the [Mesa/GL](https://www.mesa3d.org/download.html), [OpenSSL](https://github.com/openssl/openssl) (for hashing), and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm)  
 with ``apt`` if you do not already have them on your system:
 ```bash
-$ sudo apt-get install libglu1-mesa-dev mesa-common-dev libxinerama-dev libfreetype6-dev libssl-dev libboost1.62-all-dev
+$ sudo apt-get install libglu1-mesa-dev mesa-common-dev libxinerama-dev libfreetype6-dev libxft-dev libssl-dev libboost1.62-all-dev
 ```
 If problems with the package names arise, you can try searching for the correct package to install by issuing the following command:
 ```bash
@@ -33,7 +33,7 @@ Now we need to enable the configure-time options which will enable Cairo support
 our FLTK build: 
 ```bash
 $ make clean
-$ CPPFLAGS=`pkg-config --cflags libpng` LDFLAGS=`pkg-config --libs libpng` ./configure --enable-cairo --enable-threads --with-x --enable-x11
+$ CPPFLAGS=`pkg-config --cflags libpng` LDFLAGS=`pkg-config --libs libpng` ./configure --enable-cairo --enable-threads --with-x --enable-x11 --enable-xft --enable-debug
 $ make
 $ sudo make install 
 ```
