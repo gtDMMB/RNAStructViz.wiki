@@ -1,3 +1,7 @@
+# A note on Mac platform support
+
+Please note that RNAStructViz has only been tested well on recent releases of Mac OSX, e.g., Apple releases versioned **10.14.x** (codename *Mojave*). Older relases -- even those still supported by Apple -- are not guaranteed to be compatible with RNAStructViz. We also are still unable to guarantee support on the newest Mac OSX **10.15.x** (codename *Catalina*), though we [are working on](https://github.com/gtDMMB/RNAStructViz/issues/88) support for this platform.
+
 # Mac OSX install method with the brew package manager -- __*highly recommended default*__
 
 ## Using the Homebrew install procedure
