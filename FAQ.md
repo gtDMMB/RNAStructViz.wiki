@@ -11,11 +11,11 @@
 
 ### What platforms are supported?
 
-RNAStructViz installs on Mac OSX 10.14, Ubuntu Linux, Linux Mint, and CentOS Linux.
+RNAStructViz has been tested on Mac OSX 10.14, Ubuntu Linux, Linux Mint, and CentOS Linux.
 
 ### Can I install RNAStructViz on my Mac via brew? 
 
-Yes!  If you are running OSX 10.14 and [Homebrew](https://brew.sh) is already installed, it should be as simple as:
+Yes!  If you are running OSX 10.14 (*Mojave*) and [Homebrew](https://brew.sh) is already installed, it should be as simple as:
 ```bash
 $ brew install gtDMMB/core/RNAStructViz
 ```
@@ -45,6 +45,10 @@ Unfortunately, due to the particular needs of recent Mac users for compiling the
 ### What about Windows?  
 
 We are unable to provide Windows-specific support at this time, but it just might be possible to install from source.  If you succeed, please [let us know](https://github.com/gtDMMB/RNAStructViz/issues).  
+
+### Does RNAStructViz work on Mac OSX Catalina (release versions 10.15.x)? 
+
+Note that we are currently unable to guarantee support for OSX releases 10.15.x (codename *Catalina*). However, we are working on fixing compatibility issues on this platform (see [this note on Mac platform support](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew#a-note-on-mac-platform-support)). We have spent a considerable amount of time testing on Mac OSX 10.14.x (codename *Mojave*) and **are** able to guarantee that RNAStructViz works well on this Apple release of OSX. **Please use OSX 10.14.x if at all possible to run RNAStructViz on Mac!**
 
 ### I'm suddenly getting unusual library errors or compiler messages building from source. How do I fix this?
 
