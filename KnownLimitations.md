@@ -39,7 +39,7 @@ There are known rounding issues that happen when trying to place the ends of the
 
 In the following example, we use the variant of the *O. nivara* structure referenced in [issue #85](https://github.com/gtDMMB/RNAStructViz/issues/85) to demonstrate how the precise base index positions can be muddled by taking a singular view of only looking at the arc diagram window in RNAStructViz: 
 
-<img src="https://user-images.githubusercontent.com/22165688/74078036-6f375800-49f3-11ea-872c-1941a510dd05.png" />
+<img src="https://user-images.githubusercontent.com/22165688/74078124-6dba5f80-49f4-11ea-854a-0135b8144245.png" />
 
 The CT viewer perspective, on the other hand, gives a less coarse view of the overlapping arc trends we are seeing above: 
 
