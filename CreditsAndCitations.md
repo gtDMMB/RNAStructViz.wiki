@@ -18,6 +18,10 @@ Development of RNAStructViz over the years has been supported in part by three r
 
 Additional support during spring and summer 2019 was received from the [Access Computing](https://www.washington.edu/accesscomputing/) project at the University of Washington in Seattle. We thank them for their sponsorship!
 
+## Testing support from peer research groups
+
+We thank the following peer research groups for their help testing RNAStructViz over 2019-2020 (in alphabetical order): The [Computational RNA Genomics Lab](https://aviranlab.bme.ucdavis.edu) at UC Davis, the [The Laederach Lab](http://ribosnitch.bio.unc.edu) at the University of North Carolina at Chapel Hill, and the [Mathews Lab](https://rna.urmc.rochester.edu) at the University of Rochester. 
+
 ## Citations of this software
 
 Citations of this software on the web or in print should reference the [WIKI front page](https://github.com/gtDMMB/RNAStructViz/wiki) for RNAStructViz. 
