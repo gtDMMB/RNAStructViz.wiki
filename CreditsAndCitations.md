@@ -20,7 +20,7 @@ Additional support during spring and summer 2019 was received from the [Access C
 
 ## Testing support from peer research groups
 
-We thank the following peer research groups for their help testing RNAStructViz over 2019-2020 (in alphabetical order): The [Computational RNA Genomics Lab](https://aviranlab.bme.ucdavis.edu) at UC Davis, the [The Laederach Lab](http://ribosnitch.bio.unc.edu) at the University of North Carolina at Chapel Hill, and the [Mathews Lab](https://rna.urmc.rochester.edu) at the University of Rochester. 
+We thank the following peer research groups for their help testing RNAStructViz over 2019-2020 (in alphabetical order): The [Computational RNA Genomics Lab](https://aviranlab.bme.ucdavis.edu) at UC Davis, the [Laederach Lab](http://ribosnitch.bio.unc.edu) at the University of North Carolina at Chapel Hill, and the [Mathews Lab](https://rna.urmc.rochester.edu) at the University of Rochester. 
 
 ## Citations of this software
 
