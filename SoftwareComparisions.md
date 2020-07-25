@@ -65,7 +65,7 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
 | Ability to generate comparision stats | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :heavy_check_mark: | :question: |
 | Plots circular arc diagrams           | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: |
-| Plots labeled radial diagrams         | :x:                | :heavy_check_mark: | :x:                | :heavy_check_mark::heavy_plus_sign: | :x: | :heavy_check_mark: |
+| Plots labeled radial diagrams         | :heavy_check_mark: | :heavy_check_mark: | :x:                | :heavy_check_mark::heavy_plus_sign: | :x: | :heavy_check_mark: |
 | Plots linear diagrams                 | :x:                | :heavy_check_mark: | :x:                | :x:                | :heavy_check_mark: | :question: |
 | Other diagram types supported         | :x:                | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :question: |
 | Sequence alignment plots?             | :x:                | :question:         | :heavy_check_mark: | :x:                | :question: | :question: |
