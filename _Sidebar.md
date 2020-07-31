@@ -34,6 +34,7 @@
 * [Bug Reporting and Feature Requests](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors)
 * [Command Line Options](https://github.com/gtDMMB/RNAStructViz/wiki/CommandLineOptions)
 * [Credits and Citations](https://github.com/gtDMMB/RNAStructViz/wiki/CreditsAndCitations)
+* [Export File Formats](https://github.com/gtDMMB/RNAStructViz/wiki/FileExportFormats)
 * [Helix Triple File Format](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat)
 * [Known Limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations)
 * [Sample Structures](https://github.com/gtDMMB/RNAStructViz/wiki/FirstRunInstructions#copy-sample-structures-to-your-home-directory-manually-with-a-terminal)
