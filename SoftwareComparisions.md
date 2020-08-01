@@ -6,7 +6,7 @@ We compare related graphically oriented software for RNA secondary structure com
 1. [R-chie](https://www.e-rna.org/r-chie/): Produces various similar forms of arc diagrams for secondary structures (package and graphical library based on the [R language](https://www.r-project.org/about.html))
 2. [VARNA](http://varna.lri.fr/): Java-applet-based viewer of radial layout diagrams for secondary structures :heavy_check_mark:
 3. [RNAbows](http://rna.williams.edu/rnabows/): Web interface combining multiple RNA software packages
-4. [Forna](http://rna.tbi.univie.ac.at/forna/): RNA secondary structure visualization using a force directed graph layout (hosted by the ViennaRNA site)
+4. [Forna](http://rna.tbi.univie.ac.at/forna/): RNA secondary structure visualization using a force directed graph layout :heavy_check_mark:
 5. [jViz.rna](http://jviz.cs.sfu.ca): Supports a GUI based view of radial diagrams for structures and pseudo knot visualization :heavy_check_mark:
 
 ## Feature-by-feature comparison chart notation
@@ -29,24 +29,26 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Open source software?                 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :wavy_dash: **[1]** |
 | License                               | GPL-V3              | GPL-V3              | GPL                | N/A |  Apache | GPL |
 | Core programming language?            | C++                | R (R-CRAN package) | Java | :question: | Python, JavaScript | Java (binary distribution) |
-| Requires external libraries?          | :heavy_check_mark: | :wavy_dash: (within R) | :heavy_check_mark: | N/A | N/A | :heavy_check_mark: |
+| Requires external libraries?          | :heavy_check_mark: | :wavy_dash: (within R) | :heavy_check_mark: | N/A | :wavy_dash: **[2]** | :heavy_check_mark: |
 
 #### Notes: 
 
 **[1]**: If you use jViz.Rna or images created from jViz.Rna in your work or publications, you must cite their article as credit for the original derivative work they have done with open source software (vanilla GPL). The source is not freely available on the downloads site.
 
+**[2]**: External and portable javascript libraries that are easy and seamless to import
+
 ### Software usability criteria
 
 | Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ----- | ----- |
-| Graphical user interface (GUI)        | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Command line interface (CLI)          | :wavy_dash: **[1]** | :heavy_check_mark: (standard R language CLI) | :x: | :x: | :question: | :x: |
+| Graphical user interface (GUI)        | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: |
+| Command line interface (CLI)          | :wavy_dash: **[1]** | :heavy_check_mark: (standard R language CLI) | :x: | :x: | :x: | :x: |
 | Web interface                         | :x:                | :x:                | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| Multi-window interface                | :heavy_check_mark: | :x:                | :wavy_dash:| :question: | :question: | :wavy_dash: |
-| Can compare two structures at once    | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :x: | :x: |
-| Can compare three structures at once  | :heavy_check_mark: | :question:         | :x: | :x: | :x: | :x: |
-| Can compare 4+ structures at once     | :x:                | :question:         | :x: | :x: | :x: | :x: |
-| Allows specialized colorings of structures?  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: |
+| Multi-window interface                | :heavy_check_mark: | :x:                | :wavy_dash:| :question: | :x: | :wavy_dash: |
+| Can compare two structures at once    | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: |  :heavy_check_mark: | :x: |
+| Can compare three structures at once  | :heavy_check_mark: | :question:         | :x: | :x: | :heavy_check_mark: | :x: |
+| Can compare 4+ structures at once     | :x:                | :question:         | :x: | :x: | :heavy_check_mark: | :x: |
+| Allows specialized colorings of structures?  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 #### Notes: 
 
@@ -64,12 +66,12 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 
 | Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ----- | ----- |
-| Supports CT files                     | :heavy_check_mark: | :x:                | :heavy_check_mark: | :wavy_dash: | :wavy_dash: | :heavy_check_mark: |
-| Supports DOT (Dot Bracket) files      | :heavy_check_mark: | :x:                | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: **[1]** |
+| Supports CT files                     | :heavy_check_mark: | :x:                | :heavy_check_mark: | :wavy_dash: | :x: | :heavy_check_mark: |
+| Supports DOT (Dot Bracket) files      | :heavy_check_mark: | :x:                | :heavy_check_mark: | :x: | :wavy_dash: **[3]** | :heavy_check_mark: **[1]** |
 | Structure text file viewer bundled?  | :heavy_check_mark: | :x:                | :heavy_check_mark: **[2]** | :x: | :x: | :x: |
-| Requires specialized format to run?   | :x:                | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| Ability to convert to other structure formats (non-image)?  | :heavy_check_mark: | :x: | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |
-| Ability to edit sequence data?        | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: |
+| Requires specialized format to run?   | :x:                | :heavy_check_mark: | :x: | :heavy_check_mark: | :wavy_dash: | :x: |
+| Ability to convert to other structure formats (non-image)?  | :heavy_check_mark: | :x: | :heavy_check_mark: |  | :x: | :heavy_check_mark: |
+| Ability to edit sequence data?        | :x:                | :x:                |  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 #### Notes: 
 
@@ -77,7 +79,7 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 
 **[2]**: Has an integrated editor for the base sequences and pairing data that users can use as a viewer
 
-**[3]**: TODO
+**[3]**: Uses a hybrid of this notation passed by separate strings at runtime
 
 **[4]**: TODO
 
@@ -87,11 +89,11 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 
 | Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna | 
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
-| Ability to generate comparitive stats | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :question: | :x: |
+| Ability to generate comparitive stats | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :x: | :x: |
 | Plots circular arc diagrams           | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: | :x: | :wavy_dash: **[1]** |
-| Plots labeled radial diagrams         | :heavy_check_mark: | :x:                | :heavy_check_mark::heavy_plus_sign:  | :x: |  :heavy_check_mark: | :heavy_check_mark: |
-| Plots linear diagrams                 | :x:                | :x:                | :x: | :heavy_check_mark: | :question: | :x: |
-| Other diagram types supported         | :heavy_check_mark: **[2]** | :x: | :x: | :heavy_check_mark: | :question: | :x: |
+| Plots labeled radial diagrams         | :heavy_check_mark: | :x:                | :heavy_check_mark::heavy_plus_sign: | :x: | :heavy_check_mark: | :heavy_check_mark: |
+| Plots linear diagrams                 | :x:                | :x:                | :x: | :heavy_check_mark: | :x: | :x: |
+| Other diagram types supported         | :heavy_check_mark: **[2]** | :x: | :x: | :heavy_check_mark: | :x: | :x: |
 
 #### Notes: 
 
