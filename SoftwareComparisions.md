@@ -7,7 +7,7 @@ We compare related graphically oriented software for RNA secondary structure com
 2. [VARNA](http://varna.lri.fr/): Java-applet-based viewer of radial layout diagrams for secondary structures
 3. [RNAbows](http://rna.williams.edu/rnabows/): Web interface combining multiple RNA software packages
 4. [Forna](http://rna.tbi.univie.ac.at/forna/): RNA secondary structure visualization using a force directed graph layout (hosted by the ViennaRNA site)
-5. [jViz.rna](http://jviz.cs.sfu.ca): Supports a GUI based view of radial diagrams for structures and pseudo knot visualization
+5. [jViz.rna](http://jviz.cs.sfu.ca): Supports a GUI based view of radial diagrams for structures and pseudo knot visualization :heavy_check_mark:
 
 ## Feature-by-feature comparison chart notation
 
@@ -21,21 +21,36 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 
 ### Platform and availability
 
-| Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
-| ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
-| Mac OSX support                       | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :boom:             | :heavy_check_mark: | :heavy_check_mark: | 
-| Linux / Unix support                  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :boom:             | :heavy_check_mark: | :heavy_check_mark: | 
-| Windows support                       | :boom:             | :boom:             | :boom:             | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
-| Open source software?                 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :wavy_dash: (distributed as JAR source file) | :x: | :heavy_check_mark: | 
-| License                               | GPLv3              | Free (custom)      | GPLv3              | GPL                | N/A |  Apache | 
-| Core programming language?            | C++                | C/C++              | R (R-CRAN package) | Java (web applet syntax) | :question: | Python, JavaScript | 
-| Requires external libraries?          | :heavy_check_mark: | :x:                | :wavy_dash: (within R) | :x: | N/A | N/A | 
-| Ease of install from source (Max / 5) | 3.5                | 4                  | 4                  | 1 | 5 | 5 | 
-| Overall similarity to RNAStructViz    | N/A                | 2                  | 3.5                | 2 | 3.5 | 2.5 | 
+| Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna | 
+| ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ----- | ----- |
+| Mac OSX support                       | :heavy_check_mark: | :heavy_check_mark: | :boom:             | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Linux / Unix support                  | :heavy_check_mark: | :heavy_check_mark: | :boom:             | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Windows support                       | :boom:             | :boom:             | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Open source software?                 | :heavy_check_mark: | :heavy_check_mark: | :wavy_dash: (distributed as JAR source file) | :x: | :heavy_check_mark: | :wavy_dash: **[1]** |
+| License                               | GPL-V3              | GPL-V3              | GPL                | N/A |  Apache | GPL |
+| Core programming language?            | C++                | R (R-CRAN package) | Java (web applet syntax) | :question: | Python, JavaScript | Java (binary distribution) |
+| Requires external libraries?          | :heavy_check_mark: | :wavy_dash: (within R) | :x: | N/A | N/A | :heavy_check_mark: |
 
 #### Notes: 
 
-**[1]**: TODO
+**[1]**: If you use jViz.Rna or images created from jViz.Rna in your work or publications, you must cite their article as credit for the original derivative work they have done with open source software (vanilla GPL). The source is not freely available on the downloads site.
+
+### Software usability criteria
+
+| Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna |
+| ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ----- | ----- |
+| Graphical user interface (GUI)        | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Command line interface (CLI)          | :wavy_dash:        | :heavy_check_mark: (standard R language CLI) | :x: | :x: | :question: | :x: |
+| Web interface                         | :x:                | :x:                | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| Multi-window interface                | :heavy_check_mark: | :x:                | :wavy_dash: | :question: | :question: | :wavy_dash: |
+| Can compare two structures at once    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: |
+| Can compare three structures at once  | :heavy_check_mark: | :question:         | :heavy_check_mark: | :x: | :x: | :x: |
+| Can compare 4+ structures at once     | :x:                | :question:         | :heavy_check_mark: | :x: | :x: | :x: |
+| Allows specialized colorings of structures?  | :wavy_dash: | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: |
+
+#### Notes: 
+
+**[1]**: 
 
 **[2]**: TODO
 
@@ -45,51 +60,47 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 
 **[5]**: TODO
 
-### Software usability criteria
-
-| Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
-| ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
-| Graphical user interface (GUI)        | :heavy_check_mark: | :wavy_dash:        | :x:                | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Command line interface (CLI)          | :wavy_dash:        | :heavy_check_mark: | :heavy_check_mark: (standard R language CLI) | :x: | :x: | :question: |
-| Web interface                         | :x:                | :x:                | :x:                | :x: | :heavy_check_mark: | :heavy_check_mark: |
-| Multi-window interface                | :heavy_check_mark: | :x:                | :x:                | :wavy_dash: | :question: | :question: |
-| API or external software interface?   | :x:                | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: | :question: |
-| Cohesive (single GUI for all features)| :heavy_check_mark: | :x:                | :boom:             | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Can compare two structures at once    | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| Can compare three structures at once  | :heavy_check_mark: | :x:                | :question:         | :heavy_check_mark: | :x: | :x: |
-| Can compare 4+ structures at once     | :x:                | :x:                | :question:         | :heavy_check_mark: | :x: | :x: | 
-| Allows specialized colorings of structures?  | :wavy_dash:        | :question:         | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: |
-
 ### Support of standard text formats for secondary structures
 
-| Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
+| Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna |
+| ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ----- | ----- |
+| Supports CT files                     | :heavy_check_mark: | :x:                | :x:                | :wavy_dash: | :wavy_dash: | :heavy_check_mark: |
+| Supports DOT (Dot Bracket) files      | :wavy_dash:        | :x:                | :x: (:heavy_minus_sign:) | :x: | :x: | :heavy_check_mark: **[1]** |
+| Structure text file viewer bundled?  | :heavy_check_mark: | :x:                | :x:                | :x: | :x: | :x: |
+| Requires specialized format to run?   | :x:                | :heavy_check_mark: | :wavy_dash: (essentially DOT) | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| Ability to convert to other structure formats (non-image)?  | :heavy_check_mark: | :x:                | :x:                | :x: | :x: | :heavy_check_mark: |
+| Ability to edit sequence data?        | :x:                | :x:                | :x:                | :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: |
+
+#### Notes: 
+
+**[1]**: Requires a specialized *.dbf* file extension in the format in place of more standard *.dot* or *.dbn*
+
+**[2]**: TODO
+
+**[3]**: TODO
+
+**[4]**: TODO
+
+**[5]**: TODO
+
+### Graphical views available in the software and diagram type support
+
+| Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna | 
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
-| Supports CT files                     | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                | :wavy_dash: | :wavy_dash: |
-| Supports FASTA files                  | :x: | :heavy_check_mark: | :x:                | :x:                | :x: | :x: |
-| Supports DOT (Dot Bracket) files      | :wavy_dash:        | :heavy_check_mark: | :x:                | :x: (:heavy_minus_sign:) | :x: | :x: |
-| Supports SEQ (Sequence) files         | :heavy_check_mark: | :question:         | :x:                | :x:                | :x: | :x: |
-| Structure text file viewer included?  | :heavy_check_mark: | :x:                | :x:                | :x:                | :x: | :x: | 
-| Requires specialized format to run?   | :x:                | :x:                | :heavy_check_mark: | :wavy_dash: (essentially DOT) | :heavy_check_mark: | :heavy_check_mark: |
-| Ability to convert to other formats?  | :heavy_check_mark: | :x:                | :x:                | :x:                | :x: | :x: 
-| Ability to edit sequence data?        | :x:                | :question:         | :x:                | :x:                | :heavy_check_mark: |  :heavy_check_mark: |
+| Ability to generate comparitive stats | :heavy_check_mark: | :heavy_check_mark: | :x:                | :heavy_check_mark: | :question: | :x: |
+| Plots circular arc diagrams           | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: | :wavy_dash: **[1]** |
+| Plots labeled radial diagrams         | :heavy_check_mark: | :x:                | :heavy_check_mark::heavy_plus_sign: | :x: |  :heavy_check_mark: | :heavy_check_mark: |
+| Plots linear diagrams                 | :x:                | :x:                | :x:                | :heavy_check_mark: | :question: | :x: |
+| Other diagram types supported         | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: | :question: | :x: |
 
-### Views available in the software and diagram type support
+#### Notes: 
 
-| Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
-| ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
-| Ability to generate comparision stats | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :heavy_check_mark: | :question: |
-| Plots circular arc diagrams           | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: |
-| Plots labeled radial diagrams         | :heavy_check_mark: | :heavy_check_mark: | :x:                | :heavy_check_mark::heavy_plus_sign: | :x: | :heavy_check_mark: |
-| Plots linear diagrams                 | :x:                | :heavy_check_mark: | :x:                | :x:                | :heavy_check_mark: | :question: |
-| Other diagram types supported         | :x:                | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :question: |
-| Sequence alignment plots?             | :x:                | :question:         | :heavy_check_mark: | :x:                | :question: | :question: |
+**[1]**: To a certain extent with pseudo knotted structures
 
-### Export formatting and saving of critical data
+**[2]**: TODO
 
-| Feature \\ Application                | RNAStructViz       | Vienna             | R-chie             | VARNA              | RNAbows            | Forna |
-| ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ----- |
-| Ability to export stats               | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:                | :heavy_check_mark: | :x: |
-| Stats export format(s)                | CSV (plaintext)    | :question: (text)  | As plot images     | N/A                | Plaintext          | N/A |
-| Ability to export images              | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :wavy_dash:        | :heavy_check_mark: | :heavy_check_mark: |
-| Image export format(s)                | PNG                | PS                 | PDF                | Screenshot images  | Screenshot         | Screenshot |
-| Supports PDF or Postscript?           | :x:                | :heavy_check_mark: | :heavy_check_mark: | :x:                | :x:                | :question: |
+**[3]**: TODO
+
+**[4]**: TODO
+
+**[5]**: TODO
