@@ -1,21 +1,23 @@
-# Software for RNA secondary structure comparison
+# Comparison of graphical software for RNA secondary structure analysis
 
 ## List of related software
 
-We compare the following related software for RNA secondary structure comparision includes the following key applications:
-1. [ViennaRNA](https://www.tbi.univie.ac.at/RNA/): Standard command line utility suite and multi-language library
-2. [R-chie](https://www.e-rna.org/r-chie/): Produces various similar forms of arc diagrams for secondary structures (based on the [R language](https://www.r-project.org/about.html))
-3. [VARNA](http://varna.lri.fr/): Java-applet-based viewer of radial layout diagrams for secondary structures
-4. [RNAbows](http://rna.williams.edu/rnabows/): Web interface combining multiple RNA software packages
-5. [Forna](http://rna.tbi.univie.ac.at/forna/): RNA secondary structure visualization using a force directed graph layout
+We compare related graphically oriented software for RNA secondary structure comparison including the following applications:
+1. [R-chie](https://www.e-rna.org/r-chie/): Produces various similar forms of arc diagrams for secondary structures (package and graphical library based on the [R language](https://www.r-project.org/about.html))
+2. [VARNA](http://varna.lri.fr/): Java-applet-based viewer of radial layout diagrams for secondary structures
+3. [RNAbows](http://rna.williams.edu/rnabows/): Web interface combining multiple RNA software packages
+4. [Forna](http://rna.tbi.univie.ac.at/forna/): RNA secondary structure visualization using a force directed graph layout (hosted by the ViennaRNA site)
+5. [jViz.rna](http://jviz.cs.sfu.ca): Supports a GUI based view of radial diagrams for structures and pseudo knot visualization
 
-## Feature-by-feature comparison chart
+## Feature-by-feature comparison chart notation
 
 The following tables compare the features of other software applications with 
 visualization features similar to that of RNAStructViz. In the table, the columns denote 
 inclusion of the features listed to the left as rows. We use :heavy_check_mark: to denote that 
 a particular application implements a key feature specification, :x: to denote that an application 
-does not implement a key listed feature, and :wavy_dash: to denote a partial implementation. We also use :boom: to denote partial OS platform support, i.e., Windows support *should work*, but is not confirmed in our tests.
+does not implement a key listed feature, and :wavy_dash: to denote a partial implementation. We also use :boom: or :wavy_dash: to denote partial OS platform support, e.g., Windows support *should work*, but is not confirmed by our tests. Where possible, we attempt to annotate the wide bins we use to classify the features of these applications with footnotes given below the table. This table was last compiled in August of 2020 with the current feature set implemented by each program.
+
+## Tables of features supported by each application
 
 ### Platform and availability
 
@@ -30,6 +32,18 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Requires external libraries?          | :heavy_check_mark: | :x:                | :wavy_dash: (within R) | :x: | N/A | N/A | 
 | Ease of install from source (Max / 5) | 3.5                | 4                  | 4                  | 1 | 5 | 5 | 
 | Overall similarity to RNAStructViz    | N/A                | 2                  | 3.5                | 2 | 3.5 | 2.5 | 
+
+#### Notes: 
+
+**[1]**: TODO
+
+**[2]**: TODO
+
+**[3]**: TODO
+
+**[4]**: TODO
+
+**[5]**: TODO
 
 ### Software usability criteria
 
