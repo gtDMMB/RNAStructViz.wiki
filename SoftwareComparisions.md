@@ -40,17 +40,17 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ----- | ----- |
 | Graphical user interface (GUI)        | :heavy_check_mark: | :x:                | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Command line interface (CLI)          | :wavy_dash:        | :heavy_check_mark: (standard R language CLI) | :x: | :x: | :question: | :x: |
+| Command line interface (CLI)          | :wavy_dash: **[1]** | :heavy_check_mark: (standard R language CLI) | :x: | :x: | :question: | :x: |
 | Web interface                         | :x:                | :x:                | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
 | Multi-window interface                | :heavy_check_mark: | :x:                | :wavy_dash: | :question: | :question: | :wavy_dash: |
 | Can compare two structures at once    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: |
 | Can compare three structures at once  | :heavy_check_mark: | :question:         | :heavy_check_mark: | :x: | :x: | :x: |
 | Can compare 4+ structures at once     | :x:                | :question:         | :heavy_check_mark: | :x: | :x: | :x: |
-| Allows specialized colorings of structures?  | :wavy_dash: | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: |
+| Allows specialized colorings of structures?  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: |
 
 #### Notes: 
 
-**[1]**: 
+**[1]**: Supports extended options and settings that can be configured on the command line at runtime
 
 **[2]**: TODO
 
@@ -65,7 +65,7 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Feature \\ Application                | RNAStructViz       | R-chie             | VARNA              | RNAbows            | Forna | jViz.rna |
 | ------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ----- | ----- |
 | Supports CT files                     | :heavy_check_mark: | :x:                | :x:                | :wavy_dash: | :wavy_dash: | :heavy_check_mark: |
-| Supports DOT (Dot Bracket) files      | :wavy_dash:        | :x:                | :x: (:heavy_minus_sign:) | :x: | :x: | :heavy_check_mark: **[1]** |
+| Supports DOT (Dot Bracket) files      | :heavy_check_mark: | :x:                | :x: (:heavy_minus_sign:) | :x: | :x: | :heavy_check_mark: **[1]** |
 | Structure text file viewer bundled?  | :heavy_check_mark: | :x:                | :x:                | :x: | :x: | :x: |
 | Requires specialized format to run?   | :x:                | :heavy_check_mark: | :wavy_dash: (essentially DOT) | :heavy_check_mark: | :heavy_check_mark: | :x: |
 | Ability to convert to other structure formats (non-image)?  | :heavy_check_mark: | :x:                | :x:                | :x: | :x: | :heavy_check_mark: |
@@ -91,13 +91,13 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Plots circular arc diagrams           | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: | :wavy_dash: **[1]** |
 | Plots labeled radial diagrams         | :heavy_check_mark: | :x:                | :heavy_check_mark::heavy_plus_sign: | :x: |  :heavy_check_mark: | :heavy_check_mark: |
 | Plots linear diagrams                 | :x:                | :x:                | :x:                | :heavy_check_mark: | :question: | :x: |
-| Other diagram types supported         | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: | :question: | :x: |
+| Other diagram types supported         | :heavy_check_mark: **[2]** | :x:                | :heavy_check_mark: | :heavy_check_mark: | :question: | :x: |
 
 #### Notes: 
 
 **[1]**: To a certain extent with pseudo knotted structures
 
-**[2]**: TODO
+**[2]**: ROC plots can be viewed in the statistics window
 
 **[3]**: TODO
 
