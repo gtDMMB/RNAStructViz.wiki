@@ -1,15 +1,16 @@
-# 🗺️ Quick Links
+# 🧬 Navigation
 
-## 💬 Main Menu --&gt;
+## 💬 Main Menu ➡️
 
 * [RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
 * [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
 * [Latest Active Release](https://github.com/gtDMMB/RNAStructViz/releases/latest)
 * [Browse Source Code](https://github.com/gtDMMB/RNAStructViz)
+* [View Open Issues](https://github.com/gtDMMB/RNAStructViz/issues)
 
-## 💬 Browse Topics --&gt;
+## 💬 Browse Topics ➡️
 
-### 📜 Core Features
+### 📑 Core Features
 
 * [Arc Diagrams](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams)
 * [CT File Viewer](https://github.com/gtDMMB/RNAStructViz/wiki/CTFileViewer)
@@ -19,7 +20,7 @@
 * [Statistics Window](https://github.com/gtDMMB/RNAStructViz/wiki/StatsWindow)
 * [User Preferences](https://github.com/gtDMMB/RNAStructViz/wiki/UserThemesAndPreferences)
 
-### 🖴 Installation
+### 🖥️ Installation
 
 * [Custom Makefile Options](https://github.com/gtDMMB/RNAStructViz/wiki/MakefileCustomOptions)
 * [Linux/Unix Source Install](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource)
