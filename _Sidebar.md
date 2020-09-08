@@ -1,4 +1,4 @@
-# 🗺️ RNAStructViz Links
+# 🗺️ Quick Links
 
 ## 💬 Main Menu --&gt;
 
