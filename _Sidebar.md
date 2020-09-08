@@ -7,7 +7,7 @@
 * [Latest Active Release](https://github.com/gtDMMB/RNAStructViz/releases/latest)
 * [Browse Source Code](https://github.com/gtDMMB/RNAStructViz)
 
-## 💬 Navigate by Topic --&gt;
+## 💬 Navigate Topics --&gt;
 
 ### 📜 Core Features
 
