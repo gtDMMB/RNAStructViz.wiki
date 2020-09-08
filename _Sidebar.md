@@ -1,13 +1,13 @@
-# 🗺️ Quick Links
+# 🗺️ RNAStructViz Links
 
-## 💬 Main Menu
+## 💬 Main Menu --&gt;
 
 * [RNAStructViz Home](https://github.com/gtDMMB/RNAStructViz/wiki)
 * [RNAStructViz FAQ](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ)
 * [Latest Active Release](https://github.com/gtDMMB/RNAStructViz/releases/latest)
 * [Browse Source Code](https://github.com/gtDMMB/RNAStructViz)
 
-## 📖 Navigate by Topic
+## 💬 Navigate by Topic --&gt;
 
 ### 📜 Core Features
 
