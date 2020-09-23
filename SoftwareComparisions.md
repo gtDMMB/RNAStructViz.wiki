@@ -45,14 +45,16 @@ does not implement a key listed feature, and :wavy_dash: to denote a partial imp
 | Command line interface (CLI)          | :wavy_dash: **[1]** | :heavy_check_mark: (standard R language CLI) | :x: | :x: | :x: | :x: |
 | Web interface                         | :x:                | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
 | Multi-window interface                | :heavy_check_mark: | :x: | :wavy_dash:| :x: | :x: | :wavy_dash: |
-| Can compare two structures at once    | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: |  :heavy_check_mark: | :x: |
-| Can compare three structures at once  | :heavy_check_mark: | :x: | :x: | :x: | :heavy_check_mark: | :x: |
-| Can compare 4+ structures at once     | :x:                | :x: | :x: | :x: | :heavy_check_mark: | :x: |
+| Can compare two structures at once    | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: |  :heavy_check_mark: **[2]** | :x: |
+| Can compare three structures at once  | :heavy_check_mark: | :x: | :x: | :x: | :heavy_check_mark: **[2]** | :x: |
+| Can compare 4+ structures at once     | :x:                | :x: | :x: | :x: | :heavy_check_mark: **[2]** | :x: |
 | Allows specialized colorings of structures?  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: |
 
 #### Notes: 
 
 **[1]**: Supports extended options and settings that can be configured on the command line at runtime
+
+**[2]**: We make a point to contrast with the support for structural comparisons in RNAStructViz. The FORNA library (and online demo site) allows an arbitrary number of structures to visualized on-screen at a single time. At the time of this comparison, the software does not enable users to make live comparisons between common base pairs for structures with the same base sequences. Consult the [developer documentation](https://github.com/ViennaRNA/fornac) for its capabilities for reference.
 
 ### Support of standard text formats for secondary structures
 
