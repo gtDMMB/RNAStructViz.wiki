@@ -112,6 +112,10 @@ Yes! There is now a directory in the user's home directory, ``~/.RNAStructViz/Au
 
 Check the [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownLimitations) page first to see if this is documented. If your concern is not listed there, please [post a new issue](https://github.com/gtDMMB/RNAStructViz/wiki/BugReportingAndErrors) to document your problems. Users are also welcome to contact us to communicate issues with their experiences running RNAStructViz, or to request new features in the software.
 
+### Can RNAStructViz handle pseudoknots?
+
+It can easily visualize pseudoknots in the arc diagram format, when the base pairs are specified in a *.ct format.  However, we note that the radial diagram option accessible from the zoom window will generate the corresponding pseudoknot-free structure when possible.
+
 ### Why does the zoom box in the diagram window disappear when I refocus the window? 
 
 The zoom box will disappear when the program thinks you are trying to select a new zoom box. To prevent this from happening, refocus the window by clicking on the window title.
