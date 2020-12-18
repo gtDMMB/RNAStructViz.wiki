@@ -46,6 +46,10 @@ Unfortunately, due to the particular needs of recent Mac users for compiling the
 
 We are unable to provide Windows-specific support at this time, but it just might be possible to install from source.  If you succeed, please [let us know](https://github.com/gtDMMB/RNAStructViz/issues).  
 
+### If I encounter a problem running RNAStructViz on Windows, what can I do?  
+
+Please [let us know](https://github.com/gtDMMB/RNAStructViz/issues) about the problem in any case.  If we can duplicate it on one of our non-Windows developer systems, then we should be able to debug the issue for you.  
+
 ### Does RNAStructViz work on Mac OSX Catalina (release versions 10.15.x)? 
 
 Note that we are currently unable to guarantee support for OSX releases 10.15.x (codename *Catalina*). However, we are working on fixing compatibility issues on this platform (see [this note on Mac platform support](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew#a-note-on-mac-platform-support)). We have spent a considerable amount of time testing on Mac OSX 10.14.x (codename *Mojave*) and **are** able to guarantee that RNAStructViz works well on this Apple release of OSX. **Please use OSX 10.14.x if at all possible to run RNAStructViz on Mac!**
