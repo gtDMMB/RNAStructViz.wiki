@@ -48,7 +48,7 @@ We are unable to provide Windows-specific support at this time, but it just migh
 
 ### If I encounter a problem running RNAStructViz on Windows, what can I do?  
 
-Please [let us know](https://github.com/gtDMMB/RNAStructViz/issues) about the problem in any case.  If we can duplicate it on one of our non-Windows developer systems, then we should be able to debug the issue for you.  
+Although we cannot trouble-shoot Windows specific issues at this time, please do [let us know](https://github.com/gtDMMB/RNAStructViz/issues) about the problem you encountered.  If we can duplicate it on one of our non-Windows developer systems, then we should be able to debug the issue for you.  
 
 ### Does RNAStructViz work on Mac OSX Catalina (release versions 10.15.x)? 
 
