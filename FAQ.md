@@ -80,7 +80,18 @@ This is a semi-complicated question that has shown up in our user tests. We requ
 
 ### What input formats are supported? 
 
-We support the standard RNA secondary structure formats: [CT (nopct) file data](https://rna.urmc.rochester.edu/Text/File_Formats.html#CT) and [DOT (Dot-Bracket)](https://rna.urmc.rochester.edu/Text/File_Formats.html#DotBracket) input sources. RNAStructViz also accepts a semi-standard text file format specified with [helix triples](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat). This helix triple file format is modeled after the output formats of a few of the more widely used sampling software utilities used to generate RNA secondary structure data. Note that vanilla [FASTA files](https://rna.urmc.rochester.edu/Text/File_Formats.html#FASTA) contain only sequence data (without base pairing data) and therefore are only supported as an input format by RNAStructViz using an adaptation of the ViennaRNA Boltzmann sampling routines (currently only available as an experimental, non-default feature). Historically, RNAStructViz has supported the semi-antique [BPSEQ file format](http://www.rna.icmb.utexas.edu/), though this functionality has not been recently tested by our developers.
+We support the standard RNA secondary structure formats: [CT (nopct) file data](https://rna.urmc.rochester.edu/Text/File_Formats.html#CT) and [DOT (Dot-Bracket)](https://rna.urmc.rochester.edu/Text/File_Formats.html#DotBracket) input sources. RNAStructViz also accepts a semi-standard text file format specified with [helix triples](https://github.com/gtDMMB/RNAStructViz/wiki/HelixTripleFileFormat). This helix triple file format is modeled after the output formats of a few of the more widely used sampling software utilities used to generate RNA secondary structure data. Historically, RNAStructViz has supported the semi-antique [BPSEQ file format](http://www.rna.icmb.utexas.edu/), though this functionality has not been recently tested by our developers. 
+
+Note that vanilla [FASTA files](https://rna.urmc.rochester.edu/Text/File_Formats.html#FASTA) contain only sequence data (without base pairing data) and therefore are only supported as an input format by RNAStructViz using an adaptation of the ViennaRNA Boltzmann sampling routines (currently only available as an experimental, non-default feature). One way to generate secondary structure data that RNAStructViz is capable of rendering is to use the [``RNAfold`` utility](https://www.tbi.univie.ac.at/RNA/RNAfold.1.html) from the ViennaRNA suite of programs:
+```bash
+$ RNAfold -v hepatitis-rfam.fasta 
+Processing 1. input file "hepatitis-rfam.fasta"
+UUAAACAAAUUUUCUUAAAAUUUCUGAGGUUUGUUUAUUUCUUUUAU-CAGUAAAU
+.((((((((((((............))))))))))))................... ( -6.60)
+$ cp hepatitis-rfam.fasta hepatitis-rfam.dbn
+$ RNAfold -v hepatitis-rfam.fasta | tail -n1 | cut -d" " -f1 >> hepatitis-rfam.dbn
+```
+The resulting ``*.dbn`` file containing the sampled secondary structure is now compatible with our application.
 
 ### Are there sample RNA secondary structures available for me to explore with this application the first time I run it? 
 
