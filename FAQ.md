@@ -125,7 +125,7 @@ Check the [known limitations](https://github.com/gtDMMB/RNAStructViz/wiki/KnownL
 
 ### Can RNAStructViz handle pseudoknots?
 
-It can easily visualize pseudoknots in the arc diagram format, when the base pairs are specified in a *.ct format.  However, we note that the radial diagram option accessible from the zoom window will generate the corresponding pseudoknot-free structure when possible.
+It can easily visualize pseudoknots in the [arc diagram format](https://github.com/gtDMMB/RNAStructViz/wiki/ArcDiagrams), when the base pairs are specified in a CT file format.  However, we note that the [radial diagram](https://github.com/gtDMMB/RNAStructViz/wiki/RadialLayoutViewer) option accessible from the main arc diagram zoom window will generate the corresponding pseudoknot-free structure when possible. When secondary structures are input to RNAStructViz in [DBN file format](https://rna.urmc.rochester.edu/Text/File_Formats.html#DotBracket), we associate the characters ``<{`` with the same meaning as ``(`` and ``>}`` each as though a ``)`` character is specified. External applications with extended options for pseudoknot processing may handle these DBN type structures differently. For users that want a richer set of visualizations and diagrams to analyze structures containing pseudoknots, we recommend also using the [VARNA application](http://varna.lri.fr/) from our [software comparisons page](https://github.com/gtDMMB/RNAStructViz/wiki/SoftwareComparisions).
 
 ### Why does the zoom box in the diagram window disappear when I refocus the window? 
 
