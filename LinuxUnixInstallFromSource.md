@@ -25,9 +25,9 @@ We fetch and extract a recent stable version of the FLTK library source (v1.4.x)
 to our local home directory:
 ```bash
 $ cd ~
-$ wget https://www.fltk.org/pub/fltk/snapshots/fltk-1.4.x-20210514-cbee4880.tar.gz
-$ tar xvzf fltk-1.4.x-20210514-cbee4880.tar.gz
-$ cd fltk-1.4.x-20210514-cbee4880
+$ wget https://github.com/gtDMMB/homebrew-core/raw/master/LocalPatches/fltk-1.4.x-20200124-59295b52.tar.bz2
+$ tar xvzf fltk-1.4.x-20200124-59295b52.tar.bz2
+$ cd fltk-1.4.x-20200124-59295b52
 ```
 Now we need to enable the configure-time options which will enable Cairo support by default in 
 our FLTK build: 
