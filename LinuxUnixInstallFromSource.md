@@ -63,7 +63,6 @@ We continue below by installing Vienna and its component library from source:
 ```bash
 $ tar xvzf ViennaRNA-2.4.14.tar.gz
 $ cd ViennaRNA-2.4.14
-$ make clean
 $ ./configure --disable-debug --disable-dependency-tracking --with-python
 $ make
 $ sudo make install
