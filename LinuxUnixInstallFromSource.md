@@ -57,12 +57,12 @@ we utilize to generate radial layout diagrams in the application:
 ```bash
 $ sudo apt-get install python3-dev libmpfr6 python-dev
 $ cd ~
-$ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.14.tar.gz
+$ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.18.tar.gz
 ```
 We continue below by installing Vienna and its component library from source:
 ```bash
-$ tar xvzf ViennaRNA-2.4.14.tar.gz
-$ cd ViennaRNA-2.4.14
+$ tar xvzf ViennaRNA-2.4.18.tar.gz
+$ cd ViennaRNA-2.4.18
 $ ./configure --disable-debug --disable-dependency-tracking --with-python
 $ make
 $ sudo make install
