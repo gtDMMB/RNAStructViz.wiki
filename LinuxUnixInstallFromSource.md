@@ -2,7 +2,9 @@
 
 Users without access to the ``sudo`` command or without the ability to install system packages should see the [local source install notes](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo) for instructions on how to build RNAStructViz in their home directory. All other users on a recent enough Linux or BSD Unix machine can follow the instructions given below. Mac OSX users choosing a source install method should see [these notes](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstall) first instead.
 
-## Debian-based Linux distributions from source preparations
+## Distribution specific preparations
+
+### Debian-based Linux distributions from source preparations (e.g., for Ubuntu or Linux Mint)
 
 First install the [Mesa/GL](https://www.mesa3d.org/download.html), [OpenSSL](https://github.com/openssl/openssl) (for hashing), and [Boost libraries](https://www.boost.org/doc/libs/1_71_0/libs/filesystem/doc/index.htm)  
 with ``apt`` if you do not already have them on your system:
@@ -19,7 +21,11 @@ Cairo installed by running:
 $ sudo apt-get install libcairo2-dev
 ```
 
-### Installing FLTK from source
+### Arch Linux from source preparations
+
+These instructions are forthcoming soon! 
+
+## Installing FLTK from source
 
 We fetch and extract a recent stable version of the FLTK library source (v1.4.x) and extract it 
 to our local home directory:
@@ -49,7 +55,7 @@ Next, we tell the ``RNAStructViz`` *Makefile* where it should look for
 $ export FLTKCONFIG=`which fltk-config`
 ```
 
-### Installing Vienna RNA (RNAlib) from source
+## Installing Vienna RNA (RNAlib) from source
 
 We will require the latest source of [Vienna RNA](https://www.tbi.univie.ac.at/RNA/) 
 to install the necessary *RNAlib* library which 
