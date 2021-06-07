@@ -9,11 +9,11 @@
 
 ## Installation quick links
 
-* :apple: Mac OSX **10.14** Homebrew (a.k.a. brew) installer instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
-* :penguin: Linux / BSD / Unix platform instructions for from-source installs are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) 
-* :page_with_curl: Specific Mac OSX from-source installation instructions are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
-* :paperclip: Caveats for the unsupported Windows 10 platform users are explained [here](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#what-about-windows)
-* :school: Installation instructions to build RNAStructViz from a user's local home directory, e.g., for sudo-restricted university lab environments, are found [here](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
+* :apple: Mac OSX **10.14** Homebrew (a.k.a. brew) installer instructions are found in [these install docs](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallBrew)
+* :penguin: Linux / BSD / Unix platform instructions for from-source installs are found in [these install docs](https://github.com/gtDMMB/RNAStructViz/wiki/LinuxUnixInstallFromSource) 
+* :page_with_curl: Specific Mac OSX from-source installation instructions are found in [these install docs](https://github.com/gtDMMB/RNAStructViz/wiki/MaxOSXInstallFromSource)
+* :paperclip: Caveats for the unsupported Windows 10 platform users are explained in [these install notes](https://github.com/gtDMMB/RNAStructViz/wiki/FAQ#what-about-windows)
+* :school: Installation instructions to build RNAStructViz from a user's local home directory, e.g., for sudo-restricted university lab environments, are found in [these install docs](https://github.com/gtDMMB/RNAStructViz/wiki/LocalSourceInstallNoSudo)
 
 ## Core features overview
 
