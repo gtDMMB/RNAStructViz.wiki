@@ -23,7 +23,12 @@ $ sudo apt-get install libcairo2-dev
 
 ### Arch Linux from source preparations
 
-These instructions are forthcoming soon! 
+Begin by installing the following packages (in order):
+```bash
+$ sudo pacman -S pacman-contrib
+$ sudo pacman -S libxpm mesa libxinerama freetype2 libxft openssl libpng boost boost-libs cairo
+```
+The rest of these instructions are forthcoming soon! 
 
 ## Installing FLTK from source
 
