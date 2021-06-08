@@ -31,7 +31,6 @@ $ sudo pacman -S gcc gcc-libs
 $ sudo pacman -S libxpm mesa extra/glu libxinerama freetype2 libxft openssl libpng boost boost-libs cairo
 $ sudo pacman -S python mpfr
 ```
-The rest of these instructions are forthcoming soon! 
 
 ## Installing FLTK from source
 
