@@ -26,6 +26,7 @@ $ sudo apt-get install libcairo2-dev
 Begin by installing the following packages (in order):
 ```bash
 $ sudo pacman -S pacman-contrib
+$ sudo pacman -S gcc gcc-libs
 $ sudo pacman -S libxpm mesa libxinerama freetype2 libxft openssl libpng boost boost-libs cairo
 ```
 The rest of these instructions are forthcoming soon! 
@@ -37,7 +38,7 @@ to our local home directory:
 ```bash
 $ cd ~
 $ wget https://github.com/gtDMMB/homebrew-core/raw/master/LocalPatches/fltk-1.4.x-20200124-59295b52.tar.bz2
-$ tar xvzf fltk-1.4.x-20200124-59295b52.tar.bz2
+$ tar xvjpf fltk-1.4.x-20200124-59295b52.tar.bz2
 $ cd fltk-1.4.x-20200124-59295b52
 ```
 Now we need to enable the configure-time options which will enable Cairo support by default in 
