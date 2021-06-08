@@ -84,6 +84,12 @@ $ ./configure --disable-debug --disable-dependency-tracking --with-python
 $ make
 $ sudo make install
 ```
+On some platforms (e.g., on Arch Linux), the ``pkg-config`` configuration for Vienna is written to an incorrect directory. You can fix this problem by running the following commands:
+```bash
+$ export PKGCFG_PATHS=$(pkg_config --variable pc_path pkg-config)
+$ sudo cp RNAlib2.pc $( echo $PKGCFG_PATHS | cut -d':' -f $(( $(echo $PKGCFG_PATHS | tr ":" "\n" | wc -l) + 1)) )
+$ unset PKGCFG_PATHS
+```
 Test if the library is installed by running:
 ```bash
 $ pkg-config --cflags --libs RNAlib2
