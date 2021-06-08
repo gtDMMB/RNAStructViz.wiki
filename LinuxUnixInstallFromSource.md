@@ -49,7 +49,7 @@ $ aclocal && autoconf -i
 Now we need to enable the configure-time options which will enable Cairo support by default in 
 our FLTK build: 
 ```bash
-$ CPPFLAGS=`pkg-config --cflags libpng` LDFLAGS=`pkg-config --libs libpng` ./configure --enable-cairo --enable-threads --with-x --enable-x11 --enable-xft --enable-debug
+$ LIBS+=" -lGLU" CPPFLAGS=`pkg-config --cflags libpng` LDFLAGS=`pkg-config --libs libpng` ./configure --enable-cairo --enable-threads --with-x --enable-x11 --enable-xft --enable-debug
 $ make clean && make
 $ sudo make install 
 ```
