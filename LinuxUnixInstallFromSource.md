@@ -10,6 +10,7 @@ First install the [Mesa/GL](https://www.mesa3d.org/download.html), [OpenSSL](htt
 with ``apt`` if you do not already have them on your system:
 ```bash
 $ sudo apt-get install libglu1-mesa-dev mesa-common-dev libxinerama-dev libfreetype6-dev libxft-dev libssl-dev libboost-all-dev
+$ sudo apt-get install python-dev python3-dev libmpfr6
 ```
 If problems with the package names arise, you can try searching for the correct package to install by issuing the following command:
 ```bash
@@ -28,6 +29,7 @@ Begin by installing the following packages (in order):
 $ sudo pacman -S pacman-contrib
 $ sudo pacman -S gcc gcc-libs
 $ sudo pacman -S libxpm mesa extra/glu libxinerama freetype2 libxft openssl libpng boost boost-libs cairo
+$ sudo pacman -S python mpfr
 ```
 The rest of these instructions are forthcoming soon! 
 
@@ -72,7 +74,6 @@ We will require the latest source of [Vienna RNA](https://www.tbi.univie.ac.at/R
 to install the necessary *RNAlib* library which 
 we utilize to generate radial layout diagrams in the application:
 ```bash
-$ sudo apt-get install python3-dev libmpfr6 python-dev
 $ cd ~
 $ wget https://www.tbi.univie.ac.at/RNA/download/sourcecode/2_4_x/ViennaRNA-2.4.18.tar.gz
 ```
