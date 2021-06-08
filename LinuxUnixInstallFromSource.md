@@ -27,7 +27,7 @@ Begin by installing the following packages (in order):
 ```bash
 $ sudo pacman -S pacman-contrib
 $ sudo pacman -S gcc gcc-libs
-$ sudo pacman -S libxpm mesa libxinerama freetype2 libxft openssl libpng boost boost-libs cairo
+$ sudo pacman -S libxpm mesa extra/glu libxinerama freetype2 libxft openssl libpng boost boost-libs cairo
 ```
 The rest of these instructions are forthcoming soon! 
 
