@@ -44,9 +44,9 @@ Note that Mac OSX users attempting this local install method should opt for a re
 First, we fetch and extract a recent stable version of the FLTK library development source (v1.4.x) and extract it to our local home directory:
 ```bash
 $ cd ~
-$ wget https://github.com/gtDMMB/homebrew-core/raw/master/LocalPatches/fltk-1.3.8-source.tar.bz2
-$ tar xvjf fltk-1.3.8-source.tar.bz2
-$ cd fltk-1.3.8
+$ wget https://github.com/gtDMMB/homebrew-core/raw/master/LocalPatches/fltk-1.3.8-source-patched.tar.bz2
+$ tar xvjf fltk-1.3.8-source-patched.tar.bz2
+$ cd fltk-1.3.8-source-patched
 ```
 Now we need to enable the configure-time options which will enable Cairo support by default in 
 our FLTK build: 
