@@ -10,6 +10,7 @@ A good reference for Homebrew on a Mac is this [FAQ](https://docs.brew.sh/FAQ).
 Note that the following command *should* be all that you need to run on Mac OSX to install
 RNAStructViz with the userland [brew utility](https://brew.sh) already pre-installed on your machine:
 ```bash
+$ brew tap gtDMMB/homebrew-core
 $ brew install gtDMMB/core/RNAStructViz
 ```
 Note that if you have previously installed an earlier version of RNAStructViz it may be necessary to run the following commands instead to upgrade to the latest release:
