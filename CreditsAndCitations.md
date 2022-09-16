@@ -18,15 +18,20 @@ Development of RNAStructViz over the years has been supported in part by three r
 
 Additional support during spring and summer 2019 was received from the [Access Computing](https://www.washington.edu/accesscomputing/) project at the University of Washington in Seattle. We thank them for their sponsorship!
 
+## Publications
+
+* M. D. Schmidt, A. Kirkpatrick and C. Heitsch. [*RNAStructViz: graphical base pairing analysis*](https://academic.oup.com/bioinformatics/article/37/20/3660/6212646). *Bioinformatics*, Volume 37, Issue 20, 15 October 2021, Pages 3660–3661. DOI: [*10.1093/bioinformatics/btab197*](https://doi.org/10.1093/bioinformatics/btab197). PMCID (PubMed): [*PMC8545337*](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8545337/).  
+* *RNAStructViz: Enabling interactive comparison and analysis of RNA secondary structures* ([link to original release notes](http://gtdmmb.github.io/RNAStructViz/)).
+
+## External citations of this software
+
+Citations of this software on the web or in print should reference the [WIKI front page](https://github.com/gtDMMB/RNAStructViz/wiki) for RNAStructViz. 
+
 ## Testing support from research groups
 
 We thank the following peer research groups for their help testing RNAStructViz over 2019-2020 (in alphabetical order): The [Computational RNA Genomics Lab](https://aviranlab.bme.ucdavis.edu) at University of California Davis, the [Laederach Lab](http://ribosnitch.bio.unc.edu) at the University of North Carolina at Chapel Hill, and the [Mathews Lab](https://rna.urmc.rochester.edu) at the University of Rochester. 
 
-## Citations of this software
-
-Citations of this software on the web or in print should reference the [WIKI front page](https://github.com/gtDMMB/RNAStructViz/wiki) for RNAStructViz. 
-
-## Image credits
+## Sources of modified images and icons
 
 Freeware icons re-formatted in the
 [src/pixmaps/*.c](https://github.com/gtDMMB/RNAStructViz/tree/master/src/pixmaps) folder 
