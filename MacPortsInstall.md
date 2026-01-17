@@ -17,11 +17,12 @@ for the latest source release of MacPorts.
 
 To install the base of MacPorts, run the following:
 ```bash
-wget https://github.com/macports/macports-base/releases/download/v2.11.6/MacPorts-2.11.6.tar.bz2
-tar xjvf MacPorts-2.11.6.tar.bz2
-cd MacPorts-2.11.6
-./configure && make && sudo make install
-sudo port -v selfupdate
+$ brew install wget
+$ wget https://github.com/macports/macports-base/releases/download/v2.11.6/MacPorts-2.11.6.tar.bz2
+$ tar xjvf MacPorts-2.11.6.tar.bz2
+$ cd MacPorts-2.11.6
+$ ./configure && make && sudo make install
+$ sudo port -v selfupdate
 ```
 
 ## Installing RNAStructViz with MacPorts -- TODO/Working
