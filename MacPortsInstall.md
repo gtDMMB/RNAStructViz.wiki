@@ -17,11 +17,13 @@ for the latest source release of MacPorts.
 
 To install the base of MacPorts, run the following:
 ```bash
-$ brew install wget
+$ brew install wget coreutils
 $ wget https://github.com/macports/macports-base/releases/download/v2.11.6/MacPorts-2.11.6.tar.bz2
 $ tar xjvf MacPorts-2.11.6.tar.bz2
 $ cd MacPorts-2.11.6
 $ ./configure && make && sudo make install
+$ chmod +x ./src/port/port
+$ echo -e "\nalias port='$(greadlink -f .)/src/port/port'\n" >> ~/.bashrc && source ~/.bashrc 
 $ sudo port -v selfupdate
 ```
 
