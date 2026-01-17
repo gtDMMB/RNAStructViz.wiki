@@ -1,4 +1,4 @@
-# MacPorts installation of RNAStructViz on out-dated MacOS (sudo required)
+# MacPorts installation of RNAStructViz on out-dated MacOS (requires sudo access)
 
 ## Rationale 
 
