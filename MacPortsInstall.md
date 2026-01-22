@@ -34,6 +34,8 @@ $ sudo port -v selfupdate
 Run the following to download the portfile formulas: 
 ```bash
 $ brew tap gtdmmb/core
+#$ sudo port install swig
+#$ sudo port install llvm-12
 #$ cd ~
 #$ mkdir rnastructviz-portfiles && cd rnastructviz-portfiles
 #$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-fltk
