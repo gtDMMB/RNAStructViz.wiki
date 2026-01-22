@@ -37,7 +37,9 @@ $ brew update
 $ sudo port install llvm-12
 $ brew tap gtdmmb/core
 $ brew install gtdmmb/core/macportsfltkwithcairo
+$ brew install gtdmmb/core/viennarna
 # TODO ...
+$ brew install gtdmmb/core/rnastructviz
 ```
 
 ## Unused working instructions:
