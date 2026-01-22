@@ -29,19 +29,21 @@ $ echo -e "\nexport PATH=\"/opt/local/bin:$PATH\"" >> ~/.bashrc && source ~/.bas
 $ sudo port -v selfupdate
 ```
 
-## Installing RNAStructViz with MacPorts
+## Installing RNAStructViz with MacPorts - TODO/Not-Yet-Working
 
 Run the following to download the portfile formulas: 
 ```bash
-$ cd ~
-$ mkdir rnastructviz-portfiles && cd rnastructviz-portfiles
-$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-fltk
-$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-viennarna
-$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-rnastructviz
-$ portindex
+$ brew tap gtdmmb/core
+#$ cd ~
+#$ mkdir rnastructviz-portfiles && cd rnastructviz-portfiles
+#$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-fltk
+#$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-viennarna
+#$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-rnastructviz
+#$ portindex
 ```
 Next, run the following (in the same working directory as above) to install RNAStructViz:
 ```bash
+# TODO: Install dependencies with port and then use brew
 $ sudo port install macports-rnastructviz
 $ RNAStructViz
 ```
