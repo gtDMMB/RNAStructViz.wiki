@@ -38,6 +38,7 @@ $ sudo port install llvm-12
 $ brew tap gtdmmb/core
 $ brew install gtdmmb/core/macportsfltkwithcairo
 $ brew install gtdmmb/core/viennarna
+$ sudo port install boost
 $ brew install gtdmmb/core/macportsrnastructviz
 # ... AND Done!
 $ RNAStructViz
