@@ -29,9 +29,9 @@ $ echo -e "\nexport PATH=\"/opt/local/bin:$PATH\"" >> ~/.bashrc && source ~/.bas
 $ sudo port -v selfupdate
 ```
 
-## Installing RNAStructViz with MacPorts - TODO/Not-Yet-Working
+## Installing RNAStructViz with MacPorts
 
-Run the following to download the portfile formulas: 
+Run the following: 
 ```bash
 $ brew update
 $ sudo port install llvm-12
@@ -39,6 +39,6 @@ $ brew tap gtdmmb/core
 $ brew install gtdmmb/core/macportsfltkwithcairo
 $ brew install gtdmmb/core/viennarna
 $ brew install gtdmmb/core/macportsrnastructviz
-$ RNAStructViz
 # ... AND Done!
+$ RNAStructViz
 ```
