@@ -33,8 +33,10 @@ $ sudo port -v selfupdate
 
 Run the following to download the portfile formulas: 
 ```bash
+$ brew update
+$ sudo port install llvm-12
 $ brew tap gtdmmb/core
-$ brew install gtdmmb/core/fltkwithcairo
+$ brew install gtdmmb/core/macportsfltkwithcairo
 # TODO ...
 ```
 
