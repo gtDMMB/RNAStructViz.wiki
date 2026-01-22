@@ -10,7 +10,7 @@ You may have better luck with MacPorts which supports older versions of macOS:
 https://www.macports.org
 ```
 
-## Installation of MacPorts on older MacOS
+## Installation of MacPorts on older MacOS - Preliminaries
 
 See the [documentation here](https://www.macports.org/install.php#installing) and [here](https://guide.macports.org/) 
 for the latest source release of MacPorts. 
@@ -29,6 +29,19 @@ $ echo -e "\nexport PATH=\"/opt/local/bin:$PATH\"" >> ~/.bashrc && source ~/.bas
 $ sudo port -v selfupdate
 ```
 
-## Installing RNAStructViz with MacPorts -- TODO/Working
+## Installing RNAStructViz with MacPorts
 
-TODO:[https://guide.macports.org/#development.creating-portfile]()
+Run the following to download the portfile formulas: 
+```bash
+$ cd ~
+$ mkdir rnastructviz-portfiles && cd rnastructviz-portfiles
+$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-fltk
+$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-viennarna
+$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-rnastructviz
+$ portindex
+```
+Next, run the following (in the same working directory as above) to install RNAStructViz:
+```bash
+$ sudo port install macports-rnastructviz
+$ RNAStructViz
+```
