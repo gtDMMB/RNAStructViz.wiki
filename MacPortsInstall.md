@@ -38,25 +38,7 @@ $ sudo port install llvm-12
 $ brew tap gtdmmb/core
 $ brew install gtdmmb/core/macportsfltkwithcairo
 $ brew install gtdmmb/core/viennarna
-# TODO ...
-$ brew install gtdmmb/core/rnastructviz
-```
-
-## Unused working instructions:
-
-```bash
-#$ sudo port install swig
-#$ sudo port install llvm-12
-#$ cd ~
-#$ mkdir rnastructviz-portfiles && cd rnastructviz-portfiles
-#$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-fltk
-#$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-viennarna
-#$ wget https://raw.githubusercontent.com/gtDMMB/homebrew-core/refs/heads/master/macports/macports-rnastructviz
-#$ portindex
-```
-Next, run the following (in the same working directory as above) to install RNAStructViz:
-```bash
-# TODO: Install dependencies with port and then use brew
-$ sudo port install macports-rnastructviz
+$ brew install gtdmmb/core/macportsrnastructviz
 $ RNAStructViz
+# ... AND Done!
 ```
