@@ -34,6 +34,13 @@ $ sudo port -v selfupdate
 Run the following to download the portfile formulas: 
 ```bash
 $ brew tap gtdmmb/core
+$ brew install gtdmmb/core/fltkwithcairo
+# TODO ...
+```
+
+## Unused working instructions:
+
+```bash
 #$ sudo port install swig
 #$ sudo port install llvm-12
 #$ cd ~
