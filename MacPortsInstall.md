@@ -38,12 +38,20 @@ $ sudo port install llvm-12
 $ brew tap gtdmmb/core
 $ brew install gtdmmb/core/macportsfltkwithcairo
 $ brew install gtdmmb/core/viennarna
-$ sudo port install boost
+$ sudo port install boost boost-build
 $ sudo mkdir -p /usr/local/opt/fltkwithcairo/bin
 $ sudo cp /usr/local/bin/fltk-config /usr/local/opt/fltkwithcairo/bin/fltk-config
 $ sudo mkdir -p /usr/local/bin/bin
 $ sudo ln -s /usr/bin/clang++ /usr/local/bin/bin
-$ brew install gtdmmb/core/macportsrnastructviz
+$ export PATH="/opt/local/lib/:$PATH"
+$ export LIBRARY_PATH="$LIBRARY_PATH:/opt/local/lib"
+$ sudo ln -s /opt/local/lib/libboost_system-mt.dylib /opt/local/lib/libboost_system.dylib 
+$ cd ~
+$ git clone https://github.com/gtDMMB/RNAStructViz.git
+$ cd RNAStructViz/src
+$ make
+$ sudo make install
+#$ brew install gtdmmb/core/macportsrnastructviz
 # ... AND Done!
 $ RNAStructViz
 ```
