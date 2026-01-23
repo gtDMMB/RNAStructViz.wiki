@@ -42,7 +42,7 @@ $ sudo port install boost
 $ sudo mkdir -p /usr/local/opt/fltkwithcairo/bin
 $ sudo cp /usr/local/bin/fltk-config /usr/local/opt/fltkwithcairo/bin/fltk-config
 $ sudo mkdir -p /usr/local/bin/bin
-$ sudo cp /usr/bin/clang++ /usr/local/bin/bin
+$ sudo ln -s /usr/bin/clang++ /usr/local/bin/bin
 $ brew install gtdmmb/core/macportsrnastructviz
 # ... AND Done!
 $ RNAStructViz
