@@ -48,7 +48,7 @@ $ export LIBRARY_PATH="$LIBRARY_PATH:/opt/local/lib"
 $ sudo ln -s /opt/local/lib/libboost_system-mt.dylib /opt/local/lib/libboost_system.dylib 
 $ cd ~
 $ git clone https://github.com/gtDMMB/RNAStructViz.git
-$ cd RNAStructViz/src
+$ cd RNAStructViz
 $ make
 $ sudo make install
 #$ brew install gtdmmb/core/macportsrnastructviz
