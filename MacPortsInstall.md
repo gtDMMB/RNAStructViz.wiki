@@ -23,7 +23,6 @@ $ tar xjvf MacPorts-2.11.6.tar.bz2
 $ cd MacPorts-2.11.6
 $ ./configure && make && sudo make install
 $ chmod +x ./src/port/port
-# $ sudo chsh -s /bin/bash $(whoami)
 $ echo -e "\nalias port='$(greadlink -f .)/src/port/port'\n" >> ~/.bashrc && source ~/.bashrc 
 $ echo -e "\nexport PATH=\"/opt/local/bin:$PATH\"" >> ~/.bashrc && source ~/.bashrc
 $ sudo port -v selfupdate
@@ -51,7 +50,6 @@ $ git clone https://github.com/gtDMMB/RNAStructViz.git
 $ cd RNAStructViz
 $ make
 $ sudo make install
-#$ brew install gtdmmb/core/macportsrnastructviz
-# ... AND Done!
+# ... AND Done! Run as follows:
 $ RNAStructViz
 ```
